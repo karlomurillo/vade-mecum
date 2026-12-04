@@ -51,7 +51,12 @@ PAUSA_ENTRE_NORMAS = 3  # segundos, para não sobrecarregar os sites oficiais
 # Aumente este número sempre que mudar a forma de converter o texto. Na
 # execução seguinte, os textos são refeitos sem que a diferença seja
 # registrada como alteração legislativa em ALTERACOES.md.
-VERSAO_CONVERSAO = 2
+VERSAO_CONVERSAO = 3
+
+# Quantas vezes baixar a mesma página procurando a versão já guardada
+# (os servidores do Planalto entregam versões diferentes da mesma norma).
+TENTATIVAS_POR_FONTE = 5
+DIAS_TOLERANCIA = 3
 
 # Marcadores internos usados durante a conversão
 PARAGRAFO = " "
@@ -206,6 +211,15 @@ def html_para_texto(conteudo: bytes, manter_revogados: bool) -> str:
         if novo != str(trecho):
             trecho.replace_with(NavigableString(novo))
 
+    # Ordinal sobrescrito (<sup>o</sup>, <u><sup>o</sup></u>) → º / ª,
+    # para que "Art. 1<sup>o</sup>" vire "Art. 1º" como no restante da base.
+    for sup in sopa.find_all("sup"):
+        conteudo_sup = sup.get_text().strip()
+        if conteudo_sup in ("o", "º", "°"):
+            sup.replace_with(NavigableString("º"))
+        elif conteudo_sup in ("a", "ª"):
+            sup.replace_with(NavigableString("ª"))
+
     for br in sopa.find_all("br"):
         br.replace_with(NavigableString(QUEBRA))
     for celula in sopa.find_all(["td", "th"]):
@@ -327,20 +341,60 @@ def _artigo_por_linha(linhas: list[str]) -> list[str | None]:
     return resultado
 
 
+def _blocos_por_artigo(texto: str) -> list[tuple[str, str]]:
+    """[(nome do artigo, essência do texto do artigo até o próximo)], em ordem.
+    Nomes repetidos (ex.: ADCT recomeça a numeração) recebem sufixo interno."""
+    linhas = texto.splitlines()
+    nomes = _artigo_por_linha(linhas)
+    blocos: list[tuple[str, list[str]]] = []
+    for linha, nome in zip(linhas, nomes):
+        nome = nome or "(cabeçalho/preâmbulo)"
+        if not blocos or blocos[-1][0] != nome:
+            blocos.append((nome, []))
+        blocos[-1][1].append(linha)
+    vistos: dict[str, int] = {}
+    resultado = []
+    for nome, conteudo in blocos:
+        vistos[nome] = vistos.get(nome, 0) + 1
+        chave = nome if vistos[nome] == 1 else f"{nome}#{vistos[nome]}"
+        resultado.append((chave, _essencia("\n".join(conteudo))))
+    return resultado
+
+
 def artigos_alterados(antigo: str, novo: str) -> list[str]:
-    a, b = antigo.splitlines(), novo.splitlines()
-    art_a, art_b = _artigo_por_linha(a), _artigo_por_linha(b)
+    """Artigos cujo texto mudou (ignorando espaços e formatação), incluídos
+    ou suprimidos, na ordem em que aparecem."""
+    velhos = dict(_blocos_por_artigo(antigo))
+    novos = _blocos_por_artigo(novo)
     afetados: list[str] = []
-    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
-        if op == "equal":
-            continue
-        candidatos = art_b[j1:j2] or art_b[max(j1 - 1, 0):j1]
-        candidatos += art_a[i1:i2]
-        for art in candidatos or ["(cabeçalho/preâmbulo)"]:
-            nome = art or "(cabeçalho/preâmbulo)"
-            if nome not in afetados:
-                afetados.append(nome)
-    return afetados
+    for chave, essencia in novos:
+        if velhos.get(chave) != essencia:
+            afetados.append(chave.split("#")[0] + (" (incluído)" if chave not in velhos else ""))
+    chaves_novas = {c for c, _ in novos}
+    afetados += [c.split("#")[0] + " (suprimido)" for c in velhos if c not in chaves_novas]
+    unicos: list[str] = []
+    for a in afetados:
+        if a not in unicos:
+            unicos.append(a)
+    return unicos
+
+
+def _essencia(texto: str) -> str:
+    """Texto reduzido a letras e números, para comparar versões sem contar
+    espaços, maiúsculas, pontuação de formatação ou º/°."""
+    texto = texto.lower().replace("º", "o").replace("°", "o").replace("ª", "a")
+    return re.sub(r"[\W_]+", "", texto)
+
+
+def _tachados(conteudo: bytes) -> int:
+    baixo = conteudo.lower()
+    return baixo.count(b"<strike") + baixo.count(b"<del") + baixo.count(b"line-through")
+
+
+def _limpar_original(conteudo: bytes) -> bytes:
+    """Retira da página o script de segurança que o servidor do Planalto
+    injeta com um código aleatório a cada acesso."""
+    return re.sub(rb'<script id="f5_cspm">.*?</script>', b"", conteudo, flags=re.DOTALL)
 
 
 def registrar_alteracao(norma: dict, descricao: str) -> None:
@@ -380,42 +434,86 @@ def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None
     registro["ultima_tentativa"] = agora().isoformat(timespec="seconds")
 
     anterior = arq_vigente.read_text(encoding="utf-8") if arq_vigente.exists() else None
-    erros = []
+    corpo_anterior = anterior.split("---\n\n", 1)[-1] if anterior else None
+    mesma_conversao = registro.get("versao_conversao") == VERSAO_CONVERSAO
+    essencia_anterior = _essencia(corpo_anterior) if corpo_anterior and mesma_conversao else None
+
+    # O Planalto tem servidores que entregam versões diferentes da mesma página
+    # (uma com as redações antigas tachadas, outra só com o texto atual). Para
+    # não registrar "alterações" que são só troca de servidor, baixa algumas
+    # vezes: se alguma cópia bater com o texto guardado, nada mudou. Se nenhuma
+    # bater, fica a cópia com mais histórico (mais trechos tachados).
+    erros: list[str] = []
+    escolhido: dict | None = None
     for fonte in ([str(html_local)] if html_local else norma["fontes"]):
-        try:
-            conteudo = html_local.read_bytes() if html_local else baixar(fonte)
-            corpo_vigente = html_para_texto(conteudo, manter_revogados=False)
-            corpo_anterior = anterior.split("---\n\n", 1)[-1] if anterior else None
-            conferir(norma, corpo_vigente, corpo_anterior, conteudo)
-            corpo_historico = html_para_texto(conteudo, manter_revogados=True)
+        candidatos: list[dict] = []
+        for tentativa in range(1 if html_local else TENTATIVAS_POR_FONTE):
+            if tentativa:
+                time.sleep(2)
+            try:
+                conteudo = _limpar_original(html_local.read_bytes() if html_local else baixar(fonte))
+                corpo_vigente = html_para_texto(conteudo, manter_revogados=False)
+                conferir(norma, corpo_vigente, corpo_anterior, conteudo)
+            except Exception as e:
+                erros.append(f"{fonte} (tentativa {tentativa + 1}): {e}")
+                continue
+            c = {"fonte": fonte, "conteudo": conteudo, "vigente": corpo_vigente,
+                 "essencia": _essencia(corpo_vigente), "tachados": _tachados(conteudo)}
+            candidatos.append(c)
+            if essencia_anterior and c["essencia"] == essencia_anterior:
+                break
+        if candidatos:
+            iguais = [c for c in candidatos if c["essencia"] == essencia_anterior]
+            escolhido = iguais[0] if iguais else max(candidatos, key=lambda c: c["tachados"])
             break
-        except Exception as e:  # tenta a próxima fonte
-            erros.append(f"{fonte}: {e}")
-    else:
+    if not escolhido:
         registro["situacao"] = "ERRO"
         registro["erro"] = " | ".join(erros)
         print(f"[ERRO] {norma['id']}: {registro['erro']}", file=sys.stderr)
         return
 
-    novo_vigente = cabecalho(norma, fonte, vigente=True) + corpo_vigente
-    novo_historico = cabecalho(norma, fonte, vigente=False) + corpo_historico
+    fonte, conteudo, corpo_vigente = escolhido["fonte"], escolhido["conteudo"], escolhido["vigente"]
+    inalterada = essencia_anterior is not None and escolhido["essencia"] == essencia_anterior
 
-    pasta.mkdir(parents=True, exist_ok=True)
-    if anterior is None:
-        registrar_alteracao(norma, "incluída na base.")
-        registro["ultima_alteracao"] = agora().strftime("%Y-%m-%d")
-    elif registro.get("versao_conversao") != VERSAO_CONVERSAO:
-        pass  # programa mudou: texto refeito, sem registrar como alteração da lei
-    elif anterior.split("---\n\n", 1)[-1] != corpo_vigente:
-        artigos = artigos_alterados(anterior.split("---\n\n", 1)[-1], corpo_vigente)
-        registrar_alteracao(norma, "texto vigente alterado em: " + ", ".join(artigos[:40])
-                            + (" e outros." if len(artigos) > 40 else "."))
-        registro["ultima_alteracao"] = agora().strftime("%Y-%m-%d")
+    # Guardada a versão com histórico e o servidor só entregou a versão sem
+    # histórico: provável troca de servidor, não mudança da lei. Mantém a
+    # guardada por até DIAS_TOLERANCIA dias; depois disso, aceita a nova.
+    registro["aviso"] = None
+    if (not inalterada and essencia_anterior is not None and arq_original.exists()
+            and _tachados(arq_original.read_bytes()) >= 20 and escolhido["tachados"] <= 2):
+        dias = registro.get("dias_versao_divergente", 0) + 1
+        registro["dias_versao_divergente"] = dias
+        if dias <= DIAS_TOLERANCIA:
+            registro["aviso"] = (
+                f"o Planalto entregou só a versão sem histórico ({dias}º dia); "
+                "mantida a versão guardada"
+            )
+            inalterada = True
+    else:
+        registro["dias_versao_divergente"] = 0
 
-    arq_vigente.write_text(novo_vigente, encoding="utf-8")
-    arq_historico.write_text(novo_historico, encoding="utf-8")
-    if not html_local:
-        arq_original.write_bytes(conteudo)
+    if not inalterada:
+        pasta.mkdir(parents=True, exist_ok=True)
+        if anterior is None:
+            registrar_alteracao(norma, "incluída na base.")
+            registro["ultima_alteracao"] = agora().strftime("%Y-%m-%d")
+        elif not mesma_conversao:
+            pass  # programa mudou: texto refeito, sem registrar como alteração da lei
+        else:
+            artigos = artigos_alterados(corpo_anterior, corpo_vigente)
+            registrar_alteracao(norma, "texto vigente alterado em: " + ", ".join(artigos[:40])
+                                + (" e outros." if len(artigos) > 40 else "."))
+            registro["ultima_alteracao"] = agora().strftime("%Y-%m-%d")
+
+        corpo_historico = html_para_texto(conteudo, manter_revogados=True)
+        arq_vigente.write_text(cabecalho(norma, fonte, vigente=True) + corpo_vigente, encoding="utf-8")
+        arq_historico.write_text(cabecalho(norma, fonte, vigente=False) + corpo_historico, encoding="utf-8")
+        if not html_local:
+            arq_original.write_bytes(conteudo)
+    else:
+        # Mesmo texto: mantém os arquivos guardados como estão (evita trocar
+        # de versão de servidor todo dia por diferenças só de formatação).
+        corpo_vigente = corpo_anterior
 
     registro.update({
         "situacao": "OK",
@@ -444,6 +542,8 @@ def escrever_status(normas: list[dict], estado: dict) -> None:
         situacao = r.get("situacao", "—")
         if situacao == "ERRO":
             situacao = "⚠️ ERRO"
+        elif r.get("aviso"):
+            situacao = "OK (ver aviso)"
         coleta = r.get("ultima_coleta_ok", "—")[:10]
         linhas.append(
             f"| {nome} | `{n['esfera']}/{n['id']}` | {situacao} | {coleta} "
@@ -454,6 +554,11 @@ def escrever_status(normas: list[dict], estado: dict) -> None:
     if erros:
         linhas += ["", "## Erros da última execução", ""]
         linhas += [f"- `{i}`: {e}" for i, e in erros]
+    avisos = [(n["id"], estado[n["id"]]["aviso"]) for n in normas
+              if estado.get(n["id"], {}).get("aviso")]
+    if avisos:
+        linhas += ["", "## Avisos", ""]
+        linhas += [f"- `{i}`: {a}" for i, a in avisos]
     STATUS.write_text("\n".join(linhas) + "\n", encoding="utf-8")
 
 
