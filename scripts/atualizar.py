@@ -48,6 +48,11 @@ USER_AGENT = (
 )
 PAUSA_ENTRE_NORMAS = 3  # segundos, para não sobrecarregar os sites oficiais
 
+# Aumente este número sempre que mudar a forma de converter o texto. Na
+# execução seguinte, os textos são refeitos sem que a diferença seja
+# registrada como alteração legislativa em ALTERACOES.md.
+VERSAO_CONVERSAO = 2
+
 # Marcadores internos usados durante a conversão
 PARAGRAFO = " "
 QUEBRA = " "
@@ -317,7 +322,7 @@ def _artigo_por_linha(linhas: list[str]) -> list[str | None]:
     for linha in linhas:
         m = RE_ARTIGO.match(linha)
         if m:
-            atual = "art. " + m.group(1) + (m.group(2) or "").replace(" ", "")
+            atual = "art. " + m.group(1).rstrip(".") + (m.group(2) or "").replace(" ", "")
         resultado.append(atual)
     return resultado
 
@@ -399,6 +404,8 @@ def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None
     if anterior is None:
         registrar_alteracao(norma, "incluída na base.")
         registro["ultima_alteracao"] = agora().strftime("%Y-%m-%d")
+    elif registro.get("versao_conversao") != VERSAO_CONVERSAO:
+        pass  # programa mudou: texto refeito, sem registrar como alteração da lei
     elif anterior.split("---\n\n", 1)[-1] != corpo_vigente:
         artigos = artigos_alterados(anterior.split("---\n\n", 1)[-1], corpo_vigente)
         registrar_alteracao(norma, "texto vigente alterado em: " + ", ".join(artigos[:40])
@@ -413,6 +420,7 @@ def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None
     registro.update({
         "situacao": "OK",
         "erro": None,
+        "versao_conversao": VERSAO_CONVERSAO,
         "fonte": fonte,
         "ultima_coleta_ok": agora().isoformat(timespec="seconds"),
         "artigos": sum(1 for l in corpo_vigente.splitlines() if RE_ARTIGO.match(l)),
