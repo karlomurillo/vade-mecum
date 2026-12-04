@@ -1,0 +1,23 @@
+# Instruções para o Claude — VADE MECUM
+
+Este repositório é a base de legislação do escritório do Dr. Karlo Murillo (advogado, OAB/SC). Serve para o Claude ler e citar o **texto literal** das normas.
+
+## Como consultar
+
+- Comece por `STATUS.md`: diz quais normas existem, em que pasta e se a última coleta deu certo.
+- Texto vigente: `<esfera>/<id>/texto.md`. Procure com `grep -n` (ex.: `grep -n "^Art\. 51" federal/lei-8245-1991/texto.md`) e leia o trecho inteiro com o Read, incluindo parágrafos, incisos e alíneas até o artigo seguinte.
+- Redação revogada ou anterior: `texto-com-revogados.md` (trechos tachados entre `~~ ~~`) e o histórico do Git (`git log -p -- <arquivo>`; o clone é raso, então busque mais histórico com `git fetch --depth=N` quando precisar de datas antigas).
+- Busca temática em todas as normas: `grep -rn -i "garantia" --include=texto.md .`
+
+## Regras ao citar
+
+- Transcreva o texto exatamente como está no arquivo, com a referência completa (artigo, parágrafo, inciso, alínea e norma).
+- Se a norma ou o dispositivo não estiver na base, diga **NÃO ENCONTREI** na base e indique onde conferir. Nunca reconstrua o texto de memória.
+- Se `STATUS.md` mostrar ERRO ou coleta antiga para a norma, avise que o texto pode estar desatualizado.
+- A base é cópia para consulta; o texto oficial é o do Diário Oficial.
+
+## Manutenção
+
+- Normas novas entram pelo `catalogo.yml`; a coleta roda sozinha no GitHub Actions (diária, 06:17 de Brasília, e a cada mudança no catálogo ou nos scripts).
+- O ambiente do Claude não acessa os sites oficiais; quem baixa é o GitHub Actions. Para testar a conversão localmente: `python scripts/atualizar.py --arquivo pagina.html --id <id>`.
+- Nunca coloque dados de clientes neste repositório: ele é público.

@@ -1,2 +1,32 @@
-# vade-mecum
-VADE MECUM BRASIL
+# VADE MECUM BRASIL
+
+Base de legislação do escritório, atualizada automaticamente todos os dias a partir das compilações oficiais (Planalto, Senado, Câmara), para consulta e conferência de texto literal.
+
+> As leis não são protegidas por direito autoral (Lei nº 9.610/1998, art. 8º, IV).
+> Esta base é cópia para consulta: o texto oficial continua sendo o publicado no Diário Oficial.
+
+## Onde está cada coisa
+
+| Caminho | O que é |
+|---|---|
+| [`STATUS.md`](STATUS.md) | Lista das normas, situação da última coleta e data da última alteração |
+| [`ALTERACOES.md`](ALTERACOES.md) | Registro diário das mudanças detectadas, com os artigos alterados |
+| `federal/<norma>/texto.md` | Redação vigente (sem os trechos tachados) |
+| `federal/<norma>/texto-com-revogados.md` | Texto integral, com os trechos revogados entre `~~ ~~` |
+| `federal/<norma>/original.html` | Página oficial exatamente como foi baixada |
+| [`catalogo.yml`](catalogo.yml) | Lista das normas acompanhadas e seus endereços oficiais |
+| `scripts/atualizar.py` | Programa que baixa, converte e registra as mudanças |
+
+As pastas `sc/` e `joinville/` receberão a legislação estadual e municipal.
+
+## Redação anterior
+
+Cada mudança no texto fica gravada no histórico do Git com a data. Para ver a redação vigente numa data passada, abra o arquivo `texto.md` da norma no GitHub e clique em **History**.
+
+## Incluir uma norma
+
+Acrescente um bloco no `catalogo.yml` com `id`, `esfera`, `titulo` e o endereço oficial em `fontes`. A coleta roda sozinha assim que o arquivo é salvo.
+
+## Rodar a atualização na hora
+
+Aba **Actions** → **Atualizar legislação** → **Run workflow**.

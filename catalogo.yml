@@ -1,0 +1,65 @@
+# Catálogo das normas do VADE MECUM.
+#
+# Cada norma tem:
+#   id      → nome da pasta onde o texto fica guardado (esfera/id)
+#   esfera  → federal | sc | joinville
+#   titulo  → nome oficial da norma
+#   apelido → nome usual (opcional)
+#   fontes  → endereços oficiais, em ordem de preferência; o programa usa o
+#             primeiro que responder com o texto da norma.
+#
+# Para incluir uma norma nova, basta acrescentar um bloco aqui.
+
+normas:
+
+  # ---------------------------------------------------------------- federal
+  - id: constituicao-1988
+    esfera: federal
+    titulo: Constituição da República Federativa do Brasil de 1988
+    apelido: CF/88
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm
+      - https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+
+  - id: lei-10406-2002
+    esfera: federal
+    titulo: Lei nº 10.406, de 10 de janeiro de 2002
+    apelido: Código Civil
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/2002/l10406.htm
+
+  - id: lei-13105-2015
+    esfera: federal
+    titulo: Lei nº 13.105, de 16 de março de 2015
+    apelido: Código de Processo Civil
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm
+
+  - id: lei-8245-1991
+    esfera: federal
+    titulo: Lei nº 8.245, de 18 de outubro de 1991
+    apelido: Lei do Inquilinato
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l8245.htm
+
+  - id: lc-214-2025
+    esfera: federal
+    titulo: Lei Complementar nº 214, de 16 de janeiro de 2025
+    apelido: Regulamentação da Reforma Tributária (IBS, CBS e IS)
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
+
+  - id: lei-11196-2005
+    esfera: federal
+    titulo: Lei nº 11.196, de 21 de novembro de 2005
+    apelido: Lei do Bem
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11196.htm
+
+  - id: lei-12846-2013
+    esfera: federal
+    titulo: Lei nº 12.846, de 1º de agosto de 2013
+    apelido: Lei Anticorrupção
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm

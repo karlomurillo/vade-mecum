@@ -1,0 +1,410 @@
+#!/usr/bin/env python3
+"""
+VADE MECUM do escritório — coleta e atualização das normas.
+
+Para cada norma do catalogo.yml:
+  1. baixa a página oficial (tenta as fontes na ordem);
+  2. confere se a página é mesmo a norma (tamanho, artigos, número);
+  3. gera dois textos:
+       texto.md                 → redação vigente (trechos tachados removidos)
+       texto-com-revogados.md   → tudo, com os trechos tachados entre ~~ ~~
+  4. guarda a página original (original.html);
+  5. se o texto vigente mudou, registra em ALTERACOES.md quais artigos mudaram.
+
+No fim, atualiza STATUS.md (situação de cada norma e data da última coleta).
+
+Uso:
+  python scripts/atualizar.py                 # todas as normas
+  python scripts/atualizar.py lei-8245-1991   # só as indicadas
+  python scripts/atualizar.py --arquivo pagina.html --id lei-8245-1991
+                                              # converte um HTML local (teste)
+"""
+
+from __future__ import annotations
+
+import argparse
+import difflib
+import json
+import re
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+import yaml
+from bs4 import BeautifulSoup, Comment, NavigableString, Tag
+
+RAIZ = Path(__file__).resolve().parent.parent
+CATALOGO = RAIZ / "catalogo.yml"
+ESTADO = RAIZ / "estado.json"
+STATUS = RAIZ / "STATUS.md"
+ALTERACOES = RAIZ / "ALTERACOES.md"
+
+BRASILIA = timezone(timedelta(hours=-3))
+USER_AGENT = (
+    "Mozilla/5.0 (compatible; VadeMecumEscritorio/1.0; "
+    "+https://github.com/karlomurillo/vade-mecum)"
+)
+PAUSA_ENTRE_NORMAS = 3  # segundos, para não sobrecarregar os sites oficiais
+
+# Marcadores internos usados durante a conversão
+PARAGRAFO = " "
+QUEBRA = " "
+
+BLOCOS = {
+    "p", "div", "h1", "h2", "h3", "h4", "h5", "h6", "li", "tr", "table",
+    "blockquote", "center", "ul", "ol", "dl", "dt", "dd", "section",
+    "article", "header", "footer", "pre", "hr",
+}
+
+RE_ARTIGO = re.compile(
+    r"^\s*(?:~~)?\s*Art\.?\s*(\d[\d.]*)\s*(?:º|°|o)?\s*(-\s*[A-Z]{1,3})?",
+)
+
+
+# ---------------------------------------------------------------- utilidades
+
+def agora() -> datetime:
+    return datetime.now(BRASILIA)
+
+
+def carregar_catalogo() -> list[dict]:
+    with CATALOGO.open(encoding="utf-8") as f:
+        return yaml.safe_load(f)["normas"]
+
+
+def carregar_estado() -> dict:
+    if ESTADO.exists():
+        return json.loads(ESTADO.read_text(encoding="utf-8"))
+    return {}
+
+
+def salvar_estado(estado: dict) -> None:
+    ESTADO.write_text(
+        json.dumps(estado, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
+        encoding="utf-8",
+    )
+
+
+def pasta_da_norma(norma: dict) -> Path:
+    return RAIZ / norma["esfera"] / norma["id"]
+
+
+def numero_da_norma(titulo: str) -> str | None:
+    """'Lei nº 8.245, de ...' → '8.245'. Usado para conferir a página."""
+    m = re.search(r"n[º°o]\s*([\d.]+)", titulo, re.IGNORECASE)
+    return m.group(1).rstrip(".") if m else None
+
+
+# ---------------------------------------------------------------- download
+
+def baixar(url: str) -> bytes:
+    sessao = requests.Session()
+    sessao.headers.update({
+        "User-Agent": USER_AGENT,
+        "Accept": "text/html,application/xhtml+xml",
+        "Accept-Language": "pt-BR,pt;q=0.9",
+    })
+    ultimo_erro: Exception | None = None
+    for tentativa in range(3):
+        try:
+            r = sessao.get(url, timeout=90)
+            if r.status_code == 200 and r.content:
+                return r.content
+            ultimo_erro = RuntimeError(f"HTTP {r.status_code}")
+        except requests.RequestException as e:
+            ultimo_erro = e
+        time.sleep(5 * (tentativa + 1))
+    raise RuntimeError(f"falha ao baixar {url}: {ultimo_erro}")
+
+
+# ---------------------------------------------------------------- conversão
+
+def _tachado(tag: Tag) -> bool:
+    if tag.name in ("strike", "s", "del"):
+        return True
+    estilo = (tag.get("style") or "").replace(" ", "").lower()
+    return "line-through" in estilo
+
+
+def _tem_ancestral_tachado(tag: Tag) -> bool:
+    pai = tag.parent
+    while isinstance(pai, Tag):
+        if _tachado(pai):
+            return True
+        pai = pai.parent
+    return False
+
+
+def html_para_texto(conteudo: bytes, manter_revogados: bool) -> str:
+    """Converte a página oficial em texto corrido, um parágrafo por bloco."""
+    sopa = BeautifulSoup(conteudo, "lxml")
+
+    for lixo in sopa(["script", "style", "head", "noscript", "iframe"]):
+        lixo.decompose()
+    for comentario in sopa.find_all(string=lambda s: isinstance(s, Comment)):
+        comentario.extract()
+
+    # Trechos tachados: removidos (vigente) ou marcados com ~~ (histórico)
+    tachados = [t for t in sopa.find_all(True) if _tachado(t)]
+    externos = [t for t in tachados if not _tem_ancestral_tachado(t)]
+    for t in externos:
+        if manter_revogados:
+            t.insert(0, NavigableString("~~"))
+            t.append(NavigableString("~~"))
+            t.unwrap()
+        else:
+            t.decompose()
+
+    # Espaços do código-fonte não têm valor: normaliza dentro de cada trecho
+    for trecho in sopa.find_all(string=True):
+        if trecho.parent and trecho.parent.name == "pre":
+            continue
+        novo = re.sub(r"[\s ]+", " ", str(trecho))
+        if novo != str(trecho):
+            trecho.replace_with(NavigableString(novo))
+
+    for br in sopa.find_all("br"):
+        br.replace_with(NavigableString(QUEBRA))
+    for celula in sopa.find_all(["td", "th"]):
+        celula.append(NavigableString(" | "))
+    for bloco in sopa.find_all(BLOCOS):
+        bloco.insert_before(NavigableString(PARAGRAFO))
+        bloco.insert_after(NavigableString(PARAGRAFO))
+
+    corpo = sopa.body or sopa
+    texto = corpo.get_text("")
+
+    linhas: list[str] = []
+    for paragrafo in texto.split(PARAGRAFO):
+        for linha in paragrafo.split(QUEBRA):
+            linha = re.sub(r" {2,}", " ", linha).strip()
+            linha = re.sub(r"(\s*\|\s*)+$", "", linha)  # sobra de tabela
+            linha = re.sub(r"~~\s*~~", "", linha).strip()  # tachado vazio
+            if linha and linha != "~~":
+                linhas.append(linha)
+        linhas.append("")
+
+    # Junta parágrafos, sem linhas em branco repetidas
+    saida: list[str] = []
+    for linha in linhas:
+        if linha == "" and (not saida or saida[-1] == ""):
+            continue
+        saida.append(linha)
+    return "\n".join(saida).strip() + "\n"
+
+
+def cabecalho(norma: dict, fonte: str, vigente: bool) -> str:
+    titulo = norma["titulo"]
+    if norma.get("apelido"):
+        titulo += f" ({norma['apelido']})"
+    if vigente:
+        explicacao = (
+            "Redação vigente: os trechos tachados na compilação oficial "
+            "(revogados ou com redação anterior) foram removidos. "
+            "Para vê-los, abra texto-com-revogados.md."
+        )
+    else:
+        explicacao = (
+            "Texto integral da compilação oficial. Trechos tachados "
+            "(revogados ou com redação anterior) aparecem entre ~~ ~~."
+        )
+    return (
+        f"# {titulo}\n\n"
+        f"> Fonte oficial: {fonte}\n"
+        f"> {explicacao}\n"
+        f"> Cópia para consulta. Não substitui o texto publicado no Diário Oficial.\n\n"
+        f"---\n\n"
+    )
+
+
+def conferir(norma: dict, texto: str, anterior: str | None) -> None:
+    """Recusa páginas que não parecem ser a norma (erro, bloqueio, captcha)."""
+    if len(texto) < 2000:
+        raise ValueError(f"texto curto demais ({len(texto)} caracteres)")
+    artigos = sum(1 for l in texto.splitlines() if RE_ARTIGO.match(l))
+    if artigos < 3:
+        raise ValueError(f"poucos artigos encontrados ({artigos})")
+    numero = numero_da_norma(norma["titulo"])
+    if numero:
+        sem_ponto = numero.replace(".", "")
+        if numero not in texto and sem_ponto not in texto:
+            raise ValueError(f"número da norma ({numero}) não aparece na página")
+    if anterior and len(texto) < 0.6 * len(anterior):
+        raise ValueError(
+            f"texto encolheu demais ({len(texto)} contra {len(anterior)} "
+            "caracteres) — mantida a versão anterior"
+        )
+
+
+# ---------------------------------------------------------------- mudanças
+
+def _artigo_por_linha(linhas: list[str]) -> list[str | None]:
+    atual: str | None = None
+    resultado = []
+    for linha in linhas:
+        m = RE_ARTIGO.match(linha)
+        if m:
+            atual = "art. " + m.group(1) + (m.group(2) or "").replace(" ", "")
+        resultado.append(atual)
+    return resultado
+
+
+def artigos_alterados(antigo: str, novo: str) -> list[str]:
+    a, b = antigo.splitlines(), novo.splitlines()
+    art_a, art_b = _artigo_por_linha(a), _artigo_por_linha(b)
+    afetados: list[str] = []
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if op == "equal":
+            continue
+        candidatos = art_b[j1:j2] or art_b[max(j1 - 1, 0):j1]
+        candidatos += art_a[i1:i2]
+        for art in candidatos or ["(cabeçalho/preâmbulo)"]:
+            nome = art or "(cabeçalho/preâmbulo)"
+            if nome not in afetados:
+                afetados.append(nome)
+    return afetados
+
+
+def registrar_alteracao(norma: dict, descricao: str) -> None:
+    hoje = agora().strftime("%Y-%m-%d")
+    nome = norma["titulo"] + (f" ({norma['apelido']})" if norma.get("apelido") else "")
+    linha = f"- **{nome}** — {descricao}"
+
+    if ALTERACOES.exists():
+        conteudo = ALTERACOES.read_text(encoding="utf-8")
+    else:
+        conteudo = (
+            "# Alterações detectadas\n\n"
+            "Registro automático, do mais recente para o mais antigo. "
+            "O conteúdo exato de cada mudança fica no histórico do Git "
+            "(botão *History* de cada arquivo no GitHub).\n"
+        )
+    titulo_dia = f"## {hoje}"
+    if titulo_dia in conteudo:
+        conteudo = conteudo.replace(titulo_dia + "\n", f"{titulo_dia}\n{linha}\n", 1)
+    else:
+        partes = conteudo.split("\n## ", 1)
+        bloco = f"\n{titulo_dia}\n{linha}\n"
+        conteudo = partes[0].rstrip("\n") + "\n" + bloco
+        if len(partes) == 2:
+            conteudo += "\n## " + partes[1]
+    ALTERACOES.write_text(conteudo, encoding="utf-8")
+
+
+# ---------------------------------------------------------------- processamento
+
+def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None:
+    pasta = pasta_da_norma(norma)
+    arq_vigente = pasta / "texto.md"
+    arq_historico = pasta / "texto-com-revogados.md"
+    arq_original = pasta / "original.html"
+    registro = estado.setdefault(norma["id"], {})
+    registro["ultima_tentativa"] = agora().isoformat(timespec="seconds")
+
+    anterior = arq_vigente.read_text(encoding="utf-8") if arq_vigente.exists() else None
+    erros = []
+    for fonte in ([str(html_local)] if html_local else norma["fontes"]):
+        try:
+            conteudo = html_local.read_bytes() if html_local else baixar(fonte)
+            corpo_vigente = html_para_texto(conteudo, manter_revogados=False)
+            corpo_anterior = anterior.split("---\n\n", 1)[-1] if anterior else None
+            conferir(norma, corpo_vigente, corpo_anterior)
+            corpo_historico = html_para_texto(conteudo, manter_revogados=True)
+            break
+        except Exception as e:  # tenta a próxima fonte
+            erros.append(f"{fonte}: {e}")
+    else:
+        registro["situacao"] = "ERRO"
+        registro["erro"] = " | ".join(erros)
+        print(f"[ERRO] {norma['id']}: {registro['erro']}", file=sys.stderr)
+        return
+
+    novo_vigente = cabecalho(norma, fonte, vigente=True) + corpo_vigente
+    novo_historico = cabecalho(norma, fonte, vigente=False) + corpo_historico
+
+    pasta.mkdir(parents=True, exist_ok=True)
+    if anterior is None:
+        registrar_alteracao(norma, "incluída na base.")
+        registro["ultima_alteracao"] = agora().strftime("%Y-%m-%d")
+    elif anterior.split("---\n\n", 1)[-1] != corpo_vigente:
+        artigos = artigos_alterados(anterior.split("---\n\n", 1)[-1], corpo_vigente)
+        registrar_alteracao(norma, "texto vigente alterado em: " + ", ".join(artigos[:40])
+                            + (" e outros." if len(artigos) > 40 else "."))
+        registro["ultima_alteracao"] = agora().strftime("%Y-%m-%d")
+
+    arq_vigente.write_text(novo_vigente, encoding="utf-8")
+    arq_historico.write_text(novo_historico, encoding="utf-8")
+    if not html_local:
+        arq_original.write_bytes(conteudo)
+
+    registro.update({
+        "situacao": "OK",
+        "erro": None,
+        "fonte": fonte,
+        "ultima_coleta_ok": agora().isoformat(timespec="seconds"),
+        "artigos": sum(1 for l in corpo_vigente.splitlines() if RE_ARTIGO.match(l)),
+        "caracteres": len(corpo_vigente),
+    })
+    print(f"[OK] {norma['id']}: {registro['artigos']} artigos, {registro['caracteres']} caracteres")
+
+
+def escrever_status(normas: list[dict], estado: dict) -> None:
+    linhas = [
+        "# Situação da base",
+        "",
+        f"Última execução: **{agora().strftime('%d/%m/%Y %H:%M')}** (horário de Brasília).",
+        "",
+        "| Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |",
+        "|---|---|---|---|---|---|",
+    ]
+    for n in normas:
+        r = estado.get(n["id"], {})
+        nome = n["titulo"] + (f" — {n['apelido']}" if n.get("apelido") else "")
+        situacao = r.get("situacao", "—")
+        if situacao == "ERRO":
+            situacao = "⚠️ ERRO"
+        coleta = r.get("ultima_coleta_ok", "—")[:10]
+        linhas.append(
+            f"| {nome} | `{n['esfera']}/{n['id']}` | {situacao} | {coleta} "
+            f"| {r.get('ultima_alteracao', '—')} | {r.get('artigos', '—')} |"
+        )
+    erros = [(n["id"], estado[n["id"]]["erro"]) for n in normas
+             if estado.get(n["id"], {}).get("situacao") == "ERRO"]
+    if erros:
+        linhas += ["", "## Erros da última execução", ""]
+        linhas += [f"- `{i}`: {e}" for i, e in erros]
+    STATUS.write_text("\n".join(linhas) + "\n", encoding="utf-8")
+
+
+def main() -> int:
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("ids", nargs="*", help="ids das normas (padrão: todas)")
+    p.add_argument("--arquivo", type=Path, help="HTML local para converter (teste)")
+    p.add_argument("--id", help="id da norma do HTML local")
+    args = p.parse_args()
+
+    normas = carregar_catalogo()
+    estado = carregar_estado()
+
+    if args.arquivo:
+        norma = next(n for n in normas if n["id"] == args.id)
+        processar(norma, estado, html_local=args.arquivo)
+        return 0
+
+    escolhidas = [n for n in normas if not args.ids or n["id"] in args.ids]
+    for i, norma in enumerate(escolhidas):
+        if i:
+            time.sleep(PAUSA_ENTRE_NORMAS)
+        processar(norma, estado)
+
+    salvar_estado(estado)
+    escrever_status(normas, estado)
+    falhas = sum(1 for n in escolhidas if estado[n["id"]]["situacao"] == "ERRO")
+    print(f"Concluído: {len(escolhidas) - falhas} OK, {falhas} com erro.")
+    return 0  # erros ficam no STATUS.md; não derruba a atualização das demais
+
+
+if __name__ == "__main__":
+    sys.exit(main())

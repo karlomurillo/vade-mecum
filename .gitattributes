@@ -1,0 +1,2 @@
+# Páginas originais: guardadas como estão, sem comparação linha a linha
+*.html -diff linguist-generated=true
