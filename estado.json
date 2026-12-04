@@ -1,0 +1,72 @@
+{
+  "constituicao-1988": {
+    "artigos": 428,
+    "caracteres": 704732,
+    "erro": null,
+    "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "situacao": "OK",
+    "ultima_alteracao": "2026-12-04",
+    "ultima_coleta_ok": "2026-12-04T15:58:55-03:00",
+    "ultima_tentativa": "2026-12-04T15:58:49-03:00"
+  },
+  "lc-214-2025": {
+    "artigos": 579,
+    "caracteres": 853515,
+    "erro": null,
+    "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+    "situacao": "OK",
+    "ultima_alteracao": "2026-12-04",
+    "ultima_coleta_ok": "2026-12-04T15:59:55-03:00",
+    "ultima_tentativa": "2026-12-04T15:59:31-03:00"
+  },
+  "lei-10406-2002": {
+    "artigos": 59,
+    "caracteres": 21054,
+    "erro": null,
+    "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406.htm",
+    "situacao": "OK",
+    "ultima_alteracao": "2026-12-04",
+    "ultima_coleta_ok": "2026-12-04T15:59:09-03:00",
+    "ultima_tentativa": "2026-12-04T15:58:58-03:00"
+  },
+  "lei-11196-2005": {
+    "artigos": 139,
+    "caracteres": 187353,
+    "erro": null,
+    "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11196.htm",
+    "situacao": "OK",
+    "ultima_alteracao": "2026-12-04",
+    "ultima_coleta_ok": "2026-12-04T16:00:01-03:00",
+    "ultima_tentativa": "2026-12-04T15:59:58-03:00"
+  },
+  "lei-12846-2013": {
+    "artigos": 31,
+    "caracteres": 22393,
+    "erro": null,
+    "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm",
+    "situacao": "OK",
+    "ultima_alteracao": "2026-12-04",
+    "ultima_coleta_ok": "2026-12-04T16:00:05-03:00",
+    "ultima_tentativa": "2026-12-04T16:00:04-03:00"
+  },
+  "lei-13105-2015": {
+    "artigos": 1073,
+    "caracteres": 581169,
+    "erro": null,
+    "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+    "situacao": "OK",
+    "ultima_alteracao": "2026-12-04",
+    "ultima_coleta_ok": "2026-12-04T15:59:23-03:00",
+    "ultima_tentativa": "2026-12-04T15:59:12-03:00"
+  },
+  "lei-8245-1991": {
+    "artigos": 91,
+    "caracteres": 55412,
+    "erro": null,
+    "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+    "situacao": "OK",
+    "ultima_alteracao": "2026-12-04",
+    "ultima_coleta_ok": "2026-12-04T15:59:28-03:00",
+    "ultima_tentativa": "2026-12-04T15:59:26-03:00"
+  }
+}
