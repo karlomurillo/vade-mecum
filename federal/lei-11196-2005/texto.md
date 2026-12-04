@@ -52,15 +52,15 @@ Art. 2º É beneficiária do Repes a pessoa jurídica que exerça preponderantem
 
 § 1º A receita bruta de que trata o caput deste artigo será considerada após excluídos os impostos e contribuições incidentes sobre a venda.
 
-(Revogado pela Lei nº 12.712, de 2012)
+§ 2 º. (Revogado pela Lei nº 12.712, de 2012)
 
-(Revogado pela Lei nº 11.774, de 2008)
+§ 3º. (Revogado pela Lei nº 11.774, de 2008)
 
 § 4º Não impedirá a fruição do Repes o pedido de habilitação no Redata até a data do deferimento nesse regime. (Incluído pela Lei nº 15.504, de 2026)
 
-(Revogado pela Lei nº 11.774, de 2008)
-(Revogado pela Lei nº 11.774, de 2008)
-(Revogado pela Lei nº 11.774, de 2008)
+Art. 3º. (Revogado pela Lei nº 11.774, de 2008)
+§ 1º. (Revogado pela Lei nº 11.774, de 2008)
+§ 2º. (Revogado pela Lei nº 11.774, de 2008)
 
 Art. 4º No caso de venda ou de importação de bens novos destinados ao desenvolvimento, no País, de software e de serviços de tecnologia da informação, fica suspensa a exigência: (Regulamento) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
 
@@ -219,8 +219,6 @@ Vigência encerrada
 Vigência encerrada
 
 Vigência encerrada
-
-(Incluído pela Medida provisória nº 1.318, de 2025) Vigência encerrada
 
 Vigência encerrada
 
@@ -428,7 +426,7 @@ II - aplica-se a estaleiro naval brasileiro, no caso de aquisição ou importaç
 
 § 4º Para as pessoas jurídicas que fabricam os produtos relacionados no art. 1º da Lei nº 11.529, de 22 de outubro de 2007, os percentuais de que tratam o caput e o § 2º deste artigo ficam reduzidos para 60% (sessenta por cento). (Incluído pela Lei nº 11.774, de 2008)
 
-(Revogado pela Lei nº 12.712, de 2012)
+§ 5º. (Revogado pela Lei nº 12.712, de 2012)
 
 Art. 14. No caso de venda ou de importação de máquinas, aparelhos, instrumentos e equipamentos, novos, fica suspensa a exigência: (Regulamento) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
 
@@ -492,11 +490,11 @@ III - depreciação integral, no próprio ano da aquisição, de máquinas, equi
 
 IV - amortização acelerada, mediante dedução como custo ou despesa operacional, no período de apuração em que forem efetuados, dos dispêndios relativos à aquisição de bens intangíveis, vinculados exclusivamente às atividades de pesquisa tecnológica e desenvolvimento de inovação tecnológica, classificáveis no ativo diferido do beneficiário, para efeito de apuração do IRPJ;
 
-(Revogado pela Lei nº 12.350, de 2010)
+V - (Revogado pela Lei nº 12.350, de 2010)
 
-(Revogado pela Lei nº 12.350, de 2010)
+a) (Revogado pela Lei nº 12.350, de 2010)
 
-(Revogado pela Lei nº 12.350, de 2010)
+b) (Revogado pela Lei nº 12.350, de 2010)
 
 VI - redução a 0 (zero) da alíquota do imposto de renda retido na fonte nas remessas efetuadas para o exterior destinadas ao registro e manutenção de marcas, patentes e cultivares.
 
@@ -508,11 +506,11 @@ VI - redução a 0 (zero) da alíquota do imposto de renda retido na fonte nas r
 
 § 4º Na apuração dos dispêndios realizados com pesquisa tecnológica e desenvolvimento de inovação tecnológica, não serão computados os montantes alocados como recursos não reembolsáveis por órgãos e entidades do Poder Público.
 
-(Revogado pela Lei nº 12.350, de 2010)
+§ 5º. (Revogado pela Lei nº 12.350, de 2010)
 
-(Revogado pela Lei nº 12.350, de 2010)
+I - (Revogado pela Lei nº 12.350, de 2010)
 
-(Revogado pela Lei nº 12.350, de 2010)
+II - (Revogado pela Lei nº 12.350, de 2010)
 
 § 6º A dedução de que trata o inciso I do caput deste artigo aplica-se para efeito de apuração da base de cálculo da Contribuição Social sobre o Lucro Líquido - CSLL.
 
@@ -548,12 +546,6 @@ Art. 19. Sem prejuízo do disposto no art. 17 desta Lei, a partir do ano-calend�
 
 § 6º O disposto no § 5º deste artigo não se aplica à pessoa jurídica referida no § 2º deste artigo.
 
-(Vigência encerrada)
-
-(Vigência encerrada)
-
-(Vigência encerrada)
-
 Art. 19-A. A pessoa jurídica poderá excluir do lucro líquido, para efeito de apuração do lucro real e da base de cálculo da Contribuição Social sobre o Lucro Líquido (CSLL), os dispêndios efetivados em projeto de pesquisa científica e tecnológica e de inovação tecnológica a ser executado por Instituição Científica e Tecnológica (ICT), a que se refere o inciso V do caput do art. 2º da Lei nº 10.973, de 2 de dezembro de 2004 , ou por entidades científicas e tecnológicas privadas, sem fins lucrativos, conforme regulamento. (Redação dada pela Lei nº 12.546, de 2011)
 
 § 1º A exclusão de que trata o caput deste artigo: (Incluído pela Lei nº 11.487, de 2007)
@@ -585,12 +577,6 @@ III - fica limitada ao valor do lucro real e da base de cálculo da CSLL antes d
 § 11. O incentivo fiscal de que trata este artigo não pode ser cumulado com o regime de incentivos fiscais à pesquisa tecnológica e à inovação tecnológica, previsto nos arts. 17 e 19 desta Lei, nem com a dedução a que se refere o inciso II do § 2º do art. 13 da Lei nº 9.249, de 26 de dezembro de 1995, relativamente a projetos desenvolvidos pela ICT com recursos despendidos na forma do caput deste artigo. (Incluído pela Lei nº 11.487, de 2007)
 
 § 12. O Poder Executivo regulamentará este artigo. (Incluído pela Lei nº 11.487, de 2007)
-
-(Vigência encerrada)
-
-(Vigência encerrada)
-
-(Vigência encerrada)
 
 Art. 20. Para fins do disposto neste Capítulo, os valores relativos aos dispêndios incorridos em instalações fixas e na aquisição de aparelhos, máquinas e equipamentos, destinados à utilização em projetos de pesquisa e desenvolvimento tecnológico, metrologia, normalização técnica e avaliação da conformidade, aplicáveis a produtos, processos, sistemas e pessoal, procedimentos de autorização de registros, licenças, homologações e suas formas correlatas, bem como relativos a procedimentos de proteção de propriedade intelectual, poderão ser depreciados ou amortizados na forma da legislação vigente, podendo o saldo não depreciado ou não amortizado ser excluído na determinação do lucro real, no período de apuração em que for concluída sua utilização. (Vigência) (Regulamento)
 
@@ -629,12 +615,6 @@ Art. 26. O disposto neste Capítulo não se aplica às pessoas jurídicas que ut
 § 3º A partir do período de apuração em que ocorrer a dedução de que trata o § 1º deste artigo, o valor da depreciação ou amortização relativo aos dispêndios, conforme o caso, registrado na escrituração comercial deverá ser adicionado ao lucro líquido para efeito de determinação do lucro real. (Incluído pela Lei nº 11.774, de 2008)
 
 § 4º A pessoa jurídica de que trata o caput deste artigo que exercer outras atividades além daquelas que geraram os benefícios ali referidos poderá usufruir, em relação a essas atividades, os benefícios de que trata este Capítulo. (Incluído pela Lei nº 11.774, de 2008)
-
-(Vigência encerrada)
-
-(Vigência encerrada)
-
-(Vigência encerrada)
 
 Art. 27. (VETADO)
 
@@ -686,7 +666,7 @@ Art. 30. As disposições dos arts. 28 e 29 desta. (Vide Lei Complementar nº 21
 
 I - não se aplicam às vendas efetuadas por empresas optantes pelo Simples;
 
-(Revogado pela Lei nº 13.241, de 1941)
+II - (Revogado pela Lei nº 13.241, de 1941)
 
 CAPÍTULO V
 
@@ -1052,23 +1032,23 @@ XII - queijos tipo mussarela, minas, prato, queijo de coalho, ricota e requeijã
 
 ........................................................................................" (NR)
 
-(Revogado pela Lei nº 13.161, de 2015) (Vigência)
+Art. 52. (Revogado pela Lei nº 13.161, de 2015) (Vigência)
 
-(Revogado pela Lei nº 13.161, de 2015) (Vigência)
+I - (Revogado pela Lei nº 13.161, de 2015) (Vigência)
 
-(Revogado pela Lei nº 13.161, de 2015) (Vigência)
+II - (Revogado pela Lei nº 13.161, de 2015) (Vigência)
 
-(Revogado pela Lei nº 13.161, de 2015)
+Parágrafo único. (Revogado pela Lei nº 13.161, de 2015)
 
-(Revogado pela Lei nº 13.161, de 2015) (Vigência)
+Art. 53. (Revogado pela Lei nº 13.161, de 2015) (Vigência)
 
-(Revogado pela Lei nº 13.161, de 2015) (Vigência)
+Parágrafo único. (Revogado pela Lei nº 13.161, de 2015) (Vigência)
 
-(Revogado pela Lei nº 13.161, de 2015) (Vigência)
+Art. 54. (Revogado pela Lei nº 13.161, de 2015) (Vigência)
 
-(Revogado pela Lei nº 13.161, de 2015) (Vigência)
+§ 1º. (Revogado pela Lei nº 13.161, de 2015) (Vigência)
 
-(Revogado pela Lei nº 13.161, de 2015) (Vigência)
+§ 2º. (Revogado pela Lei nº 13.161, de 2015) (Vigência)
 
 Art. 55. A venda ou a importação de máquinas e equipamentos utilizados na fabricação de papéis destinados à impressão de jornais ou de papéis classificados nos códigos 4801.00.10, 4801.00.90, 4802.61.91, 4802.61.99, 4810.19.89 e 4810.22.90, todos da Tipi, destinados à impressão de periódicos, serão efetuadas com suspensão da exigência: (Regulamento) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
 
@@ -1110,43 +1090,29 @@ II - será disciplinada pelo Poder Executivo em regulamento.
 
 ( Vigência encerrada )
 
-( Vigência encerrada )
+Art. 56. (Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
 
-( Vigência encerrada )
+I - (Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
 
-( Vigência encerrada )
+II - (Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
 
-( Vigência encerrada )
+III - (Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
 
-( Vigência encerrada )
+IV - (Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
 
-( Vigência encerrada )
+V - (Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
 
-( Vigência encerrada )
+VI - (Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
 
-(Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
+VII - (Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
 
-(Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
+VIII - (Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
 
-(Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
+Parágrafo único. (Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
 
-(Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
+I - (Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
 
-(Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
-
-(Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
-
-(Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
-
-(Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
-
-(Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
-
-(Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
-
-(Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
-
-(Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
+II - (Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
 
 Art. 56. A Contribuição para o PIS/Pasep e a Cofins devidas pelo produtor ou importador de nafta petroquímica, incidentes sobre a receita bruta decorrente da venda desse produto às centrais petroquímicas, serão calculadas, respectivamente, com base nas alíquotas de: (Redação dada pela Lei nº 12.859, de 2013) (Vide Lei nº 14.183, de 2021) (Vigência) (Vide Decreto nº 11.668, de 2023) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
 
@@ -1180,19 +1146,17 @@ II – às vendas de gás natural e amônia para produção de cianeto de sódio
 
 III – às vendas de eteno, propeno, buteno, butenos, butadieno, orto-xileno, benzeno, tolueno, isopreno, paraxileno, n-parafina, óleo de palmiste, cumeno e 1,2-dicloroetano, efetuadas por indústrias químicas, para serem utilizados como insumo na produção de polietileno, polipropileno, dicloroetano, etilbenzeno, óxido de eteno, monômero de cloreto de vinila, policloreto de vinila em suspensão, policloreto de vinila em emulsão, estireno, acrilonitrila, acetonitrila, octanol, EK FILM 10 – trímeros, álcoois secundários, resinas estireno-acrilato e estireno-butadieno, látex SB, anidrido ftálico, ácido fumárico, alquilados pesados, alquilbenzeno linear, anidrido maléico, n-butanol, iso-butanol, ácido 2EH, ácido tereftálico – PTA, fenol e seus derivados, acetona e seus derivados, ácidos graxos destilados, álcoois graxos e glicerinas. (Incluído pela Lei Complementar nº 228, de 2026)
 
-(Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
+Art. 57. (Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
 
-(Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
+§ 1º. (Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
 
-(Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
+§ 2º. (Revogado pela Medida Provisória nº 1.095, de 2021) Produção de efeitos
 
 Art. 57. Na apuração da Contribuição para o PIS/Pasep e da Cofins no regime de não-cumulatividade, a central petroquímica poderá descontar créditos calculados às alíquotas de 1,65% (um inteiro e sessenta e cinco centésimos por cento) e 7,6% (sete inteiros e seis décimos por cento), respectivamente, decorrentes de aquisição ou importação de nafta petroquímica. (Vide Medida Provisória nº 1.034, de 2021) Vigência (Vide Lei nº 14.183, de 2021) (Vigência) (Vide Decreto nº 11.668, de 2023) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
 
 § 1º Na hipótese de a central petroquímica revender a nafta petroquímica adquirida na forma do art. 56 desta Lei ou importada na forma do § 15 do art. 8º da Lei nº 10.865, de 30 de abril de 2004, o crédito de que trata o caput deste artigo será calculado mediante a aplicação das alíquotas previstas no art. 56 desta Lei e no § 15 do art. 8º da Lei nº 10.865, de 30 de abril de 2004, para o respectivo período de apuração. (Redação dada pela Lei nº 14.183, de 2021) (Produção de efeitos) (Vide Lei nº 14.183, de 2021) (Vigência)
 
 § 2º ( Revogado ) (Redação dada pela Lei nº 12.859, de 2013) (Vide Lei nº 14.183, de 2021) (Vigência)
-
-( Vigência encerrada )
 
 Art. 57-A. O disposto no art. 57 aplica-se também às aquisições dos produtos cujas vendas são referidas nos incisos do parágrafo único do art. 56. (Incluído pela Lei nº 12.859, de 2013) (Vide Lei nº 14.183, de 2021) (Vigência) (Vide Decreto nº 11.668, de 2023) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
 
@@ -1208,15 +1172,13 @@ I - compensado com débitos próprios, vencidos ou vincendos, relativos a impost
 
 II - ressarcido em espécie, observada a legislação específica aplicável à matéria. (Incluído pela Lei nº 12.859, de 2013) (Vide Medida Provisória nº 694, de 2015) (Produção de efeitos) (Vigência encerrada) (Vide Lei nº 14.183, de 2021) (Vigência) Vigência encerrada
 
-( Vigência encerrada )
+Art. 57-B. (Revogado pela Lei nº 14.374, de 2022)
 
-(Revogado pela Lei nº 14.374, de 2022)
+§ 1º. (Revogado pela Lei nº 14.374, de 2022)
 
-(Revogado pela Lei nº 14.374, de 2022)
+§ 2º. (Revogado pela Lei nº 14.374, de 2022)
 
-(Revogado pela Lei nº 14.374, de 2022)
-
-(Revogado pela Lei nº 14.374, de 2022)
+§ 3º. (Revogado pela Lei nº 14.374, de 2022)
 
 Art. 57-C. As centrais petroquímicas e as indústrias químicas que apurarem créditos na forma prevista nos arts. 57 e 57-A desta Lei deverão firmar termo no qual se comprometerão a: (Incluído pela Lei nº 14.374, de 2022) (Vide Decreto nº 11.668, de 2023) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
 
@@ -1274,7 +1236,7 @@ II - fixadas para a gasolina, quando a nafta petroquímica for destinada à prod
 
 § 3º (Revogado)." (NR)
 
-(Revogado Lei nº 12.995, de 2014) (Vigência)
+Art. 60. (Revogado Lei nº 12.995, de 2014) (Vigência)
 
 Art. 61. O disposto no art. 33, § 2º , inciso I, do Decreto-Lei nº 1.593, de 21 de dezembro de 1977, também se aplica aos demais produtos sujeitos ao selo de controle a que se refere o art. 46 da Lei nº 4.502, de 30 de novembro de 1964. (Vigência)
 
@@ -1513,23 +1475,23 @@ Art. 83. Aplica-se aos planos e seguros de que trata o art. 76 desta Lei o dispo
 
 Parágrafo único. Fica responsável pela retenção e recolhimento dos impostos e contribuições incidentes sobre as aplicações efetuadas nos fundos de investimento de que trata o art. 76 desta Lei a entidade aberta de previdência complementar ou a sociedade seguradora que comercializar ou administrar o plano ou o seguro enquadrado na estrutura prevista no mencionado artigo, bem como pelo cumprimento das obrigações acessórias decorrentes dessa responsabilidade.
 
-(Revogado pela Lei nº 14.652, de 2023)
+Art. 84. (Revogado pela Lei nº 14.652, de 2023)
 
-(Revogado pela Lei nº 14.652, de 2023)
+§ 1º. (Revogado pela Lei nº 14.652, de 2023)
 
-(Revogado pela Lei nº 14.652, de 2023)
+I - (Revogado pela Lei nº 14.652, de 2023)
 
-(Revogado pela Lei nº 14.652, de 2023)
+II - (Revogado pela Lei nº 14.652, de 2023)
 
-(Revogado pela Lei nº 14.652, de 2023)
+§ 2º. (Revogado pela Lei nº 14.652, de 2023)
 
-(Revogado pela Lei nº 14.652, de 2023)
+Art. 85. (Revogado pela Lei nº 14.652, de 2023)
 
-(Revogado pela Lei nº 14.652, de 2023)
+Art. 86. (Revogado pela Lei nº 14.652, de 2023)
 
-(Revogado pela Lei nº 14.652, de 2023)
+Parágrafo único. (Revogado pela Lei nº 14.652, de 2023)
 
-(Revogado pela Lei nº 14.652, de 2023)
+Art. 87. (Revogado pela Lei nº 14.652, de 2023)
 
 Art. 88. As instituições autorizadas pela Comissão de Valores Mobiliários – CVM para o exercício da administração de carteira de títulos e valores mobiliários ficam autorizadas a constituir fundos de investimento que permitam a cessão de suas quotas em garantia de locação imobiliária. (Vigência)
 
@@ -1647,7 +1609,7 @@ II – 60 (sessenta) prestações mensais e consecutivas, se relativos às contr
 
 § 2º Os débitos ainda não constituídos deverão ser confessados, de forma irretratável e irrevogável.
 
-(Revogado pela Lei nº 11.960, de 2009)
+§ 3º. (Revogado pela Lei nº 11.960, de 2009)
 
 § 4º Caso a prestação não seja paga na data do vencimento, serão retidos e repassados à Receita Federal do Brasil recursos do Fundo de Participação dos Municípios suficientes para sua quitação. (Redação dada pela Lei nº 11.960, de 2009)
 
@@ -2019,7 +1981,7 @@ VIII - o contrato de cessão disporá sobre a devolução à concessionária dos
 
 Parágrafo único. Para os fins deste artigo, serão considerados contratos de longo prazo aqueles cujas obrigações tenham prazo médio de vencimento superior a 5 (cinco) anos."
 
-(Revogado pela Lei nº 15.235, de 2025)
+Art. 121. (Revogado pela Lei nº 15.235, de 2025)
 
 Art. 122. O art. 199 da Lei nº 11.101, de 9 de fevereiro de 2005, passa a vigorar com a seguinte redação:
 
@@ -2081,9 +2043,9 @@ Parágrafo único. (VETADO)
 
 Art. 130. (VETADO)
 
-(Revogado pela Lei nº 11.482, de 2007)
+Art. 131. (Revogado pela Lei nº 11.482, de 2007)
 
-(Revogado pela Lei nº 11.482, de 2007)
+Parágrafo único. (Revogado pela Lei nº 11.482, de 2007)
 
 CAPÍTULO XVII
 

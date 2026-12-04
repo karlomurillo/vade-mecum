@@ -6,58 +6,58 @@
     "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
     "situacao": "OK",
     "ultima_alteracao": "2026-12-04",
-    "ultima_coleta_ok": "2026-12-04T15:58:55-03:00",
-    "ultima_tentativa": "2026-12-04T15:58:49-03:00"
+    "ultima_coleta_ok": "2026-12-04T16:04:37-03:00",
+    "ultima_tentativa": "2026-12-04T16:04:17-03:00"
   },
   "lc-214-2025": {
-    "artigos": 579,
-    "caracteres": 853515,
+    "artigos": 580,
+    "caracteres": 853703,
     "erro": null,
     "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
     "situacao": "OK",
     "ultima_alteracao": "2026-12-04",
-    "ultima_coleta_ok": "2026-12-04T15:59:55-03:00",
-    "ultima_tentativa": "2026-12-04T15:59:31-03:00"
+    "ultima_coleta_ok": "2026-12-04T16:06:42-03:00",
+    "ultima_tentativa": "2026-12-04T16:05:15-03:00"
   },
   "lei-10406-2002": {
-    "artigos": 59,
-    "caracteres": 21054,
+    "artigos": 2083,
+    "caracteres": 636441,
     "erro": null,
-    "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406.htm",
+    "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
     "situacao": "OK",
     "ultima_alteracao": "2026-12-04",
-    "ultima_coleta_ok": "2026-12-04T15:59:09-03:00",
-    "ultima_tentativa": "2026-12-04T15:58:58-03:00"
+    "ultima_coleta_ok": "2026-12-04T16:04:44-03:00",
+    "ultima_tentativa": "2026-12-04T16:04:40-03:00"
   },
   "lei-11196-2005": {
-    "artigos": 139,
-    "caracteres": 187353,
+    "artigos": 153,
+    "caracteres": 187272,
     "erro": null,
     "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11196.htm",
     "situacao": "OK",
     "ultima_alteracao": "2026-12-04",
-    "ultima_coleta_ok": "2026-12-04T16:00:01-03:00",
-    "ultima_tentativa": "2026-12-04T15:59:58-03:00"
+    "ultima_coleta_ok": "2026-12-04T16:06:48-03:00",
+    "ultima_tentativa": "2026-12-04T16:06:45-03:00"
   },
   "lei-12846-2013": {
     "artigos": 31,
-    "caracteres": 22393,
+    "caracteres": 21733,
     "erro": null,
     "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm",
     "situacao": "OK",
     "ultima_alteracao": "2026-12-04",
-    "ultima_coleta_ok": "2026-12-04T16:00:05-03:00",
-    "ultima_tentativa": "2026-12-04T16:00:04-03:00"
+    "ultima_coleta_ok": "2026-12-04T16:06:52-03:00",
+    "ultima_tentativa": "2026-12-04T16:06:51-03:00"
   },
   "lei-13105-2015": {
-    "artigos": 1073,
-    "caracteres": 581169,
+    "artigos": 1074,
+    "caracteres": 581231,
     "erro": null,
     "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
     "situacao": "OK",
     "ultima_alteracao": "2026-12-04",
-    "ultima_coleta_ok": "2026-12-04T15:59:23-03:00",
-    "ultima_tentativa": "2026-12-04T15:59:12-03:00"
+    "ultima_coleta_ok": "2026-12-04T16:05:07-03:00",
+    "ultima_tentativa": "2026-12-04T16:04:47-03:00"
   },
   "lei-8245-1991": {
     "artigos": 91,
@@ -66,7 +66,7 @@
     "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
     "situacao": "OK",
     "ultima_alteracao": "2026-12-04",
-    "ultima_coleta_ok": "2026-12-04T15:59:28-03:00",
-    "ultima_tentativa": "2026-12-04T15:59:26-03:00"
+    "ultima_coleta_ok": "2026-12-04T16:05:12-03:00",
+    "ultima_tentativa": "2026-12-04T16:05:10-03:00"
   }
 }
