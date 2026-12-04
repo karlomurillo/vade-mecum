@@ -137,9 +137,41 @@ def _tem_ancestral_tachado(tag: Tag) -> bool:
     return False
 
 
+def codificacao(conteudo: bytes) -> str:
+    """Codificação da página. Sem declaração, não deixa a biblioteca adivinhar
+    (ela erra nas páginas do Planalto): usa UTF-8 se for válido, senão
+    Windows-1252, o padrão dos sites oficiais antigos."""
+    m = re.search(rb'charset\s*=\s*["\']?([\w-]+)', conteudo[:5000], re.IGNORECASE)
+    if m:
+        declarada = m.group(1).decode("ascii", "ignore").lower()
+        if declarada in ("iso-8859-1", "latin-1", "latin1", "us-ascii", "ascii"):
+            return "windows-1252"  # os navegadores tratam assim
+        return declarada
+    try:
+        conteudo.decode("utf-8")
+        return "utf-8"
+    except UnicodeDecodeError:
+        return "windows-1252"
+
+
+# Início de dispositivo (artigo, parágrafo, inciso, alínea), para manter o
+# número quando o dispositivo inteiro foi revogado e tachado.
+RE_DISPOSITIVO = re.compile(
+    r"^\s*(Art\.?\s*\d[\d.]*\s*(?:º|°|o)?(?:\s*-\s*[A-Z]{1,3})?\s*\.?"
+    r"|§\s*\d+\s*(?:º|°|o)?(?:\s*-\s*[A-Z]{1,3})?\s*\.?"
+    r"|Parágrafo único\.?"
+    r"|[IVXLCDM]+(?:\s*-\s*[A-Z])?\s*[-–—]"
+    r"|[a-z]\))"
+)
+REVOGADO_INI, REVOGADO_FIM = "", ""
+
+
 def html_para_texto(conteudo: bytes, manter_revogados: bool) -> str:
     """Converte a página oficial em texto corrido, um parágrafo por bloco."""
-    sopa = BeautifulSoup(conteudo, "lxml")
+    # Algumas páginas do Planalto (ex.: Código Civil) têm </body></html> no
+    # meio do texto; o leitor pararia ali. Esses fechamentos são descartados.
+    conteudo = re.sub(rb"</\s*(?:body|html)\s*>", b"", conteudo, flags=re.IGNORECASE)
+    sopa = BeautifulSoup(conteudo, "lxml", from_encoding=codificacao(conteudo))
 
     for lixo in sopa(["script", "style", "head", "noscript", "iframe"]):
         lixo.decompose()
@@ -155,7 +187,11 @@ def html_para_texto(conteudo: bytes, manter_revogados: bool) -> str:
             t.append(NavigableString("~~"))
             t.unwrap()
         else:
-            t.decompose()
+            # Guarda só o número do dispositivo; se a linha não tiver mais
+            # nada fora do tachado (redação antiga seguida da nova), ela some.
+            m = RE_DISPOSITIVO.match(t.get_text(" "))
+            marca = REVOGADO_INI + (m.group(1).strip() if m else "") + REVOGADO_FIM
+            t.replace_with(NavigableString(marca))
 
     # Espaços do código-fonte não têm valor: normaliza dentro de cada trecho
     for trecho in sopa.find_all(string=True):
@@ -182,6 +218,7 @@ def html_para_texto(conteudo: bytes, manter_revogados: bool) -> str:
             linha = re.sub(r" {2,}", " ", linha).strip()
             linha = re.sub(r"(\s*\|\s*)+$", "", linha)  # sobra de tabela
             linha = re.sub(r"~~\s*~~", "", linha).strip()  # tachado vazio
+            linha = _resolver_revogados(linha)
             if linha and linha != "~~":
                 linhas.append(linha)
         linhas.append("")
@@ -193,6 +230,31 @@ def html_para_texto(conteudo: bytes, manter_revogados: bool) -> str:
             continue
         saida.append(linha)
     return "\n".join(saida).strip() + "\n"
+
+
+def _resolver_revogados(linha: str) -> str:
+    """Linha só com tachado → some. Linha com tachado + nota de revogação →
+    'Art. 194. (Revogado pela Lei ...)'."""
+    if REVOGADO_INI not in linha:
+        return linha
+    padrao = re.escape(REVOGADO_INI) + r"(.*?)" + re.escape(REVOGADO_FIM)
+    sem_tachado = re.sub(r"\s{2,}", " ", re.sub(padrao, "", linha)).strip()
+    resto = sem_tachado.strip(" .;,:")
+    if not resto:
+        return ""
+    numeros = [n for n in re.findall(padrao, linha) if n]
+    if not numeros or not resto.startswith("("):
+        return sem_tachado
+    # Sobrou só nota. Se é de revogação/veto, o dispositivo deixou de existir:
+    # repõe o número ("Art. 194. (Revogado pela ...)"). Outras notas, como
+    # "(Vigência encerrada)" de MP caduca, referem-se à redação tachada e
+    # ficam só no texto-com-revogados.
+    if not re.match(r"\(\s*(Revogad|Vetad|Suprimid|Exclu[ií]d)", resto, re.IGNORECASE):
+        return ""
+    numero = numeros[0]
+    if numero[-1] not in ".-–—)":
+        numero += "."
+    return f"{numero} {resto}".strip()
 
 
 def cabecalho(norma: dict, fonte: str, vigente: bool) -> str:
@@ -219,13 +281,22 @@ def cabecalho(norma: dict, fonte: str, vigente: bool) -> str:
     )
 
 
-def conferir(norma: dict, texto: str, anterior: str | None) -> None:
-    """Recusa páginas que não parecem ser a norma (erro, bloqueio, captcha)."""
+def conferir(norma: dict, texto: str, anterior: str | None, html: bytes = b"") -> None:
+    """Recusa páginas que não parecem ser a norma (erro, bloqueio, captcha)
+    e conversões que perderam parte do texto."""
     if len(texto) < 2000:
         raise ValueError(f"texto curto demais ({len(texto)} caracteres)")
     artigos = sum(1 for l in texto.splitlines() if RE_ARTIGO.match(l))
     if artigos < 3:
         raise ValueError(f"poucos artigos encontrados ({artigos})")
+    # O Planalto marca cada artigo com uma âncora <a name="artNN">. Se a
+    # conversão trouxe bem menos artigos do que âncoras, o texto foi cortado.
+    ancoras = len(set(re.findall(rb'name="?art(\d+)', html, flags=re.IGNORECASE)))
+    if ancoras >= 20 and artigos < 0.8 * ancoras:
+        raise ValueError(
+            f"conversão incompleta: {artigos} artigos no texto para "
+            f"{ancoras} âncoras de artigo na página"
+        )
     numero = numero_da_norma(norma["titulo"])
     if numero:
         sem_ponto = numero.replace(".", "")
@@ -310,7 +381,7 @@ def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None
             conteudo = html_local.read_bytes() if html_local else baixar(fonte)
             corpo_vigente = html_para_texto(conteudo, manter_revogados=False)
             corpo_anterior = anterior.split("---\n\n", 1)[-1] if anterior else None
-            conferir(norma, corpo_vigente, corpo_anterior)
+            conferir(norma, corpo_vigente, corpo_anterior, conteudo)
             corpo_historico = html_para_texto(conteudo, manter_revogados=True)
             break
         except Exception as e:  # tenta a próxima fonte
