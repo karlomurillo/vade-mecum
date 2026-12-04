@@ -37,11 +37,11 @@ DAS PESSOAS NATURAIS
 CAPÍTULO I
 Da Personalidade e da Capacidade
 
-Art. 1 o Toda pessoa é capaz de direitos e deveres na ordem civil.
+Art. 1 º Toda pessoa é capaz de direitos e deveres na ordem civil.
 
-Art. 2 o A personalidade civil da pessoa começa do nascimento com vida; mas a lei põe a salvo, desde a concepção, os direitos do nascituro.
+Art. 2 º A personalidade civil da pessoa começa do nascimento com vida; mas a lei põe a salvo, desde a concepção, os direitos do nascituro.
 
-Art. 3 o São absolutamente incapazes de exercer pessoalmente os atos da vida civil os menores de 16 (dezesseis) anos. (Redação dada pela Lei nº 13.146, de 2015) (Vigência)
+Art. 3 º São absolutamente incapazes de exercer pessoalmente os atos da vida civil os menores de 16 (dezesseis) anos. (Redação dada pela Lei nº 13.146, de 2015) (Vigência)
 
 I - (Revogado) ; (Redação dada pela Lei nº 13.146, de 2015) (Vigência)
 
@@ -49,7 +49,7 @@ II - (Revogado) ; (Redação dada pela Lei nº 13.146, de 2015) (Vigência)
 
 III - (Revogado) . (Redação dada pela Lei nº 13.146, de 2015) (Vigência)
 
-Art. 4 o São incapazes, relativamente a certos atos ou à maneira de os exercer: (Redação dada pela Lei nº 13.146, de 2015) (Vigência)
+Art. 4 º São incapazes, relativamente a certos atos ou à maneira de os exercer: (Redação dada pela Lei nº 13.146, de 2015) (Vigência)
 
 I - os maiores de dezesseis e menores de dezoito anos;
 
@@ -61,7 +61,7 @@ IV - os pródigos.
 
 Parágrafo único. A capacidade dos indígenas será regulada por legislação especial. (Redação dada pela Lei nº 13.146, de 2015) (Vigência)
 
-Art. 5 o A menoridade cessa aos dezoito anos completos, quando a pessoa fica habilitada à prática de todos os atos da vida civil.
+Art. 5 º A menoridade cessa aos dezoito anos completos, quando a pessoa fica habilitada à prática de todos os atos da vida civil.
 
 Parágrafo único. Cessará, para os menores, a incapacidade:
 
@@ -75,9 +75,9 @@ IV - pela colação de grau em curso de ensino superior;
 
 V - pelo estabelecimento civil ou comercial, ou pela existência de relação de emprego, desde que, em função deles, o menor com dezesseis anos completos tenha economia própria.
 
-Art. 6 o A existência da pessoa natural termina com a morte; presume-se esta, quanto aos ausentes, nos casos em que a lei autoriza a abertura de sucessão definitiva.
+Art. 6 º A existência da pessoa natural termina com a morte; presume-se esta, quanto aos ausentes, nos casos em que a lei autoriza a abertura de sucessão definitiva.
 
-Art. 7 o Pode ser declarada a morte presumida, sem decretação de ausência:
+Art. 7 º Pode ser declarada a morte presumida, sem decretação de ausência:
 
 I - se for extremamente provável a morte de quem estava em perigo de vida;
 
@@ -85,9 +85,9 @@ II - se alguém, desaparecido em campanha ou feito prisioneiro, não for encontr
 
 Parágrafo único. A declaração da morte presumida, nesses casos, somente poderá ser requerida depois de esgotadas as buscas e averiguações, devendo a sentença fixar a data provável do falecimento.
 
-Art. 8 o Se dois ou mais indivíduos falecerem na mesma ocasião, não se podendo averiguar se algum dos comorientes precedeu aos outros, presumir-se-ão simultaneamente mortos.
+Art. 8 º Se dois ou mais indivíduos falecerem na mesma ocasião, não se podendo averiguar se algum dos comorientes precedeu aos outros, presumir-se-ão simultaneamente mortos.
 
-Art. 9 o Serão registrados em registro público:
+Art. 9 º Serão registrados em registro público:
 
 I - os nascimentos, casamentos e óbitos;
 
@@ -152,11 +152,11 @@ Art. 24. O juiz, que nomear o curador, fixar-lhe-á os poderes e obrigações, c
 
 Art. 25. O cônjuge do ausente, sempre que não esteja separado judicialmente, ou de fato por mais de dois anos antes da declaração da ausência, será o seu legítimo curador.
 
-§ 1 o Em falta do cônjuge, a curadoria dos bens do ausente incumbe aos pais ou aos descendentes, nesta ordem, não havendo impedimento que os iniba de exercer o cargo.
+§ 1 º Em falta do cônjuge, a curadoria dos bens do ausente incumbe aos pais ou aos descendentes, nesta ordem, não havendo impedimento que os iniba de exercer o cargo.
 
-§ 2 o Entre os descendentes, os mais próximos precedem os mais remotos.
+§ 2 º Entre os descendentes, os mais próximos precedem os mais remotos.
 
-§ 3 o Na falta das pessoas mencionadas, compete ao juiz a escolha do curador.
+§ 3 º Na falta das pessoas mencionadas, compete ao juiz a escolha do curador.
 
 Seção II
 Da Sucessão Provisória
@@ -175,17 +175,17 @@ IV - os credores de obrigações vencidas e não pagas.
 
 Art. 28. A sentença que determinar a abertura da sucessão provisória só produzirá efeito cento e oitenta dias depois de publicada pela imprensa; mas, logo que passe em julgado, proceder-se-á à abertura do testamento, se houver, e ao inventário e partilha dos bens, como se o ausente fosse falecido.
 
-§ 1 o Findo o prazo a que se refere o art. 26, e não havendo interessados na sucessão provisória, cumpre ao Ministério Público requerê-la ao juízo competente.
+§ 1 º Findo o prazo a que se refere o art. 26, e não havendo interessados na sucessão provisória, cumpre ao Ministério Público requerê-la ao juízo competente.
 
-§ 2 o Não comparecendo herdeiro ou interessado para requerer o inventário até trinta dias depois de passar em julgado a sentença que mandar abrir a sucessão provisória, proceder-se-á à arrecadação dos bens do ausente pela forma estabelecida nos arts. 1.819 a 1.823.
+§ 2 º Não comparecendo herdeiro ou interessado para requerer o inventário até trinta dias depois de passar em julgado a sentença que mandar abrir a sucessão provisória, proceder-se-á à arrecadação dos bens do ausente pela forma estabelecida nos arts. 1.819 a 1.823.
 
 Art. 29. Antes da partilha, o juiz, quando julgar conveniente, ordenará a conversão dos bens móveis, sujeitos a deterioração ou a extravio, em imóveis ou em títulos garantidos pela União.
 
 Art. 30. Os herdeiros, para se imitirem na posse dos bens do ausente, darão garantias da restituição deles, mediante penhores ou hipotecas equivalentes aos quinhões respectivos.
 
-§ 1 o Aquele que tiver direito à posse provisória, mas não puder prestar a garantia exigida neste artigo, será excluído, mantendo-se os bens que lhe deviam caber sob a administração do curador, ou de outro herdeiro designado pelo juiz, e que preste essa garantia.
+§ 1 º Aquele que tiver direito à posse provisória, mas não puder prestar a garantia exigida neste artigo, será excluído, mantendo-se os bens que lhe deviam caber sob a administração do curador, ou de outro herdeiro designado pelo juiz, e que preste essa garantia.
 
-§ 2 o Os ascendentes, os descendentes e o cônjuge, uma vez provada a sua qualidade de herdeiros, poderão, independentemente de garantia, entrar na posse dos bens do ausente.
+§ 2 º Os ascendentes, os descendentes e o cônjuge, uma vez provada a sua qualidade de herdeiros, poderão, independentemente de garantia, entrar na posse dos bens do ausente.
 
 Art. 31. Os imóveis do ausente só se poderão alienar, não sendo por desapropriação, ou hipotecar, quando o ordene o juiz, para lhes evitar a ruína.
 
@@ -367,9 +367,9 @@ Art. 60. A convocação dos órgãos deliberativos far-se-á na forma do estatut
 
 Art. 61. Dissolvida a associação, o remanescente do seu patrimônio líquido, depois de deduzidas, se for o caso, as quotas ou frações ideais referidas no parágrafo único do art. 56, será destinado à entidade de fins não econômicos designada no estatuto, ou, omisso este, por deliberação dos associados, à instituição municipal, estadual ou federal, de fins idênticos ou semelhantes.
 
-§ 1 o Por cláusula do estatuto ou, no seu silêncio, por deliberação dos associados, podem estes, antes da destinação do remanescente referida neste artigo, receber em restituição, atualizado o respectivo valor, as contribuições que tiverem prestado ao patrimônio da associação.
+§ 1 º Por cláusula do estatuto ou, no seu silêncio, por deliberação dos associados, podem estes, antes da destinação do remanescente referida neste artigo, receber em restituição, atualizado o respectivo valor, as contribuições que tiverem prestado ao patrimônio da associação.
 
-§ 2 o Não existindo no Município, no Estado, no Distrito Federal ou no Território, em que a associação tiver sede, instituição nas condições indicadas neste artigo, o que remanescer do seu patrimônio se devolverá à Fazenda do Estado, do Distrito Federal ou da União.
+§ 2 º Não existindo no Município, no Estado, no Distrito Federal ou no Território, em que a associação tiver sede, instituição nas condições indicadas neste artigo, o que remanescer do seu patrimônio se devolverá à Fazenda do Estado, do Distrito Federal ou da União.
 
 CAPÍTULO III
 DAS FUNDAÇÕES
@@ -451,9 +451,9 @@ III - do Município, o lugar onde funcione a administração municipal;
 
 IV - das demais pessoas jurídicas, o lugar onde funcionarem as respectivas diretorias e administrações, ou onde elegerem domicílio especial no seu estatuto ou atos constitutivos.
 
-§ 1 o Tendo a pessoa jurídica diversos estabelecimentos em lugares diferentes, cada um deles será considerado domicílio para os atos nele praticados.
+§ 1 º Tendo a pessoa jurídica diversos estabelecimentos em lugares diferentes, cada um deles será considerado domicílio para os atos nele praticados.
 
-§ 2 o Se a administração, ou diretoria, tiver a sede no estrangeiro, haver-se-á por domicílio da pessoa jurídica, no tocante às obrigações contraídas por cada uma das suas agências, o lugar do estabelecimento, sito no Brasil, a que ela corresponder.
+§ 2 º Se a administração, ou diretoria, tiver a sede no estrangeiro, haver-se-á por domicílio da pessoa jurídica, no tocante às obrigações contraídas por cada uma das suas agências, o lugar do estabelecimento, sito no Brasil, a que ela corresponder.
 
 Art. 76. Têm domicílio necessário o incapaz, o servidor público, o militar, o marítimo e o preso.
 
@@ -542,11 +542,11 @@ Art. 95. Apesar de ainda não separados do bem principal, os frutos e produtos p
 
 Art. 96. As benfeitorias podem ser voluptuárias, úteis ou necessárias.
 
-§ 1 o São voluptuárias as de mero deleite ou recreio, que não aumentam o uso habitual do bem, ainda que o tornem mais agradável ou sejam de elevado valor.
+§ 1 º São voluptuárias as de mero deleite ou recreio, que não aumentam o uso habitual do bem, ainda que o tornem mais agradável ou sejam de elevado valor.
 
-§ 2 o São úteis as que aumentam ou facilitam o uso do bem.
+§ 2 º São úteis as que aumentam ou facilitam o uso do bem.
 
-§ 3 o São necessárias as que têm por fim conservar o bem ou evitar que se deteriore.
+§ 3 º São necessárias as que têm por fim conservar o bem ou evitar que se deteriore.
 
 Art. 97. Não se consideram benfeitorias os melhoramentos ou acréscimos sobrevindos ao bem sem a intervenção do proprietário, possuidor ou detentor.
 
@@ -676,13 +676,13 @@ Art. 131. O termo inicial suspende o exercício, mas não a aquisição do direi
 
 Art. 132. Salvo disposição legal ou convencional em contrário, computam-se os prazos, excluído o dia do começo, e incluído o do vencimento.
 
-§ 1 o Se o dia do vencimento cair em feriado, considerar-se-á prorrogado o prazo até o seguinte dia útil.
+§ 1 º Se o dia do vencimento cair em feriado, considerar-se-á prorrogado o prazo até o seguinte dia útil.
 
-§ 2 o Meado considera-se, em qualquer mês, o seu décimo quinto dia.
+§ 2 º Meado considera-se, em qualquer mês, o seu décimo quinto dia.
 
-§ 3 o Os prazos de meses e anos expiram no dia de igual número do de início, ou no imediato, se faltar exata correspondência.
+§ 3 º Os prazos de meses e anos expiram no dia de igual número do de início, ou no imediato, se faltar exata correspondência.
 
-§ 4 o Os prazos fixados por hora contar-se-ão de minuto a minuto.
+§ 4 º Os prazos fixados por hora contar-se-ão de minuto a minuto.
 
 Art. 133. Nos testamentos, presume-se o prazo em favor do herdeiro, e, nos contratos, em proveito do devedor, salvo, quanto a esses, se do teor do instrumento, ou das circunstâncias, resultar que se estabeleceu a benefício do credor, ou de ambos os contratantes.
 
@@ -762,18 +762,18 @@ Da Lesão
 
 Art. 157. Ocorre a lesão quando uma pessoa, sob premente necessidade, ou por inexperiência, se obriga a prestação manifestamente desproporcional ao valor da prestação oposta.
 
-§ 1 o Aprecia-se a desproporção das prestações segundo os valores vigentes ao tempo em que foi celebrado o negócio jurídico.
+§ 1 º Aprecia-se a desproporção das prestações segundo os valores vigentes ao tempo em que foi celebrado o negócio jurídico.
 
-§ 2 o Não se decretará a anulação do negócio, se for oferecido suplemento suficiente, ou se a parte favorecida concordar com a redução do proveito.
+§ 2 º Não se decretará a anulação do negócio, se for oferecido suplemento suficiente, ou se a parte favorecida concordar com a redução do proveito.
 
 Seção VI
 Da Fraude Contra Credores
 
 Art. 158. Os negócios de transmissão gratuita de bens ou remissão de dívida, se os praticar o devedor já insolvente, ou por eles reduzido à insolvência, ainda quando o ignore, poderão ser anulados pelos credores quirografários, como lesivos dos seus direitos.
 
-§ 1 o Igual direito assiste aos credores cuja garantia se tornar insuficiente.
+§ 1 º Igual direito assiste aos credores cuja garantia se tornar insuficiente.
 
-§ 2 o Só os credores que já o eram ao tempo daqueles atos podem pleitear a anulação deles.
+§ 2 º Só os credores que já o eram ao tempo daqueles atos podem pleitear a anulação deles.
 
 Art. 159. Serão igualmente anuláveis os contratos onerosos do devedor insolvente, quando a insolvência for notória, ou houver motivo para ser conhecida do outro contratante.
 
@@ -814,7 +814,7 @@ VII - a lei taxativamente o declarar nulo, ou proibir-lhe a prática, sem comina
 
 Art. 167. É nulo o negócio jurídico simulado, mas subsistirá o que se dissimulou, se válido for na substância e na forma.
 
-§ 1 o Haverá simulação nos negócios jurídicos quando:
+§ 1 º Haverá simulação nos negócios jurídicos quando:
 
 I - aparentarem conferir ou transmitir direitos a pessoas diversas daquelas às quais realmente se conferem, ou transmitem;
 
@@ -822,7 +822,7 @@ II - contiverem declaração, confissão, condição ou cláusula não verdadeir
 
 III - os instrumentos particulares forem antedatados, ou pós-datados.
 
-§ 2 o Ressalvam-se os direitos de terceiros de boa-fé em face dos contraentes do negócio jurídico simulado.
+§ 2 º Ressalvam-se os direitos de terceiros de boa-fé em face dos contraentes do negócio jurídico simulado.
 
 Art. 168. As nulidades dos artigos antecedentes podem ser alegadas por qualquer interessado, ou pelo Ministério Público, quando lhe couber intervir.
 
@@ -928,7 +928,7 @@ III - entre tutelados ou curatelados e seus tutores ou curadores, durante a tute
 
 Art. 198. Também não corre a prescrição:
 
-I - contra os incapazes de que trata o art. 3 o ;
+I - contra os incapazes de que trata o art. 3 º ;
 
 II - contra os ausentes do País em serviço público da União, dos Estados ou dos Municípios;
 
@@ -969,11 +969,11 @@ Art. 203. A prescrição pode ser interrompida por qualquer interessado.
 
 Art. 204. A interrupção da prescrição por um credor não aproveita aos outros; semelhantemente, a interrupção operada contra o co-devedor, ou seu herdeiro, não prejudica aos demais coobrigados.
 
-§ 1 o A interrupção por um dos credores solidários aproveita aos outros; assim como a interrupção efetuada contra o devedor solidário envolve os demais e seus herdeiros.
+§ 1 º A interrupção por um dos credores solidários aproveita aos outros; assim como a interrupção efetuada contra o devedor solidário envolve os demais e seus herdeiros.
 
-§ 2 o A interrupção operada contra um dos herdeiros do devedor solidário não prejudica os outros herdeiros ou devedores, senão quando se trate de obrigações e direitos indivisíveis.
+§ 2 º A interrupção operada contra um dos herdeiros do devedor solidário não prejudica os outros herdeiros ou devedores, senão quando se trate de obrigações e direitos indivisíveis.
 
-§ 3 o A interrupção produzida contra o principal devedor prejudica o fiador.
+§ 3 º A interrupção produzida contra o principal devedor prejudica o fiador.
 
 Seção IV
 Dos Prazos da Prescrição
@@ -982,7 +982,7 @@ Art. 205. A prescrição ocorre em dez anos, quando a lei não lhe haja fixado p
 
 Art. 206. Prescreve:
 
-§ 1 o Em um ano:
+§ 1 º Em um ano:
 
 I - a pretensão dos hospedeiros ou fornecedores de víveres destinados a consumo no próprio estabelecimento, para o pagamento da hospedagem ou dos alimentos;
 
@@ -994,9 +994,9 @@ IV - a pretensão contra os peritos, pela avaliação dos bens que entraram para
 
 V - a pretensão dos credores não pagos contra os sócios ou acionistas e os liquidantes, contado o prazo da publicação da ata de encerramento da liquidação da sociedade.
 
-§ 2 o Em dois anos, a pretensão para haver prestações alimentares, a partir da data em que se vencerem.
+§ 2 º Em dois anos, a pretensão para haver prestações alimentares, a partir da data em que se vencerem.
 
-§ 3 o Em três anos:
+§ 3 º Em três anos:
 
 I - a pretensão relativa a aluguéis de prédios urbanos ou rústicos;
 
@@ -1070,7 +1070,7 @@ Art. 214. A confissão é irrevogável, mas pode ser anulada se decorreu de erro
 
 Art. 215. A escritura pública, lavrada em notas de tabelião, é documento dotado de fé pública, fazendo prova plena.
 
-§ 1 o Salvo quando exigidos por lei outros requisitos, a escritura pública deve conter:
+§ 1 º Salvo quando exigidos por lei outros requisitos, a escritura pública deve conter:
 
 I - data e local de sua realização;
 
@@ -1086,13 +1086,13 @@ VI - declaração de ter sido lida na presença das partes e demais comparecente
 
 VII - assinatura das partes e dos demais comparecentes, bem como a do tabelião ou seu substituto legal, encerrando o ato.
 
-§ 2 o Se algum comparecente não puder ou não souber escrever, outra pessoa capaz assinará por ele, a seu rogo.
+§ 2 º Se algum comparecente não puder ou não souber escrever, outra pessoa capaz assinará por ele, a seu rogo.
 
-§ 3 o A escritura será redigida na língua nacional.
+§ 3 º A escritura será redigida na língua nacional.
 
-§ 4 o Se qualquer dos comparecentes não souber a língua nacional e o tabelião não entender o idioma em que se expressa, deverá comparecer tradutor público para servir de intérprete, ou, não o havendo na localidade, outra pessoa capaz que, a juízo do tabelião, tenha idoneidade e conhecimento bastantes.
+§ 4 º Se qualquer dos comparecentes não souber a língua nacional e o tabelião não entender o idioma em que se expressa, deverá comparecer tradutor público para servir de intérprete, ou, não o havendo na localidade, outra pessoa capaz que, a juízo do tabelião, tenha idoneidade e conhecimento bastantes.
 
-§ 5 o Se algum dos comparecentes não for conhecido do tabelião, nem puder identificar-se por documento, deverão participar do ato pelo menos duas testemunhas que o conheçam e atestem sua identidade.
+§ 5 º Se algum dos comparecentes não for conhecido do tabelião, nem puder identificar-se por documento, deverão participar do ato pelo menos duas testemunhas que o conheçam e atestem sua identidade.
 
 Art. 216. Farão a mesma prova que os originais as certidões textuais de qualquer peça judicial, do protocolo das audiências, ou de outro qualquer livro a cargo do escrivão, sendo extraídas por ele, ou sob a sua vigilância, e por ele subscritas, assim como os traslados de autos, quando por outro escrivão consertados.
 
@@ -1140,9 +1140,9 @@ IV - o interessado no litígio, o amigo íntimo ou o inimigo capital das partes;
 
 V - os cônjuges, os ascendentes, os descendentes e os colaterais, até o terceiro grau de alguma das partes, por consangüinidade, ou afinidade.
 
-§ 1 o Para a prova de fatos que só elas conheçam, pode o juiz admitir o depoimento das pessoas a que se refere este artigo. (Redação dada pela Lei nº 13.146, de 2015) (Vigência)
+§ 1 º Para a prova de fatos que só elas conheçam, pode o juiz admitir o depoimento das pessoas a que se refere este artigo. (Redação dada pela Lei nº 13.146, de 2015) (Vigência)
 
-§ 2 o A pessoa com deficiência poderá testemunhar em igualdade de condições com as demais pessoas, sendo-lhe assegurados todos os recursos de tecnologia assistiva. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
+§ 2 º A pessoa com deficiência poderá testemunhar em igualdade de condições com as demais pessoas, sendo-lhe assegurados todos os recursos de tecnologia assistiva. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
 
 Art. 229. (Revogado pela Lei n º 13.105, de 2015) (Vigência)
 
@@ -1226,13 +1226,13 @@ Das Obrigações Alternativas
 
 Art. 252. Nas obrigações alternativas, a escolha cabe ao devedor, se outra coisa não se estipulou.
 
-§ 1 o Não pode o devedor obrigar o credor a receber parte em uma prestação e parte em outra.
+§ 1 º Não pode o devedor obrigar o credor a receber parte em uma prestação e parte em outra.
 
-§ 2 o Quando a obrigação for de prestações periódicas, a faculdade de opção poderá ser exercida em cada período.
+§ 2 º Quando a obrigação for de prestações periódicas, a faculdade de opção poderá ser exercida em cada período.
 
-§ 3 o No caso de pluralidade de optantes, não havendo acordo unânime entre eles, decidirá o juiz, findo o prazo por este assinado para a deliberação.
+§ 3 º No caso de pluralidade de optantes, não havendo acordo unânime entre eles, decidirá o juiz, findo o prazo por este assinado para a deliberação.
 
-§ 4 o Se o título deferir a opção a terceiro, e este não quiser, ou não puder exercê-la, caberá ao juiz a escolha se não houver acordo entre as partes.
+§ 4 º Se o título deferir a opção a terceiro, e este não quiser, ou não puder exercê-la, caberá ao juiz a escolha se não houver acordo entre as partes.
 
 Art. 253. Se uma das duas prestações não puder ser objeto de obrigação ou se tornada inexeqüível, subsistirá o débito quanto à outra.
 
@@ -1267,9 +1267,9 @@ Parágrafo único. O mesmo critério se observará no caso de transação, nova�
 
 Art. 263. Perde a qualidade de indivisível a obrigação que se resolver em perdas e danos.
 
-§ 1 o Se, para efeito do disposto neste artigo, houver culpa de todos os devedores, responderão todos por partes iguais.
+§ 1 º Se, para efeito do disposto neste artigo, houver culpa de todos os devedores, responderão todos por partes iguais.
 
-§ 2 o Se for de um só a culpa, ficarão exonerados os outros, respondendo só esse pelas perdas e danos.
+§ 2 º Se for de um só a culpa, ficarão exonerados os outros, respondendo só esse pelas perdas e danos.
 
 CAPÍTULO VI
 Das Obrigações Solidárias
@@ -1341,7 +1341,7 @@ Art. 286. O credor pode ceder o seu crédito, se a isso não se opuser a naturez
 
 Art. 287. Salvo disposição em contrário, na cessão de um crédito abrangem-se todos os seus acessórios.
 
-Art. 288. É ineficaz, em relação a terceiros, a transmissão de um crédito, se não celebrar-se mediante instrumento público, ou instrumento particular revestido das solenidades do § 1 o do art. 654.
+Art. 288. É ineficaz, em relação a terceiros, a transmissão de um crédito, se não celebrar-se mediante instrumento público, ou instrumento particular revestido das solenidades do § 1 º do art. 654.
 
 Art. 289. O cessionário de crédito hipotecário tem o direito de fazer averbar a cessão no registro do imóvel.
 
@@ -1863,9 +1863,9 @@ Art. 444. A responsabilidade do alienante subsiste ainda que a coisa pereça em 
 
 Art. 445. O adquirente decai do direito de obter a redibição ou abatimento no preço no prazo de trinta dias se a coisa for móvel, e de um ano se for imóvel, contado da entrega efetiva; se já estava na posse, o prazo conta-se da alienação, reduzido à metade.
 
-§ 1 o Quando o vício, por sua natureza, só puder ser conhecido mais tarde, o prazo contar-se-á do momento em que dele tiver ciência, até o prazo máximo de cento e oitenta dias, em se tratando de bens móveis; e de um ano, para os imóveis.
+§ 1 º Quando o vício, por sua natureza, só puder ser conhecido mais tarde, o prazo contar-se-á do momento em que dele tiver ciência, até o prazo máximo de cento e oitenta dias, em se tratando de bens móveis; e de um ano, para os imóveis.
 
-§ 2 o Tratando-se de venda de animais, os prazos de garantia por vícios ocultos serão os estabelecidos em lei especial, ou, na falta desta, pelos usos locais, aplicando-se o disposto no parágrafo antecedente se não houver regras disciplinando a matéria.
+§ 2 º Tratando-se de venda de animais, os prazos de garantia por vícios ocultos serão os estabelecidos em lei especial, ou, na falta desta, pelos usos locais, aplicando-se o disposto no parágrafo antecedente se não houver regras disciplinando a matéria.
 
 Art. 446. Não correrão os prazos do artigo antecedente na constância de cláusula de garantia; mas o adquirente deve denunciar o defeito ao alienante nos trinta dias seguintes ao seu descobrimento, sob pena de decadência.
 
@@ -2021,9 +2021,9 @@ Art. 491. Não sendo a venda a crédito, o vendedor não é obrigado a entregar 
 
 Art. 492. Até o momento da tradição, os riscos da coisa correm por conta do vendedor, e os do preço por conta do comprador.
 
-§ 1 o Todavia, os casos fortuitos, ocorrentes no ato de contar, marcar ou assinalar coisas, que comumente se recebem, contando, pesando, medindo ou assinalando, e que já tiverem sido postas à disposição do comprador, correrão por conta deste.
+§ 1 º Todavia, os casos fortuitos, ocorrentes no ato de contar, marcar ou assinalar coisas, que comumente se recebem, contando, pesando, medindo ou assinalando, e que já tiverem sido postas à disposição do comprador, correrão por conta deste.
 
-§ 2 o Correrão também por conta do comprador os riscos das referidas coisas, se estiver em mora de as receber, quando postas à sua disposição no tempo, lugar e pelo modo ajustados.
+§ 2 º Correrão também por conta do comprador os riscos das referidas coisas, se estiver em mora de as receber, quando postas à sua disposição no tempo, lugar e pelo modo ajustados.
 
 Art. 493. A tradição da coisa vendida, na falta de estipulação expressa, dar-se-á no lugar onde ela se encontrava, ao tempo da venda.
 
@@ -2053,11 +2053,11 @@ Art. 499. É lícita a compra e venda entre cônjuges, com relação a bens excl
 
 Art. 500. Se, na venda de um imóvel, se estipular o preço por medida de extensão, ou se determinar a respectiva área, e esta não corresponder, em qualquer dos casos, às dimensões dadas, o comprador terá o direito de exigir o complemento da área, e, não sendo isso possível, o de reclamar a resolução do contrato ou abatimento proporcional ao preço.
 
-§ 1 o Presume-se que a referência às dimensões foi simplesmente enunciativa, quando a diferença encontrada não exceder de um vigésimo da área total enunciada, ressalvado ao comprador o direito de provar que, em tais circunstâncias, não teria realizado o negócio.
+§ 1 º Presume-se que a referência às dimensões foi simplesmente enunciativa, quando a diferença encontrada não exceder de um vigésimo da área total enunciada, ressalvado ao comprador o direito de provar que, em tais circunstâncias, não teria realizado o negócio.
 
-§ 2 o Se em vez de falta houver excesso, e o vendedor provar que tinha motivos para ignorar a medida exata da área vendida, caberá ao comprador, à sua escolha, completar o valor correspondente ao preço ou devolver o excesso.
+§ 2 º Se em vez de falta houver excesso, e o vendedor provar que tinha motivos para ignorar a medida exata da área vendida, caberá ao comprador, à sua escolha, completar o valor correspondente ao preço ou devolver o excesso.
 
-§ 3 o Não haverá complemento de área, nem devolução de excesso, se o imóvel for vendido como coisa certa e discriminada, tendo sido apenas enunciativa a referência às suas dimensões, ainda que não conste, de modo expresso, ter sido a venda ad corpus .
+§ 3 º Não haverá complemento de área, nem devolução de excesso, se o imóvel for vendido como coisa certa e discriminada, tendo sido apenas enunciativa a referência às suas dimensões, ainda que não conste, de modo expresso, ter sido a venda ad corpus .
 
 Art. 501. Decai do direito de propor as ações previstas no artigo antecedente o vendedor ou o comprador que não o fizer no prazo de um ano, a contar do registro do título.
 
@@ -2303,9 +2303,9 @@ Parágrafo único. Se o aluguel arbitrado for manifestamente excessivo, poderá 
 
 Art. 576. Se a coisa for alienada durante a locação, o adquirente não ficará obrigado a respeitar o contrato, se nele não for consignada a cláusula da sua vigência no caso de alienação, e não constar de registro.
 
-§ 1 o O registro a que se refere este artigo será o de Títulos e Documentos do domicílio do locador, quando a coisa for móvel; e será o Registro de Imóveis da respectiva circunscrição, quando imóvel.
+§ 1 º O registro a que se refere este artigo será o de Títulos e Documentos do domicílio do locador, quando a coisa for móvel; e será o Registro de Imóveis da respectiva circunscrição, quando imóvel.
 
-§ 2 o Em se tratando de imóvel, e ainda no caso em que o locador não esteja obrigado a respeitar o contrato, não poderá ele despedir o locatário, senão observado o prazo de noventa dias após a notificação.
+§ 2 º Em se tratando de imóvel, e ainda no caso em que o locador não esteja obrigado a respeitar o contrato, não poderá ele despedir o locatário, senão observado o prazo de noventa dias após a notificação.
 
 Art. 577. Morrendo o locador ou o locatário, transfere-se aos seus herdeiros a locação por tempo determinado.
 
@@ -2420,9 +2420,9 @@ Da Empreitada
 
 Art. 610. O empreiteiro de uma obra pode contribuir para ela só com seu trabalho ou com ele e os materiais.
 
-§ 1 o A obrigação de fornecer os materiais não se presume; resulta da lei ou da vontade das partes.
+§ 1 º A obrigação de fornecer os materiais não se presume; resulta da lei ou da vontade das partes.
 
-§ 2 o O contrato para elaboração de um projeto não implica a obrigação de executá-lo, ou de fiscalizar-lhe a execução.
+§ 2 º O contrato para elaboração de um projeto não implica a obrigação de executá-lo, ou de fiscalizar-lhe a execução.
 
 Art. 611. Quando o empreiteiro fornece os materiais, correm por sua conta os riscos até o momento da entrega da obra, a contento de quem a encomendou, se este não estiver em mora de receber. Mas se estiver, por sua conta correrão os riscos.
 
@@ -2432,9 +2432,9 @@ Art. 613. Sendo a empreitada unicamente de lavor (art. 610), se a coisa perecer 
 
 Art. 614. Se a obra constar de partes distintas, ou for de natureza das que se determinam por medida, o empreiteiro terá direito a que também se verifique por medida, ou segundo as partes em que se dividir, podendo exigir o pagamento na proporção da obra executada.
 
-§ 1 o Tudo o que se pagou presume-se verificado.
+§ 1 º Tudo o que se pagou presume-se verificado.
 
-§ 2 o O que se mediu presume-se verificado se, em trinta dias, a contar da medição, não forem denunciados os vícios ou defeitos pelo dono da obra ou por quem estiver incumbido da sua fiscalização.
+§ 2 º O que se mediu presume-se verificado se, em trinta dias, a contar da medição, não forem denunciados os vícios ou defeitos pelo dono da obra ou por quem estiver incumbido da sua fiscalização.
 
 Art. 615. Concluída a obra de acordo com o ajuste, ou o costume do lugar, o dono é obrigado a recebê-la. Poderá, porém, rejeitá-la, se o empreiteiro se afastou das instruções recebidas e dos planos dados, ou das regras técnicas em trabalhos de tal natureza.
 
@@ -2557,9 +2557,9 @@ Art. 653. Opera-se o mandato quando alguém recebe de outrem poderes para, em se
 
 Art. 654. Todas as pessoas capazes são aptas para dar procuração mediante instrumento particular, que valerá desde que tenha a assinatura do outorgante.
 
-§ 1 o O instrumento particular deve conter a indicação do lugar onde foi passado, a qualificação do outorgante e do outorgado, a data e o objetivo da outorga com a designação e a extensão dos poderes conferidos.
+§ 1 º O instrumento particular deve conter a indicação do lugar onde foi passado, a qualificação do outorgante e do outorgado, a data e o objetivo da outorga com a designação e a extensão dos poderes conferidos.
 
-§ 2 o O terceiro com quem o mandatário tratar poderá exigir que a procuração traga a firma reconhecida.
+§ 2 º O terceiro com quem o mandatário tratar poderá exigir que a procuração traga a firma reconhecida.
 
 Art. 655. Ainda quando se outorgue mandato por instrumento público, pode substabelecer-se mediante instrumento particular.
 
@@ -2577,9 +2577,9 @@ Art. 660. O mandato pode ser especial a um ou mais negócios determinadamente, o
 
 Art. 661. O mandato em termos gerais só confere poderes de administração.
 
-§ 1 o Para alienar, hipotecar, transigir, ou praticar outros quaisquer atos que exorbitem da administração ordinária, depende a procuração de poderes especiais e expressos.
+§ 1 º Para alienar, hipotecar, transigir, ou praticar outros quaisquer atos que exorbitem da administração ordinária, depende a procuração de poderes especiais e expressos.
 
-§ 2 o O poder de transigir não importa o de firmar compromisso.
+§ 2 º O poder de transigir não importa o de firmar compromisso.
 
 Art. 662. Os atos praticados por quem não tenha mandato, ou o tenha sem poderes suficientes, são ineficazes em relação àquele em cujo nome foram praticados, salvo se este os ratificar.
 
@@ -2598,13 +2598,13 @@ Das Obrigações do Mandatário
 
 Art. 667. O mandatário é obrigado a aplicar toda sua diligência habitual na execução do mandato, e a indenizar qualquer prejuízo causado por culpa sua ou daquele a quem substabelecer, sem autorização, poderes que devia exercer pessoalmente.
 
-§ 1 o Se, não obstante proibição do mandante, o mandatário se fizer substituir na execução do mandato, responderá ao seu constituinte pelos prejuízos ocorridos sob a gerência do substituto, embora provenientes de caso fortuito, salvo provando que o caso teria sobrevindo, ainda que não tivesse havido substabelecimento.
+§ 1 º Se, não obstante proibição do mandante, o mandatário se fizer substituir na execução do mandato, responderá ao seu constituinte pelos prejuízos ocorridos sob a gerência do substituto, embora provenientes de caso fortuito, salvo provando que o caso teria sobrevindo, ainda que não tivesse havido substabelecimento.
 
-§ 2 o Havendo poderes de substabelecer, só serão imputáveis ao mandatário os danos causados pelo substabelecido, se tiver agido com culpa na escolha deste ou nas instruções dadas a ele.
+§ 2 º Havendo poderes de substabelecer, só serão imputáveis ao mandatário os danos causados pelo substabelecido, se tiver agido com culpa na escolha deste ou nas instruções dadas a ele.
 
-§ 3 o Se a proibição de substabelecer constar da procuração, os atos praticados pelo substabelecido não obrigam o mandante, salvo ratificação expressa, que retroagirá à data do ato.
+§ 3 º Se a proibição de substabelecer constar da procuração, os atos praticados pelo substabelecido não obrigam o mandante, salvo ratificação expressa, que retroagirá à data do ato.
 
-§ 4 o Sendo omissa a procuração quanto ao substabelecimento, o procurador será responsável se o substabelecido proceder culposamente.
+§ 4 º Sendo omissa a procuração quanto ao substabelecimento, o procurador será responsável se o substabelecido proceder culposamente.
 
 Art. 668. O mandatário é obrigado a dar contas de sua gerência ao mandante, transferindo-lhe as vantagens provenientes do mandato, por qualquer título que seja.
 
@@ -2784,9 +2784,9 @@ Art. 732. Aos contratos de transporte, em geral, são aplicáveis, quando couber
 
 Art. 733. Nos contratos de transporte cumulativo, cada transportador se obriga a cumprir o contrato relativamente ao respectivo percurso, respondendo pelos danos nele causados a pessoas e coisas.
 
-§ 1 o O dano, resultante do atraso ou da interrupção da viagem, será determinado em razão da totalidade do percurso.
+§ 1 º O dano, resultante do atraso ou da interrupção da viagem, será determinado em razão da totalidade do percurso.
 
-§ 2 o Se houver substituição de algum dos transportadores no decorrer do percurso, a responsabilidade solidária estender-se-á ao substituto.
+§ 2 º Se houver substituição de algum dos transportadores no decorrer do percurso, a responsabilidade solidária estender-se-á ao substituto.
 
 Seção II
 Do Transporte de Pessoas
@@ -2811,11 +2811,11 @@ Art. 739. O transportador não pode recusar passageiros, salvo os casos previsto
 
 Art. 740. O passageiro tem direito a rescindir o contrato de transporte antes de iniciada a viagem, sendo-lhe devida a restituição do valor da passagem, desde que feita a comunicação ao transportador em tempo de ser renegociada.
 
-§ 1 o Ao passageiro é facultado desistir do transporte, mesmo depois de iniciada a viagem, sendo-lhe devida a restituição do valor correspondente ao trecho não utilizado, desde que provado que outra pessoa haja sido transportada em seu lugar.
+§ 1 º Ao passageiro é facultado desistir do transporte, mesmo depois de iniciada a viagem, sendo-lhe devida a restituição do valor correspondente ao trecho não utilizado, desde que provado que outra pessoa haja sido transportada em seu lugar.
 
-§ 2 o Não terá direito ao reembolso do valor da passagem o usuário que deixar de embarcar, salvo se provado que outra pessoa foi transportada em seu lugar, caso em que lhe será restituído o valor do bilhete não utilizado.
+§ 2 º Não terá direito ao reembolso do valor da passagem o usuário que deixar de embarcar, salvo se provado que outra pessoa foi transportada em seu lugar, caso em que lhe será restituído o valor do bilhete não utilizado.
 
-§ 3 o Nas hipóteses previstas neste artigo, o transportador terá direito de reter até cinco por cento da importância a ser restituída ao passageiro, a título de multa compensatória.
+§ 3 º Nas hipóteses previstas neste artigo, o transportador terá direito de reter até cinco por cento da importância a ser restituída ao passageiro, a título de multa compensatória.
 
 Art. 741. Interrompendo-se a viagem por qualquer motivo alheio à vontade do transportador, ainda que em conseqüência de evento imprevisível, fica ele obrigado a concluir o transporte contratado em outro veículo da mesma categoria, ou, com a anuência do passageiro, por modalidade diferente, à sua custa, correndo também por sua conta as despesas de estada e alimentação do usuário, durante a espera de novo transporte.
 
@@ -3103,11 +3103,11 @@ Art. 843. A transação interpreta-se restritivamente, e por ela não se transmi
 
 Art. 844. A transação não aproveita, nem prejudica senão aos que nela intervierem, ainda que diga respeito a coisa indivisível.
 
-§ 1 o Se for concluída entre o credor e o devedor, desobrigará o fiador.
+§ 1 º Se for concluída entre o credor e o devedor, desobrigará o fiador.
 
-§ 2 o Se entre um dos credores solidários e o devedor, extingue a obrigação deste para com os outros credores.
+§ 2 º Se entre um dos credores solidários e o devedor, extingue a obrigação deste para com os outros credores.
 
-§ 3 o Se entre um dos devedores solidários e seu credor, extingue a dívida em relação aos co-devedores.
+§ 3 º Se entre um dos devedores solidários e seu credor, extingue a dívida em relação aos co-devedores.
 
 Art. 845. Dada a evicção da coisa renunciada por um dos transigentes, ou por ele transferida à outra parte, não revive a obrigação extinta pela transação; mas ao evicto cabe o direito de reclamar perdas e danos.
 
@@ -3221,9 +3221,9 @@ Parágrafo único. Querendo o dono aproveitar-se da gestão, será obrigado a in
 
 Art. 869. Se o negócio for utilmente administrado, cumprirá ao dono as obrigações contraídas em seu nome, reembolsando ao gestor as despesas necessárias ou úteis que houver feito, com os juros legais, desde o desembolso, respondendo ainda pelos prejuízos que este houver sofrido por causa da gestão.
 
-§ 1 o A utilidade, ou necessidade, da despesa, apreciar-se-á não pelo resultado obtido, mas segundo as circunstâncias da ocasião em que se fizerem.
+§ 1 º A utilidade, ou necessidade, da despesa, apreciar-se-á não pelo resultado obtido, mas segundo as circunstâncias da ocasião em que se fizerem.
 
-§ 2 o Vigora o disposto neste artigo, ainda quando o gestor, em erro quanto ao dono do negócio, der a outra pessoa as contas da gestão.
+§ 2 º Vigora o disposto neste artigo, ainda quando o gestor, em erro quanto ao dono do negócio, der a outra pessoa as contas da gestão.
 
 Art. 870. Aplica-se a disposição do artigo antecedente, quando a gestão se proponha a acudir a prejuízos iminentes, ou redunde em proveito do dono do negócio ou da coisa; mas a indenização ao gestor não excederá, em importância, as vantagens obtidas com a gestão.
 
@@ -3825,25 +3825,25 @@ Da Administração
 
 Art. 1.010. Quando, por lei ou pelo contrato social, competir aos sócios decidir sobre os negócios da sociedade, as deliberações serão tomadas por maioria de votos, contados segundo o valor das quotas de cada um.
 
-§ 1 o Para formação da maioria absoluta são necessários votos correspondentes a mais de metade do capital.
+§ 1 º Para formação da maioria absoluta são necessários votos correspondentes a mais de metade do capital.
 
-§ 2 o Prevalece a decisão sufragada por maior número de sócios no caso de empate, e, se este persistir, decidirá o juiz.
+§ 2 º Prevalece a decisão sufragada por maior número de sócios no caso de empate, e, se este persistir, decidirá o juiz.
 
-§ 3 o Responde por perdas e danos o sócio que, tendo em alguma operação interesse contrário ao da sociedade, participar da deliberação que a aprove graças a seu voto.
+§ 3 º Responde por perdas e danos o sócio que, tendo em alguma operação interesse contrário ao da sociedade, participar da deliberação que a aprove graças a seu voto.
 
 Art. 1.011. O administrador da sociedade deverá ter, no exercício de suas funções, o cuidado e a diligência que todo homem ativo e probo costuma empregar na administração de seus próprios negócios.
 
-§ 1 o Não podem ser administradores, além das pessoas impedidas por lei especial, os condenados a pena que vede, ainda que temporariamente, o acesso a cargos públicos; ou por crime falimentar, de prevaricação, peita ou suborno, concussão, peculato; ou contra a economia popular, contra o sistema financeiro nacional, contra as normas de defesa da concorrência, contra as relações de consumo, a fé pública ou a propriedade, enquanto perdurarem os efeitos da condenação.
+§ 1 º Não podem ser administradores, além das pessoas impedidas por lei especial, os condenados a pena que vede, ainda que temporariamente, o acesso a cargos públicos; ou por crime falimentar, de prevaricação, peita ou suborno, concussão, peculato; ou contra a economia popular, contra o sistema financeiro nacional, contra as normas de defesa da concorrência, contra as relações de consumo, a fé pública ou a propriedade, enquanto perdurarem os efeitos da condenação.
 
-§ 2 o Aplicam-se à atividade dos administradores, no que couber, as disposições concernentes ao mandato.
+§ 2 º Aplicam-se à atividade dos administradores, no que couber, as disposições concernentes ao mandato.
 
 Art. 1.012. O administrador, nomeado por instrumento em separado, deve averbá-lo à margem da inscrição da sociedade, e, pelos atos que praticar, antes de requerer a averbação, responde pessoal e solidariamente com a sociedade.
 
 Art. 1.013. A administração da sociedade, nada dispondo o contrato social, compete separadamente a cada um dos sócios.
 
-§ 1 o Se a administração competir separadamente a vários administradores, cada um pode impugnar operação pretendida por outro, cabendo a decisão aos sócios, por maioria de votos.
+§ 1 º Se a administração competir separadamente a vários administradores, cada um pode impugnar operação pretendida por outro, cabendo a decisão aos sócios, por maioria de votos.
 
-§ 2 o Responde por perdas e danos perante a sociedade o administrador que realizar operações, sabendo ou devendo saber que estava agindo em desacordo com a maioria.
+§ 2 º Responde por perdas e danos perante a sociedade o administrador que realizar operações, sabendo ou devendo saber que estava agindo em desacordo com a maioria.
 
 Art. 1.014. Nos atos de competência conjunta de vários administradores, torna-se necessário o concurso de todos, salvo nos casos urgentes, em que a omissão ou retardo das providências possa ocasionar dano irreparável ou grave.
 
@@ -3905,9 +3905,9 @@ Parágrafo único. Será de pleno direito excluído da sociedade o sócio declar
 
 Art. 1.031. Nos casos em que a sociedade se resolver em relação a um sócio, o valor da sua quota, considerada pelo montante efetivamente realizado, liquidar-se-á, salvo disposição contratual em contrário, com base na situação patrimonial da sociedade, à data da resolução, verificada em balanço especialmente levantado.
 
-§ 1 o O capital social sofrerá a correspondente redução, salvo se os demais sócios suprirem o valor da quota.
+§ 1 º O capital social sofrerá a correspondente redução, salvo se os demais sócios suprirem o valor da quota.
 
-§ 2 o A quota liquidada será paga em dinheiro, no prazo de noventa dias, a partir da liquidação, salvo acordo, ou estipulação contratual em contrário. (Vide Lei nº 13.105, de 2015) (Vigência)
+§ 2 º A quota liquidada será paga em dinheiro, no prazo de noventa dias, a partir da liquidação, salvo acordo, ou estipulação contratual em contrário. (Vide Lei nº 13.105, de 2015) (Vigência)
 
 Art. 1.032. A retirada, exclusão ou morte do sócio, não o exime, ou a seus herdeiros, da responsabilidade pelas obrigações sociais anteriores, até dois anos após averbada a resolução da sociedade; nem nos dois primeiros casos, pelas posteriores e em igual prazo, enquanto não se requerer a averbação.
 
@@ -3946,13 +3946,13 @@ Parágrafo único. Caso o Ministério Público não promova a liquidação judic
 
 Art. 1.038. Se não estiver designado no contrato social, o liquidante será eleito por deliberação dos sócios, podendo a escolha recair em pessoa estranha à sociedade.
 
-§ 1 o O liquidante pode ser destituído, a todo tempo:
+§ 1 º O liquidante pode ser destituído, a todo tempo:
 
 I - se eleito pela forma prevista neste artigo, mediante deliberação dos sócios;
 
 II - em qualquer caso, por via judicial, a requerimento de um ou mais sócios, ocorrendo justa causa.
 
-§ 2 o A liquidação da sociedade se processa de conformidade com o disposto no Capítulo IX, deste Subtítulo.
+§ 2 º A liquidação da sociedade se processa de conformidade com o disposto no Capítulo IX, deste Subtítulo.
 
 CAPÍTULO II
 Da Sociedade em Nome Coletivo
@@ -4060,17 +4060,17 @@ Art. 1.061. A designação de administradores não sócios dependerá da aprova�
 
 Art. 1.062. O administrador designado em ato separado investir-se-á no cargo mediante termo de posse no livro de atas da administração.
 
-§ 1 o Se o termo não for assinado nos trinta dias seguintes à designação, esta se tornará sem efeito.
+§ 1 º Se o termo não for assinado nos trinta dias seguintes à designação, esta se tornará sem efeito.
 
-§ 2 o Nos dez dias seguintes ao da investidura, deve o administrador requerer seja averbada sua nomeação no registro competente, mencionando o seu nome, nacionalidade, estado civil, residência, com exibição de documento de identidade, o ato e a data da nomeação e o prazo de gestão.
+§ 2 º Nos dez dias seguintes ao da investidura, deve o administrador requerer seja averbada sua nomeação no registro competente, mencionando o seu nome, nacionalidade, estado civil, residência, com exibição de documento de identidade, o ato e a data da nomeação e o prazo de gestão.
 
 Art. 1.063. O exercício do cargo de administrador cessa pela destituição, em qualquer tempo, do titular, ou pelo término do prazo se, fixado no contrato ou em ato separado, não houver recondução.
 
 § 1º Tratando-se de sócio nomeado administrador no contrato, sua destituição somente se opera pela aprovação de titulares de quotas correspondentes a mais da metade do capital social, salvo disposição contratual diversa. (Redação dada pela Lei nº 13.792, de 2019)
 
-§ 2 o A cessação do exercício do cargo de administrador deve ser averbada no registro competente, mediante requerimento apresentado nos dez dias seguintes ao da ocorrência.
+§ 2 º A cessação do exercício do cargo de administrador deve ser averbada no registro competente, mediante requerimento apresentado nos dez dias seguintes ao da ocorrência.
 
-§ 3 o A renúncia de administrador torna-se eficaz, em relação à sociedade, desde o momento em que esta toma conhecimento da comunicação escrita do renunciante; e, em relação a terceiros, após a averbação e publicação.
+§ 3 º A renúncia de administrador torna-se eficaz, em relação à sociedade, desde o momento em que esta toma conhecimento da comunicação escrita do renunciante; e, em relação a terceiros, após a averbação e publicação.
 
 Art. 1.064. O uso da firma ou denominação social é privativo dos administradores que tenham os necessários poderes.
 
@@ -4081,9 +4081,9 @@ Do Conselho Fiscal
 
 Art. 1.066. Sem prejuízo dos poderes da assembléia dos sócios, pode o contrato instituir conselho fiscal composto de três ou mais membros e respectivos suplentes, sócios ou não, residentes no País, eleitos na assembléia anual prevista no art. 1.078.
 
-§ 1 o Não podem fazer parte do conselho fiscal, além dos inelegíveis enumerados no § 1 o do art. 1.011, os membros dos demais órgãos da sociedade ou de outra por ela controlada, os empregados de quaisquer delas ou dos respectivos administradores, o cônjuge ou parente destes até o terceiro grau.
+§ 1 º Não podem fazer parte do conselho fiscal, além dos inelegíveis enumerados no § 1 º do art. 1.011, os membros dos demais órgãos da sociedade ou de outra por ela controlada, os empregados de quaisquer delas ou dos respectivos administradores, o cônjuge ou parente destes até o terceiro grau.
 
-§ 2 o É assegurado aos sócios minoritários, que representarem pelo menos um quinto do capital social, o direito de eleger, separadamente, um dos membros do conselho fiscal e o respectivo suplente.
+§ 2 º É assegurado aos sócios minoritários, que representarem pelo menos um quinto do capital social, o direito de eleger, separadamente, um dos membros do conselho fiscal e o respectivo suplente.
 
 Art. 1.067. O membro ou suplente eleito, assinando termo de posse lavrado no livro de atas e pareceres do conselho fiscal, em que se mencione o seu nome, nacionalidade, estado civil, residência e a data da escolha, ficará investido nas suas funções, que exercerá, salvo cessação anterior, até a subseqüente assembléia anual.
 
@@ -4132,17 +4132,17 @@ VIII - o pedido de concordata.
 
 Art. 1.072. As deliberações dos sócios, obedecido o disposto no art. 1.010, serão tomadas em reunião ou em assembléia, conforme previsto no contrato social, devendo ser convocadas pelos administradores nos casos previstos em lei ou no contrato.
 
-§ 1 o A deliberação em assembléia será obrigatória se o número dos sócios for superior a dez.
+§ 1 º A deliberação em assembléia será obrigatória se o número dos sócios for superior a dez.
 
-§ 2 o Dispensam-se as formalidades de convocação previstas no § 3 o do art. 1.152, quando todos os sócios comparecerem ou se declararem, por escrito, cientes do local, data, hora e ordem do dia.
+§ 2 º Dispensam-se as formalidades de convocação previstas no § 3 º do art. 1.152, quando todos os sócios comparecerem ou se declararem, por escrito, cientes do local, data, hora e ordem do dia.
 
-§ 3 o A reunião ou a assembléia tornam-se dispensáveis quando todos os sócios decidirem, por escrito, sobre a matéria que seria objeto delas.
+§ 3 º A reunião ou a assembléia tornam-se dispensáveis quando todos os sócios decidirem, por escrito, sobre a matéria que seria objeto delas.
 
-§ 4 o No caso do inciso VIII do artigo antecedente, os administradores, se houver urgência e com autorização de titulares de mais da metade do capital social, podem requerer concordata preventiva.
+§ 4 º No caso do inciso VIII do artigo antecedente, os administradores, se houver urgência e com autorização de titulares de mais da metade do capital social, podem requerer concordata preventiva.
 
-§ 5 o As deliberações tomadas de conformidade com a lei e o contrato vinculam todos os sócios, ainda que ausentes ou dissidentes.
+§ 5 º As deliberações tomadas de conformidade com a lei e o contrato vinculam todos os sócios, ainda que ausentes ou dissidentes.
 
-§ 6 o Aplica-se às reuniões dos sócios, nos casos omissos no contrato, o disposto na presente Seção sobre a assembléia.
+§ 6 º Aplica-se às reuniões dos sócios, nos casos omissos no contrato, o disposto na presente Seção sobre a assembléia.
 
 Art. 1.073. A reunião ou a assembléia podem também ser convocadas:
 
@@ -4152,17 +4152,17 @@ II - pelo conselho fiscal, se houver, nos casos a que se refere o inciso V do ar
 
 Art. 1.074. A assembléia dos sócios instala-se com a presença, em primeira convocação, de titulares de no mínimo três quartos do capital social, e, em segunda, com qualquer número.
 
-§ 1 o O sócio pode ser representado na assembléia por outro sócio, ou por advogado, mediante outorga de mandato com especificação dos atos autorizados, devendo o instrumento ser levado a registro, juntamente com a ata.
+§ 1 º O sócio pode ser representado na assembléia por outro sócio, ou por advogado, mediante outorga de mandato com especificação dos atos autorizados, devendo o instrumento ser levado a registro, juntamente com a ata.
 
-§ 2 o Nenhum sócio, por si ou na condição de mandatário, pode votar matéria que lhe diga respeito diretamente.
+§ 2 º Nenhum sócio, por si ou na condição de mandatário, pode votar matéria que lhe diga respeito diretamente.
 
 Art. 1.075. A assembléia será presidida e secretariada por sócios escolhidos entre os presentes.
 
-§ 1 o Dos trabalhos e deliberações será lavrada, no livro de atas da assembléia, ata assinada pelos membros da mesa e por sócios participantes da reunião, quantos bastem à validade das deliberações, mas sem prejuízo dos que queiram assiná-la.
+§ 1 º Dos trabalhos e deliberações será lavrada, no livro de atas da assembléia, ata assinada pelos membros da mesa e por sócios participantes da reunião, quantos bastem à validade das deliberações, mas sem prejuízo dos que queiram assiná-la.
 
-§ 2 o Cópia da ata autenticada pelos administradores, ou pela mesa, será, nos vinte dias subseqüentes à reunião, apresentada ao Registro Público de Empresas Mercantis para arquivamento e averbação.
+§ 2 º Cópia da ata autenticada pelos administradores, ou pela mesa, será, nos vinte dias subseqüentes à reunião, apresentada ao Registro Público de Empresas Mercantis para arquivamento e averbação.
 
-§ 3 o Ao sócio, que a solicitar, será entregue cópia autenticada da ata.
+§ 3 º Ao sócio, que a solicitar, será entregue cópia autenticada da ata.
 
 Art. 1.076. Ressalvado o disposto no art. 1.061, as deliberações dos sócios serão tomadas (Redação dada pela Lei nº 13.792, de 2019)
 
@@ -4182,15 +4182,15 @@ II - designar administradores, quando for o caso;
 
 III - tratar de qualquer outro assunto constante da ordem do dia.
 
-§ 1 o Até trinta dias antes da data marcada para a assembléia, os documentos referidos no inciso I deste artigo devem ser postos, por escrito, e com a prova do respectivo recebimento, à disposição dos sócios que não exerçam a administração.
+§ 1 º Até trinta dias antes da data marcada para a assembléia, os documentos referidos no inciso I deste artigo devem ser postos, por escrito, e com a prova do respectivo recebimento, à disposição dos sócios que não exerçam a administração.
 
-§ 2 o Instalada a assembléia, proceder-se-á à leitura dos documentos referidos no parágrafo antecedente, os quais serão submetidos, pelo presidente, a discussão e votação, nesta não podendo tomar parte os membros da administração e, se houver, os do conselho fiscal.
+§ 2 º Instalada a assembléia, proceder-se-á à leitura dos documentos referidos no parágrafo antecedente, os quais serão submetidos, pelo presidente, a discussão e votação, nesta não podendo tomar parte os membros da administração e, se houver, os do conselho fiscal.
 
-§ 3 o A aprovação, sem reserva, do balanço patrimonial e do de resultado econômico, salvo erro, dolo ou simulação, exonera de responsabilidade os membros da administração e, se houver, os do conselho fiscal.
+§ 3 º A aprovação, sem reserva, do balanço patrimonial e do de resultado econômico, salvo erro, dolo ou simulação, exonera de responsabilidade os membros da administração e, se houver, os do conselho fiscal.
 
-§ 4 o Extingue-se em dois anos o direito de anular a aprovação a que se refere o parágrafo antecedente.
+§ 4 º Extingue-se em dois anos o direito de anular a aprovação a que se refere o parágrafo antecedente.
 
-Art. 1.079. Aplica-se às reuniões dos sócios, nos casos omissos no contrato, o estabelecido nesta Seção sobre a assembléia, obedecido o disposto no § 1 o do art. 1.072.
+Art. 1.079. Aplica-se às reuniões dos sócios, nos casos omissos no contrato, o estabelecido nesta Seção sobre a assembléia, obedecido o disposto no § 1 º do art. 1.072.
 
 Art. 1.080. As deliberações infringentes do contrato ou da lei tornam ilimitada a responsabilidade dos que expressamente as aprovaram.
 
@@ -4203,11 +4203,11 @@ Do Aumento e da Redução do Capital
 
 Art. 1.081. Ressalvado o disposto em lei especial, integralizadas as quotas, pode ser o capital aumentado, com a correspondente modificação do contrato.
 
-§ 1 o Até trinta dias após a deliberação, terão os sócios preferência para participar do aumento, na proporção das quotas de que sejam titulares.
+§ 1 º Até trinta dias após a deliberação, terão os sócios preferência para participar do aumento, na proporção das quotas de que sejam titulares.
 
-§ 2 o À cessão do direito de preferência, aplica-se o disposto no caput do art. 1.057.
+§ 2 º À cessão do direito de preferência, aplica-se o disposto no caput do art. 1.057.
 
-§ 3 o Decorrido o prazo da preferência, e assumida pelos sócios, ou por terceiros, a totalidade do aumento, haverá reunião ou assembléia dos sócios, para que seja aprovada a modificação do contrato.
+§ 3 º Decorrido o prazo da preferência, e assumida pelos sócios, ou por terceiros, a totalidade do aumento, haverá reunião ou assembléia dos sócios, para que seja aprovada a modificação do contrato.
 
 Art. 1.082. Pode a sociedade reduzir o capital, mediante a correspondente modificação do contrato:
 
@@ -4219,11 +4219,11 @@ Art. 1.083. No caso do inciso I do artigo antecedente, a redução do capital se
 
 Art. 1.084. No caso do inciso II do art. 1.082, a redução do capital será feita restituindo-se parte do valor das quotas aos sócios, ou dispensando-se as prestações ainda devidas, com diminuição proporcional, em ambos os casos, do valor nominal das quotas.
 
-§ 1 o No prazo de noventa dias, contado da data da publicação da ata da assembléia que aprovar a redução, o credor quirografário, por título líquido anterior a essa data, poderá opor-se ao deliberado.
+§ 1 º No prazo de noventa dias, contado da data da publicação da ata da assembléia que aprovar a redução, o credor quirografário, por título líquido anterior a essa data, poderá opor-se ao deliberado.
 
-§ 2 o A redução somente se tornará eficaz se, no prazo estabelecido no parágrafo antecedente, não for impugnada, ou se provado o pagamento da dívida ou o depósito judicial do respectivo valor.
+§ 2 º A redução somente se tornará eficaz se, no prazo estabelecido no parágrafo antecedente, não for impugnada, ou se provado o pagamento da dívida ou o depósito judicial do respectivo valor.
 
-§ 3 o Satisfeitas as condições estabelecidas no parágrafo antecedente, proceder-se-á à averbação, no Registro Público de Empresas Mercantis, da ata que tenha aprovado a redução.
+§ 3 º Satisfeitas as condições estabelecidas no parágrafo antecedente, proceder-se-á à averbação, no Registro Público de Empresas Mercantis, da ata que tenha aprovado a redução.
 
 Seção VII
 Da Resolução da Sociedade em Relação a Sócios Minoritários
@@ -4256,11 +4256,11 @@ Art. 1.090. A sociedade em comandita por ações tem o capital dividido em açõ
 
 Art. 1.091. Somente o acionista tem qualidade para administrar a sociedade e, como diretor, responde subsidiária e ilimitadamente pelas obrigações da sociedade.
 
-§ 1 o Se houver mais de um diretor, serão solidariamente responsáveis, depois de esgotados os bens sociais.
+§ 1 º Se houver mais de um diretor, serão solidariamente responsáveis, depois de esgotados os bens sociais.
 
-§ 2 o Os diretores serão nomeados no ato constitutivo da sociedade, sem limitação de tempo, e somente poderão ser destituídos por deliberação de acionistas que representem no mínimo dois terços do capital social.
+§ 2 º Os diretores serão nomeados no ato constitutivo da sociedade, sem limitação de tempo, e somente poderão ser destituídos por deliberação de acionistas que representem no mínimo dois terços do capital social.
 
-§ 3 o O diretor destituído ou exonerado continua, durante dois anos, responsável pelas obrigações sociais contraídas sob sua administração.
+§ 3 º O diretor destituído ou exonerado continua, durante dois anos, responsável pelas obrigações sociais contraídas sob sua administração.
 
 Art. 1.092. A assembléia geral não pode, sem o consentimento dos diretores, mudar o objeto essencial da sociedade, prorrogar-lhe o prazo de duração, aumentar ou diminuir o capital social, criar debêntures, ou partes beneficiárias.
 
@@ -4289,9 +4289,9 @@ VIII - indivisibilidade do fundo de reserva entre os sócios, ainda que em caso 
 
 Art. 1.095. Na sociedade cooperativa, a responsabilidade dos sócios pode ser limitada ou ilimitada.
 
-§ 1 o É limitada a responsabilidade na cooperativa em que o sócio responde somente pelo valor de suas quotas e pelo prejuízo verificado nas operações sociais, guardada a proporção de sua participação nas mesmas operações.
+§ 1 º É limitada a responsabilidade na cooperativa em que o sócio responde somente pelo valor de suas quotas e pelo prejuízo verificado nas operações sociais, guardada a proporção de sua participação nas mesmas operações.
 
-§ 2 o É ilimitada a responsabilidade na cooperativa em que o sócio responde solidária e ilimitadamente pelas obrigações sociais.
+§ 2 º É ilimitada a responsabilidade na cooperativa em que o sócio responde solidária e ilimitadamente pelas obrigações sociais.
 
 Art. 1.096. No que a lei for omissa, aplicam-se as disposições referentes à sociedade simples, resguardadas as características estabelecidas no art. 1.094.
 
@@ -4384,9 +4384,9 @@ Art. 1.116. Na incorporação, uma ou várias sociedades são absorvidas por out
 
 Art. 1.117. A deliberação dos sócios da sociedade incorporada deverá aprovar as bases da operação e o projeto de reforma do ato constitutivo.
 
-§ 1 o A sociedade que houver de ser incorporada tomará conhecimento desse ato, e, se o aprovar, autorizará os administradores a praticar o necessário à incorporação, inclusive a subscrição em bens pelo valor da diferença que se verificar entre o ativo e o passivo.
+§ 1 º A sociedade que houver de ser incorporada tomará conhecimento desse ato, e, se o aprovar, autorizará os administradores a praticar o necessário à incorporação, inclusive a subscrição em bens pelo valor da diferença que se verificar entre o ativo e o passivo.
 
-§ 2 o A deliberação dos sócios da sociedade incorporadora compreenderá a nomeação dos peritos para a avaliação do patrimônio líquido da sociedade, que tenha de ser incorporada.
+§ 2 º A deliberação dos sócios da sociedade incorporadora compreenderá a nomeação dos peritos para a avaliação do patrimônio líquido da sociedade, que tenha de ser incorporada.
 
 Art. 1.118. Aprovados os atos da incorporação, a incorporadora declarará extinta a incorporada, e promoverá a respectiva averbação no registro próprio.
 
@@ -4394,21 +4394,21 @@ Art. 1.119. A fusão determina a extinção das sociedades que se unem, para for
 
 Art. 1.120. A fusão será decidida, na forma estabelecida para os respectivos tipos, pelas sociedades que pretendam unir-se.
 
-§ 1 o Em reunião ou assembléia dos sócios de cada sociedade, deliberada a fusão e aprovado o projeto do ato constitutivo da nova sociedade, bem como o plano de distribuição do capital social, serão nomeados os peritos para a avaliação do patrimônio da sociedade.
+§ 1 º Em reunião ou assembléia dos sócios de cada sociedade, deliberada a fusão e aprovado o projeto do ato constitutivo da nova sociedade, bem como o plano de distribuição do capital social, serão nomeados os peritos para a avaliação do patrimônio da sociedade.
 
-§ 2 o Apresentados os laudos, os administradores convocarão reunião ou assembléia dos sócios para tomar conhecimento deles, decidindo sobre a constituição definitiva da nova sociedade.
+§ 2 º Apresentados os laudos, os administradores convocarão reunião ou assembléia dos sócios para tomar conhecimento deles, decidindo sobre a constituição definitiva da nova sociedade.
 
-§ 3 o É vedado aos sócios votar o laudo de avaliação do patrimônio da sociedade de que façam parte.
+§ 3 º É vedado aos sócios votar o laudo de avaliação do patrimônio da sociedade de que façam parte.
 
 Art. 1.121. Constituída a nova sociedade, aos administradores incumbe fazer inscrever, no registro próprio da sede, os atos relativos à fusão.
 
 Art. 1.122. Até noventa dias após publicados os atos relativos à incorporação, fusão ou cisão, o credor anterior, por ela prejudicado, poderá promover judicialmente a anulação deles.
 
-§ 1 o A consignação em pagamento prejudicará a anulação pleiteada.
+§ 1 º A consignação em pagamento prejudicará a anulação pleiteada.
 
-§ 2 o Sendo ilíquida a dívida, a sociedade poderá garantir-lhe a execução, suspendendo-se o processo de anulação.
+§ 2 º Sendo ilíquida a dívida, a sociedade poderá garantir-lhe a execução, suspendendo-se o processo de anulação.
 
-§ 3 o Ocorrendo, no prazo deste artigo, a falência da sociedade incorporadora, da sociedade nova ou da cindida, qualquer credor anterior terá direito a pedir a separação dos patrimônios, para o fim de serem os créditos pagos pelos bens das respectivas massas.
+§ 3 º Ocorrendo, no prazo deste artigo, a falência da sociedade incorporadora, da sociedade nova ou da cindida, qualquer credor anterior terá direito a pedir a separação dos patrimônios, para o fim de serem os créditos pagos pelos bens das respectivas massas.
 
 CAPÍTULO XI
 Da Sociedade Dependente de Autorização
@@ -4447,9 +4447,9 @@ Parágrafo único. A sociedade promoverá, também no órgão oficial da União 
 
 Art. 1.132. As sociedades anônimas nacionais, que dependam de autorização do Poder Executivo para funcionar, não se constituirão sem obtê-la, quando seus fundadores pretenderem recorrer a subscrição pública para a formação do capital.
 
-§ 1 o Os fundadores deverão juntar ao requerimento cópias autênticas do projeto do estatuto e do prospecto.
+§ 1 º Os fundadores deverão juntar ao requerimento cópias autênticas do projeto do estatuto e do prospecto.
 
-§ 2 o Obtida a autorização e constituída a sociedade, proceder-se-á à inscrição dos seus atos constitutivos.
+§ 2 º Obtida a autorização e constituída a sociedade, proceder-se-á à inscrição dos seus atos constitutivos.
 
 Art. 1.133. Dependem de aprovação as modificações do contrato ou do estatuto de sociedade sujeita a autorização do Poder Executivo, salvo se decorrerem de aumento do capital social, em virtude de utilização de reservas ou reavaliação do ativo.
 
@@ -4458,7 +4458,7 @@ Da Sociedade Estrangeira
 
 Art. 1.134. A sociedade estrangeira, qualquer que seja o seu objeto, não pode, sem autorização do Poder Executivo, funcionar no País, ainda que por estabelecimentos subordinados, podendo, todavia, ressalvados os casos expressos em lei, ser acionista de sociedade anônima brasileira.
 
-§ 1 o Ao requerimento de autorização devem juntar-se:
+§ 1 º Ao requerimento de autorização devem juntar-se:
 
 I - prova de se achar a sociedade constituída conforme a lei de seu país;
 
@@ -4472,17 +4472,17 @@ V - prova de nomeação do representante no Brasil, com poderes expressos para a
 
 VI - último balanço.
 
-§ 2 o Os documentos serão autenticados, de conformidade com a lei nacional da sociedade requerente, legalizados no consulado brasileiro da respectiva sede e acompanhados de tradução em vernáculo.
+§ 2 º Os documentos serão autenticados, de conformidade com a lei nacional da sociedade requerente, legalizados no consulado brasileiro da respectiva sede e acompanhados de tradução em vernáculo.
 
 Art. 1.135. É facultado ao Poder Executivo, para conceder a autorização, estabelecer condições convenientes à defesa dos interesses nacionais.
 
-Parágrafo único. Aceitas as condições, expedirá o Poder Executivo decreto de autorização, do qual constará o montante de capital destinado às operações no País, cabendo à sociedade promover a publicação dos atos referidos no art. 1.131 e no § 1 o do art. 1.134.
+Parágrafo único. Aceitas as condições, expedirá o Poder Executivo decreto de autorização, do qual constará o montante de capital destinado às operações no País, cabendo à sociedade promover a publicação dos atos referidos no art. 1.131 e no § 1 º do art. 1.134.
 
 Art. 1.136. A sociedade autorizada não pode iniciar sua atividade antes de inscrita no registro próprio do lugar em que se deva estabelecer.
 
-§ 1 o O requerimento de inscrição será instruído com exemplar da publicação exigida no parágrafo único do artigo antecedente, acompanhado de documento do depósito em dinheiro, em estabelecimento bancário oficial, do capital ali mencionado.
+§ 1 º O requerimento de inscrição será instruído com exemplar da publicação exigida no parágrafo único do artigo antecedente, acompanhado de documento do depósito em dinheiro, em estabelecimento bancário oficial, do capital ali mencionado.
 
-§ 2 o Arquivados esses documentos, a inscrição será feita por termo em livro especial para as sociedades estrangeiras, com número de ordem contínuo para todas as sociedades inscritas; no termo constarão:
+§ 2 º Arquivados esses documentos, a inscrição será feita por termo em livro especial para as sociedades estrangeiras, com número de ordem contínuo para todas as sociedades inscritas; no termo constarão:
 
 I - nome, objeto, duração e sede da sociedade no estrangeiro;
 
@@ -4494,7 +4494,7 @@ IV - capital destinado às operações no País;
 
 V - individuação do seu representante permanente.
 
-§ 3 o Inscrita a sociedade, promover-se-á a publicação determinada no parágrafo único do art. 1.131.
+§ 3 º Inscrita a sociedade, promover-se-á a publicação determinada no parágrafo único do art. 1.131.
 
 Art. 1.137. A sociedade estrangeira autorizada a funcionar ficará sujeita às leis e aos tribunais brasileiros, quanto aos atos ou operações praticados no Brasil.
 
@@ -4512,11 +4512,11 @@ Parágrafo único. Sob pena, também, de lhe ser cassada a autorização, a soci
 
 Art. 1.141. Mediante autorização do Poder Executivo, a sociedade estrangeira admitida a funcionar no País pode nacionalizar-se, transferindo sua sede para o Brasil.
 
-§ 1 o Para o fim previsto neste artigo, deverá a sociedade, por seus representantes, oferecer, com o requerimento, os documentos exigidos no art. 1.134, e ainda a prova da realização do capital, pela forma declarada no contrato, ou no estatuto, e do ato em que foi deliberada a nacionalização.
+§ 1 º Para o fim previsto neste artigo, deverá a sociedade, por seus representantes, oferecer, com o requerimento, os documentos exigidos no art. 1.134, e ainda a prova da realização do capital, pela forma declarada no contrato, ou no estatuto, e do ato em que foi deliberada a nacionalização.
 
-§ 2 o O Poder Executivo poderá impor as condições que julgar convenientes à defesa dos interesses nacionais.
+§ 2 º O Poder Executivo poderá impor as condições que julgar convenientes à defesa dos interesses nacionais.
 
-§ 3 o Aceitas as condições pelo representante, proceder-se-á, após a expedição do decreto de autorização, à inscrição da sociedade e publicação do respectivo termo.
+§ 3 º Aceitas as condições pelo representante, proceder-se-á, após a expedição do decreto de autorização, à inscrição da sociedade e publicação do respectivo termo.
 
 TÍTULO III
 Do Estabelecimento
@@ -4558,19 +4558,19 @@ Art. 1.150. O empresário e a sociedade empresária vinculam-se ao Registro Púb
 
 Art. 1.151. O registro dos atos sujeitos à formalidade exigida no artigo antecedente será requerido pela pessoa obrigada em lei, e, no caso de omissão ou demora, pelo sócio ou qualquer interessado.
 
-§ 1 o Os documentos necessários ao registro deverão ser apresentados no prazo de trinta dias, contado da lavratura dos atos respectivos.
+§ 1 º Os documentos necessários ao registro deverão ser apresentados no prazo de trinta dias, contado da lavratura dos atos respectivos.
 
-§ 2 o Requerido além do prazo previsto neste artigo, o registro somente produzirá efeito a partir da data de sua concessão.
+§ 2 º Requerido além do prazo previsto neste artigo, o registro somente produzirá efeito a partir da data de sua concessão.
 
-§ 3 o As pessoas obrigadas a requerer o registro responderão por perdas e danos, em caso de omissão ou demora.
+§ 3 º As pessoas obrigadas a requerer o registro responderão por perdas e danos, em caso de omissão ou demora.
 
 Art. 1.152. Cabe ao órgão incumbido do registro verificar a regularidade das publicações determinadas em lei, de acordo com o disposto nos parágrafos deste artigo.
 
-§ 1 o Salvo exceção expressa, as publicações ordenadas neste Livro serão feitas no órgão oficial da União ou do Estado, conforme o local da sede do empresário ou da sociedade, e em jornal de grande circulação.
+§ 1 º Salvo exceção expressa, as publicações ordenadas neste Livro serão feitas no órgão oficial da União ou do Estado, conforme o local da sede do empresário ou da sociedade, e em jornal de grande circulação.
 
-§ 2 o As publicações das sociedades estrangeiras serão feitas nos órgãos oficiais da União e do Estado onde tiverem sucursais, filiais ou agências.
+§ 2 º As publicações das sociedades estrangeiras serão feitas nos órgãos oficiais da União e do Estado onde tiverem sucursais, filiais ou agências.
 
-§ 3 o O anúncio de convocação da assembléia de sócios será publicado por três vezes, ao menos, devendo mediar, entre a data da primeira inserção e a da realização da assembléia, o prazo mínimo de oito dias, para a primeira convocação, e de cinco dias, para as posteriores.
+§ 3 º O anúncio de convocação da assembléia de sócios será publicado por três vezes, ao menos, devendo mediar, entre a data da primeira inserção e a da realização da assembléia, o prazo mínimo de oito dias, para a primeira convocação, e de cinco dias, para as posteriores.
 
 Art. 1.153. Cumpre à autoridade competente, antes de efetivar o registro, verificar a autenticidade e a legitimidade do signatário do requerimento, bem como fiscalizar a observância das prescrições legais concernentes ao ato ou aos documentos apresentados.
 
@@ -4595,11 +4595,11 @@ Parágrafo único. Ficam solidária e ilimitadamente responsáveis pelas obriga�
 
 Art. 1.158. Pode a sociedade limitada adotar firma ou denominação, integradas pela palavra final "limitada" ou a sua abreviatura.
 
-§ 1 o A firma será composta com o nome de um ou mais sócios, desde que pessoas físicas, de modo indicativo da relação social.
+§ 1 º A firma será composta com o nome de um ou mais sócios, desde que pessoas físicas, de modo indicativo da relação social.
 
-§ 2 o A denominação deve designar o objeto da sociedade, sendo permitido nela figurar o nome de um ou mais sócios.
+§ 2 º A denominação deve designar o objeto da sociedade, sendo permitido nela figurar o nome de um ou mais sócios.
 
-§ 3 o A omissão da palavra "limitada" determina a responsabilidade solidária e ilimitada dos administradores que assim empregarem a firma ou a denominação da sociedade.
+§ 3 º A omissão da palavra "limitada" determina a responsabilidade solidária e ilimitada dos administradores que assim empregarem a firma ou a denominação da sociedade.
 
 Art. 1.159. A sociedade cooperativa funciona sob denominação integrada pelo vocábulo "cooperativa".
 
@@ -4674,9 +4674,9 @@ Da Escrituração
 
 Art. 1.179. O empresário e a sociedade empresária são obrigados a seguir um sistema de contabilidade, mecanizado ou não, com base na escrituração uniforme de seus livros, em correspondência com a documentação respectiva, e a levantar anualmente o balanço patrimonial e o de resultado econômico.
 
-§ 1 o Salvo o disposto no art. 1.180, o número e a espécie de livros ficam a critério dos interessados.
+§ 1 º Salvo o disposto no art. 1.180, o número e a espécie de livros ficam a critério dos interessados.
 
-§ 2 o É dispensado das exigências deste artigo o pequeno empresário a que se refere o art. 970.
+§ 2 º É dispensado das exigências deste artigo o pequeno empresário a que se refere o art. 970.
 
 Art. 1.180. Além dos demais livros exigidos por lei, é indispensável o Diário, que pode ser substituído por fichas no caso de escrituração mecanizada ou eletrônica.
 
@@ -4694,9 +4694,9 @@ Parágrafo único. É permitido o uso de código de números ou de abreviaturas,
 
 Art. 1.184. No Diário serão lançadas, com individuação, clareza e caracterização do documento respectivo, dia a dia, por escrita direta ou reprodução, todas as operações relativas ao exercício da empresa.
 
-§ 1 o Admite-se a escrituração resumida do Diário, com totais que não excedam o período de trinta dias, relativamente a contas cujas operações sejam numerosas ou realizadas fora da sede do estabelecimento, desde que utilizados livros auxiliares regularmente autenticados, para registro individualizado, e conservados os documentos que permitam a sua perfeita verificação.
+§ 1 º Admite-se a escrituração resumida do Diário, com totais que não excedam o período de trinta dias, relativamente a contas cujas operações sejam numerosas ou realizadas fora da sede do estabelecimento, desde que utilizados livros auxiliares regularmente autenticados, para registro individualizado, e conservados os documentos que permitam a sua perfeita verificação.
 
-§ 2 o Serão lançados no Diário o balanço patrimonial e o de resultado econômico, devendo ambos ser assinados por técnico em Ciências Contábeis legalmente habilitado e pelo empresário ou sociedade empresária.
+§ 2 º Serão lançados no Diário o balanço patrimonial e o de resultado econômico, devendo ambos ser assinados por técnico em Ciências Contábeis legalmente habilitado e pelo empresário ou sociedade empresária.
 
 Art. 1.185. O empresário ou sociedade empresária que adotar o sistema de fichas de lançamentos poderá substituir o livro Diário pelo livro Balancetes Diários e Balanços, observadas as mesmas formalidades extrínsecas exigidas para aquele.
 
@@ -4734,11 +4734,11 @@ Art. 1.190. Ressalvados os casos previstos em lei, nenhuma autoridade, juiz ou t
 
 Art. 1.191. O juiz só poderá autorizar a exibição integral dos livros e papéis de escrituração quando necessária para resolver questões relativas a sucessão, comunhão ou sociedade, administração ou gestão à conta de outrem, ou em caso de falência.
 
-§ 1 o O juiz ou tribunal que conhecer de medida cautelar ou de ação pode, a requerimento ou de ofício, ordenar que os livros de qualquer das partes, ou de ambas, sejam examinados na presença do empresário ou da sociedade empresária a que pertencerem, ou de pessoas por estes nomeadas, para deles se extrair o que interessar à questão.
+§ 1 º O juiz ou tribunal que conhecer de medida cautelar ou de ação pode, a requerimento ou de ofício, ordenar que os livros de qualquer das partes, ou de ambas, sejam examinados na presença do empresário ou da sociedade empresária a que pertencerem, ou de pessoas por estes nomeadas, para deles se extrair o que interessar à questão.
 
-§ 2 o Achando-se os livros em outra jurisdição, nela se fará o exame, perante o respectivo juiz.
+§ 2 º Achando-se os livros em outra jurisdição, nela se fará o exame, perante o respectivo juiz.
 
-Art. 1.192. Recusada a apresentação dos livros, nos casos do artigo antecedente, serão apreendidos judicialmente e, no do seu § 1 o , ter-se-á como verdadeiro o alegado pela parte contrária para se provar pelos livros.
+Art. 1.192. Recusada a apresentação dos livros, nos casos do artigo antecedente, serão apreendidos judicialmente e, no do seu § 1 º , ter-se-á como verdadeiro o alegado pela parte contrária para se provar pelos livros.
 
 Parágrafo único. A confissão resultante da recusa pode ser elidida por prova documental em contrário.
 
@@ -4801,9 +4801,9 @@ Dos Efeitos da Posse
 
 Art. 1.210. O possuidor tem direito a ser mantido na posse em caso de turbação, restituído no de esbulho, e segurado de violência iminente, se tiver justo receio de ser molestado.
 
-§ 1 o O possuidor turbado, ou esbulhado, poderá manter-se ou restituir-se por sua própria força, contanto que o faça logo; os atos de defesa, ou de desforço, não podem ir além do indispensável à manutenção, ou restituição da posse.
+§ 1 º O possuidor turbado, ou esbulhado, poderá manter-se ou restituir-se por sua própria força, contanto que o faça logo; os atos de defesa, ou de desforço, não podem ir além do indispensável à manutenção, ou restituição da posse.
 
-§ 2 o Não obsta à manutenção ou reintegração na posse a alegação de propriedade, ou de outro direito sobre a coisa.
+§ 2 º Não obsta à manutenção ou reintegração na posse a alegação de propriedade, ou de outro direito sobre a coisa.
 
 Art. 1.211. Quando mais de uma pessoa se disser possuidora, manter-se-á provisoriamente a que tiver a coisa, se não estiver manifesto que a obteve de alguma das outras por modo vicioso.
 
@@ -4889,15 +4889,15 @@ Disposições Preliminares
 
 Art. 1.228. O proprietário tem a faculdade de usar, gozar e dispor da coisa, e o direito de reavê-la do poder de quem quer que injustamente a possua ou detenha.
 
-§ 1 o O direito de propriedade deve ser exercido em consonância com as suas finalidades econômicas e sociais e de modo que sejam preservados, de conformidade com o estabelecido em lei especial, a flora, a fauna, as belezas naturais, o equilíbrio ecológico e o patrimônio histórico e artístico, bem como evitada a poluição do ar e das águas.
+§ 1 º O direito de propriedade deve ser exercido em consonância com as suas finalidades econômicas e sociais e de modo que sejam preservados, de conformidade com o estabelecido em lei especial, a flora, a fauna, as belezas naturais, o equilíbrio ecológico e o patrimônio histórico e artístico, bem como evitada a poluição do ar e das águas.
 
-§ 2 o São defesos os atos que não trazem ao proprietário qualquer comodidade, ou utilidade, e sejam animados pela intenção de prejudicar outrem.
+§ 2 º São defesos os atos que não trazem ao proprietário qualquer comodidade, ou utilidade, e sejam animados pela intenção de prejudicar outrem.
 
-§ 3 o O proprietário pode ser privado da coisa, nos casos de desapropriação, por necessidade ou utilidade pública ou interesse social, bem como no de requisição, em caso de perigo público iminente.
+§ 3 º O proprietário pode ser privado da coisa, nos casos de desapropriação, por necessidade ou utilidade pública ou interesse social, bem como no de requisição, em caso de perigo público iminente.
 
-§ 4 o O proprietário também pode ser privado da coisa se o imóvel reivindicado consistir em extensa área, na posse ininterrupta e de boa-fé, por mais de cinco anos, de considerável número de pessoas, e estas nela houverem realizado, em conjunto ou separadamente, obras e serviços considerados pelo juiz de interesse social e econômico relevante.
+§ 4 º O proprietário também pode ser privado da coisa se o imóvel reivindicado consistir em extensa área, na posse ininterrupta e de boa-fé, por mais de cinco anos, de considerável número de pessoas, e estas nela houverem realizado, em conjunto ou separadamente, obras e serviços considerados pelo juiz de interesse social e econômico relevante.
 
-§ 5 o No caso do parágrafo antecedente, o juiz fixará a justa indenização devida ao proprietário; pago o preço, valerá a sentença como título para o registro do imóvel em nome dos possuidores.
+§ 5 º No caso do parágrafo antecedente, o juiz fixará a justa indenização devida ao proprietário; pago o preço, valerá a sentença como título para o registro do imóvel em nome dos possuidores.
 
 Art. 1.229. A propriedade do solo abrange a do espaço aéreo e subsolo correspondentes, em altura e profundidade úteis ao seu exercício, não podendo o proprietário opor-se a atividades que sejam realizadas, por terceiros, a uma altura ou profundidade tais, que não tenha ele interesse legítimo em impedi-las.
 
@@ -4942,15 +4942,15 @@ Art. 1.239. Aquele que, não sendo proprietário de imóvel rural ou urbano, pos
 
 Art. 1.240. Aquele que possuir, como sua, área urbana de até duzentos e cinqüenta metros quadrados, por cinco anos ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirir-lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano ou rural.
 
-§ 1 o O título de domínio e a concessão de uso serão conferidos ao homem ou à mulher, ou a ambos, independentemente do estado civil.
+§ 1 º O título de domínio e a concessão de uso serão conferidos ao homem ou à mulher, ou a ambos, independentemente do estado civil.
 
-§ 2 o O direito previsto no parágrafo antecedente não será reconhecido ao mesmo possuidor mais de uma vez.
+§ 2 º O direito previsto no parágrafo antecedente não será reconhecido ao mesmo possuidor mais de uma vez.
 
 Art. 1.240-A. Aquele que exercer, por 2 (dois) anos ininterruptamente e sem oposição, posse direta, com exclusividade, sobre imóvel urbano de até 250m² (duzentos e cinquenta metros quadrados) cuja propriedade divida com ex-cônjuge ou ex-companheiro que abandonou o lar, utilizando-o para sua moradia ou de sua família, adquirir-lhe-á o domínio integral, desde que não seja proprietário de outro imóvel urbano ou rural. (Incluído pela Lei nº 12.424, de 2011)
 
-§ 1 o O direito previsto no caput não será reconhecido ao mesmo possuidor mais de uma vez.
+§ 1 º O direito previsto no caput não será reconhecido ao mesmo possuidor mais de uma vez.
 
-§ 2 o (VETADO) . (Incluído pela Lei nº 12.424, de 2011)
+§ 2 º (VETADO) . (Incluído pela Lei nº 12.424, de 2011)
 
 Art. 1.241. Poderá o possuidor requerer ao juiz seja declarada adquirida, mediante usucapião, a propriedade imóvel.
 
@@ -4969,9 +4969,9 @@ Da Aquisição pelo Registro do Título
 
 Art. 1.245. Transfere-se entre vivos a propriedade mediante o registro do título translativo no Registro de Imóveis.
 
-§ 1 o Enquanto não se registrar o título translativo, o alienante continua a ser havido como dono do imóvel.
+§ 1 º Enquanto não se registrar o título translativo, o alienante continua a ser havido como dono do imóvel.
 
-§ 2 o Enquanto não se promover, por meio de ação própria, a decretação de invalidade do registro, e o respectivo cancelamento, o adquirente continua a ser havido como dono do imóvel.
+§ 2 º Enquanto não se promover, por meio de ação própria, a decretação de invalidade do registro, e o respectivo cancelamento, o adquirente continua a ser havido como dono do imóvel.
 
 Art. 1.246. O registro é eficaz desde o momento em que se apresentar o título ao oficial do registro, e este o prenotar no protocolo.
 
@@ -5084,9 +5084,9 @@ Parágrafo único. Subentende-se a tradição quando o transmitente continua a p
 
 Art. 1.268. Feita por quem não seja proprietário, a tradição não aliena a propriedade, exceto se a coisa, oferecida ao público, em leilão ou estabelecimento comercial, for transferida em circunstâncias tais que, ao adquirente de boa-fé, como a qualquer pessoa, o alienante se afigurar dono.
 
-§ 1 o Se o adquirente estiver de boa-fé e o alienante adquirir depois a propriedade, considera-se realizada a transferência desde o momento em que ocorreu a tradição.
+§ 1 º Se o adquirente estiver de boa-fé e o alienante adquirir depois a propriedade, considera-se realizada a transferência desde o momento em que ocorreu a tradição.
 
-§ 2 o Não transfere a propriedade a tradição, quando tiver por título um negócio jurídico nulo.
+§ 2 º Não transfere a propriedade a tradição, quando tiver por título um negócio jurídico nulo.
 
 Seção V
 Da Especificação
@@ -5095,20 +5095,20 @@ Art. 1.269. Aquele que, trabalhando em matéria-prima em parte alheia, obtiver e
 
 Art. 1.270. Se toda a matéria for alheia, e não se puder reduzir à forma precedente, será do especificador de boa-fé a espécie nova.
 
-§ 1 o Sendo praticável a redução, ou quando impraticável, se a espécie nova se obteve de má-fé, pertencerá ao dono da matéria-prima.
+§ 1 º Sendo praticável a redução, ou quando impraticável, se a espécie nova se obteve de má-fé, pertencerá ao dono da matéria-prima.
 
-§ 2 o Em qualquer caso, inclusive o da pintura em relação à tela, da escultura, escritura e outro qualquer trabalho gráfico em relação à matéria-prima, a espécie nova será do especificador, se o seu valor exceder consideravelmente o da matéria-prima.
+§ 2 º Em qualquer caso, inclusive o da pintura em relação à tela, da escultura, escritura e outro qualquer trabalho gráfico em relação à matéria-prima, a espécie nova será do especificador, se o seu valor exceder consideravelmente o da matéria-prima.
 
-Art. 1.271. Aos prejudicados, nas hipóteses dos arts. 1.269 e 1.270, se ressarcirá o dano que sofrerem, menos ao especificador de má-fé, no caso do § 1 o do artigo antecedente, quando irredutível a especificação.
+Art. 1.271. Aos prejudicados, nas hipóteses dos arts. 1.269 e 1.270, se ressarcirá o dano que sofrerem, menos ao especificador de má-fé, no caso do § 1 º do artigo antecedente, quando irredutível a especificação.
 
 Seção VI
 Da Confusão, da Comissão e da Adjunção
 
 Art. 1.272. As coisas pertencentes a diversos donos, confundidas, misturadas ou adjuntadas sem o consentimento deles, continuam a pertencer-lhes, sendo possível separá-las sem deterioração.
 
-§ 1 o Não sendo possível a separação das coisas, ou exigindo dispêndio excessivo, subsiste indiviso o todo, cabendo a cada um dos donos quinhão proporcional ao valor da coisa com que entrou para a mistura ou agregado.
+§ 1 º Não sendo possível a separação das coisas, ou exigindo dispêndio excessivo, subsiste indiviso o todo, cabendo a cada um dos donos quinhão proporcional ao valor da coisa com que entrou para a mistura ou agregado.
 
-§ 2 o Se uma das coisas puder considerar-se principal, o dono sê-lo-á do todo, indenizando os outros.
+§ 2 º Se uma das coisas puder considerar-se principal, o dono sê-lo-á do todo, indenizando os outros.
 
 Art. 1.273. Se a confusão, comissão ou adjunção se operou de má-fé, à outra parte caberá escolher entre adquirir a propriedade do todo, pagando o que não for seu, abatida a indenização que lhe for devida, ou renunciar ao que lhe pertencer, caso em que será indenizado.
 
@@ -5133,9 +5133,9 @@ Parágrafo único. Nos casos dos incisos I e II, os efeitos da perda da propried
 
 Art. 1.276. O imóvel urbano que o proprietário abandonar, com a intenção de não mais o conservar em seu patrimônio, e que se não encontrar na posse de outrem, poderá ser arrecadado, como bem vago, e passar, três anos depois, à propriedade do Município ou à do Distrito Federal, se se achar nas respectivas circunscrições.
 
-§ 1 o O imóvel situado na zona rural, abandonado nas mesmas circunstâncias, poderá ser arrecadado, como bem vago, e passar, três anos depois, à propriedade da União, onde quer que ele se localize.
+§ 1 º O imóvel situado na zona rural, abandonado nas mesmas circunstâncias, poderá ser arrecadado, como bem vago, e passar, três anos depois, à propriedade da União, onde quer que ele se localize.
 
-§ 2 o Presumir-se-á de modo absoluto a intenção a que se refere este artigo, quando, cessados os atos de posse, deixar o proprietário de satisfazer os ônus fiscais.
+§ 2 º Presumir-se-á de modo absoluto a intenção a que se refere este artigo, quando, cessados os atos de posse, deixar o proprietário de satisfazer os ônus fiscais.
 
 CAPÍTULO V
 Dos Direitos de Vizinhança
@@ -5169,11 +5169,11 @@ Da Passagem Forçada
 
 Art. 1.285. O dono do prédio que não tiver acesso a via pública, nascente ou porto, pode, mediante pagamento de indenização cabal, constranger o vizinho a lhe dar passagem, cujo rumo será judicialmente fixado, se necessário.
 
-§ 1 o Sofrerá o constrangimento o vizinho cujo imóvel mais natural e facilmente se prestar à passagem.
+§ 1 º Sofrerá o constrangimento o vizinho cujo imóvel mais natural e facilmente se prestar à passagem.
 
-§ 2 o Se ocorrer alienação parcial do prédio, de modo que uma das partes perca o acesso a via pública, nascente ou porto, o proprietário da outra deve tolerar a passagem.
+§ 2 º Se ocorrer alienação parcial do prédio, de modo que uma das partes perca o acesso a via pública, nascente ou porto, o proprietário da outra deve tolerar a passagem.
 
-§ 3 o Aplica-se o disposto no parágrafo antecedente ainda quando, antes da alienação, existia passagem através de imóvel vizinho, não estando o proprietário deste constrangido, depois, a dar uma outra.
+§ 3 º Aplica-se o disposto no parágrafo antecedente ainda quando, antes da alienação, existia passagem através de imóvel vizinho, não estando o proprietário deste constrangido, depois, a dar uma outra.
 
 Seção IV
 Da Passagem de Cabos e Tubulações
@@ -5201,11 +5201,11 @@ Art. 1.292. O proprietário tem direito de construir barragens, açudes, ou outr
 
 Art. 1.293. É permitido a quem quer que seja, mediante prévia indenização aos proprietários prejudicados, construir canais, através de prédios alheios, para receber as águas a que tenha direito, indispensáveis às primeiras necessidades da vida, e, desde que não cause prejuízo considerável à agricultura e à indústria, bem como para o escoamento de águas supérfluas ou acumuladas, ou a drenagem de terrenos.
 
-§ 1 o Ao proprietário prejudicado, em tal caso, também assiste direito a ressarcimento pelos danos que de futuro lhe advenham da infiltração ou irrupção das águas, bem como da deterioração das obras destinadas a canalizá-las.
+§ 1 º Ao proprietário prejudicado, em tal caso, também assiste direito a ressarcimento pelos danos que de futuro lhe advenham da infiltração ou irrupção das águas, bem como da deterioração das obras destinadas a canalizá-las.
 
-§ 2 o O proprietário prejudicado poderá exigir que seja subterrânea a canalização que atravessa áreas edificadas, pátios, hortas, jardins ou quintais.
+§ 2 º O proprietário prejudicado poderá exigir que seja subterrânea a canalização que atravessa áreas edificadas, pátios, hortas, jardins ou quintais.
 
-§ 3 o O aqueduto será construído de maneira que cause o menor prejuízo aos proprietários dos imóveis vizinhos, e a expensas do seu dono, a quem incumbem também as despesas de conservação.
+§ 3 º O aqueduto será construído de maneira que cause o menor prejuízo aos proprietários dos imóveis vizinhos, e a expensas do seu dono, a quem incumbem também as despesas de conservação.
 
 Art. 1.294. Aplica-se ao direito de aqueduto o disposto nos arts. 1.286 e 1.287.
 
@@ -5220,11 +5220,11 @@ Dos Limites entre Prédios e do Direito de Tapagem
 
 Art. 1.297. O proprietário tem direito a cercar, murar, valar ou tapar de qualquer modo o seu prédio, urbano ou rural, e pode constranger o seu confinante a proceder com ele à demarcação entre os dois prédios, a aviventar rumos apagados e a renovar marcos destruídos ou arruinados, repartindo-se proporcionalmente entre os interessados as respectivas despesas.
 
-§ 1 o Os intervalos, muros, cercas e os tapumes divisórios, tais como sebes vivas, cercas de arame ou de madeira, valas ou banquetas, presumem-se, até prova em contrário, pertencer a ambos os proprietários confinantes, sendo estes obrigados, de conformidade com os costumes da localidade, a concorrer, em partes iguais, para as despesas de sua construção e conservação.
+§ 1 º Os intervalos, muros, cercas e os tapumes divisórios, tais como sebes vivas, cercas de arame ou de madeira, valas ou banquetas, presumem-se, até prova em contrário, pertencer a ambos os proprietários confinantes, sendo estes obrigados, de conformidade com os costumes da localidade, a concorrer, em partes iguais, para as despesas de sua construção e conservação.
 
-§ 2 o As sebes vivas, as árvores, ou plantas quaisquer, que servem de marco divisório, só podem ser cortadas, ou arrancadas, de comum acordo entre proprietários.
+§ 2 º As sebes vivas, as árvores, ou plantas quaisquer, que servem de marco divisório, só podem ser cortadas, ou arrancadas, de comum acordo entre proprietários.
 
-§ 3 o A construção de tapumes especiais para impedir a passagem de animais de pequeno porte, ou para outro fim, pode ser exigida de quem provocou a necessidade deles, pelo proprietário, que não está obrigado a concorrer para as despesas.
+§ 3 º A construção de tapumes especiais para impedir a passagem de animais de pequeno porte, ou para outro fim, pode ser exigida de quem provocou a necessidade deles, pelo proprietário, que não está obrigado a concorrer para as despesas.
 
 Art. 1.298. Sendo confusos, os limites, em falta de outro meio, se determinarão de conformidade com a posse justa; e, não se achando ela provada, o terreno contestado se dividirá por partes iguais entre os prédios, ou, não sendo possível a divisão cômoda, se adjudicará a um deles, mediante indenização ao outro.
 
@@ -5237,9 +5237,9 @@ Art. 1.300. O proprietário construirá de maneira que o seu prédio não despej
 
 Art. 1.301. É defeso abrir janelas, ou fazer eirado, terraço ou varanda, a menos de metro e meio do terreno vizinho.
 
-§ 1 o As janelas cuja visão não incida sobre a linha divisória, bem como as perpendiculares, não poderão ser abertas a menos de setenta e cinco centímetros.
+§ 1 º As janelas cuja visão não incida sobre a linha divisória, bem como as perpendiculares, não poderão ser abertas a menos de setenta e cinco centímetros.
 
-§ 2 o As disposições deste artigo não abrangem as aberturas para luz ou ventilação, não maiores de dez centímetros de largura sobre vinte de comprimento e construídas a mais de dois metros de altura de cada piso.
+§ 2 º As disposições deste artigo não abrangem as aberturas para luz ou ventilação, não maiores de dez centímetros de largura sobre vinte de comprimento e construídas a mais de dois metros de altura de cada piso.
 
 Art. 1.302. O proprietário pode, no lapso de ano e dia após a conclusão da obra, exigir que se desfaça janela, sacada, terraço ou goteira sobre o seu prédio; escoado o prazo, não poderá, por sua vez, edificar sem atender ao disposto no artigo antecedente, nem impedir, ou dificultar, o escoamento das águas da goteira, com prejuízo para o prédio vizinho.
 
@@ -5277,11 +5277,11 @@ I - dele temporariamente usar, quando indispensável à reparação, construçã
 
 II - apoderar-se de coisas suas, inclusive animais que aí se encontrem casualmente.
 
-§ 1 o O disposto neste artigo aplica-se aos casos de limpeza ou reparação de esgotos, goteiras, aparelhos higiênicos, poços e nascentes e ao aparo de cerca viva.
+§ 1 º O disposto neste artigo aplica-se aos casos de limpeza ou reparação de esgotos, goteiras, aparelhos higiênicos, poços e nascentes e ao aparo de cerca viva.
 
-§ 2 o Na hipótese do inciso II, uma vez entregues as coisas buscadas pelo vizinho, poderá ser impedida a sua entrada no imóvel.
+§ 2 º Na hipótese do inciso II, uma vez entregues as coisas buscadas pelo vizinho, poderá ser impedida a sua entrada no imóvel.
 
-§ 3 o Se do exercício do direito assegurado neste artigo provier dano, terá o prejudicado direito a ressarcimento.
+§ 3 º Se do exercício do direito assegurado neste artigo provier dano, terá o prejudicado direito a ressarcimento.
 
 CAPÍTULO VI
 Do Condomínio Geral
@@ -5302,9 +5302,9 @@ Parágrafo único. Presumem-se iguais as partes ideais dos condôminos.
 
 Art. 1.316. Pode o condômino eximir-se do pagamento das despesas e dívidas, renunciando à parte ideal.
 
-§ 1 o Se os demais condôminos assumem as despesas e as dívidas, a renúncia lhes aproveita, adquirindo a parte ideal de quem renunciou, na proporção dos pagamentos que fizerem.
+§ 1 º Se os demais condôminos assumem as despesas e as dívidas, a renúncia lhes aproveita, adquirindo a parte ideal de quem renunciou, na proporção dos pagamentos que fizerem.
 
-§ 2 o Se não há condômino que faça os pagamentos, a coisa comum será dividida.
+§ 2 º Se não há condômino que faça os pagamentos, a coisa comum será dividida.
 
 Art. 1.317. Quando a dívida houver sido contraída por todos os condôminos, sem se discriminar a parte de cada um na obrigação, nem se estipular solidariedade, entende-se que cada qual se obrigou proporcionalmente ao seu quinhão na coisa comum.
 
@@ -5314,11 +5314,11 @@ Art. 1.319. Cada condômino responde aos outros pelos frutos que percebeu da coi
 
 Art. 1.320. A todo tempo será lícito ao condômino exigir a divisão da coisa comum, respondendo o quinhão de cada um pela sua parte nas despesas da divisão.
 
-§ 1 o Podem os condôminos acordar que fique indivisa a coisa comum por prazo não maior de cinco anos, suscetível de prorrogação ulterior.
+§ 1 º Podem os condôminos acordar que fique indivisa a coisa comum por prazo não maior de cinco anos, suscetível de prorrogação ulterior.
 
-§ 2 o Não poderá exceder de cinco anos a indivisão estabelecida pelo doador ou pelo testador.
+§ 2 º Não poderá exceder de cinco anos a indivisão estabelecida pelo doador ou pelo testador.
 
-§ 3 o A requerimento de qualquer interessado e se graves razões o aconselharem, pode o juiz determinar a divisão da coisa comum antes do prazo.
+§ 3 º A requerimento de qualquer interessado e se graves razões o aconselharem, pode o juiz determinar a divisão da coisa comum antes do prazo.
 
 Art. 1.321. Aplicam-se à divisão do condomínio, no que couber, as regras de partilha de herança (arts. 2.013 a 2.022).
 
@@ -5335,11 +5335,11 @@ Art. 1.324. O condômino que administrar sem oposição dos outros presume-se re
 
 Art. 1.325. A maioria será calculada pelo valor dos quinhões.
 
-§ 1 o As deliberações serão obrigatórias, sendo tomadas por maioria absoluta.
+§ 1 º As deliberações serão obrigatórias, sendo tomadas por maioria absoluta.
 
-§ 2 o Não sendo possível alcançar maioria absoluta, decidirá o juiz, a requerimento de qualquer condômino, ouvidos os outros.
+§ 2 º Não sendo possível alcançar maioria absoluta, decidirá o juiz, a requerimento de qualquer condômino, ouvidos os outros.
 
-§ 3 o Havendo dúvida quanto ao valor do quinhão, será este avaliado judicialmente.
+§ 3 º Havendo dúvida quanto ao valor do quinhão, será este avaliado judicialmente.
 
 Art. 1.326. Os frutos da coisa comum, não havendo em contrário estipulação ou disposição de última vontade, serão partilhados na proporção dos quinhões.
 
@@ -5362,15 +5362,15 @@ Disposições Gerais
 
 Art. 1.331. Pode haver, em edificações, partes que são propriedade exclusiva, e partes que são propriedade comum dos condôminos.
 
-§ 1 o As partes suscetíveis de utilização independente, tais como apartamentos, escritórios, salas, lojas e sobrelojas, com as respectivas frações ideais no solo e nas outras partes comuns, sujeitam-se a propriedade exclusiva, podendo ser alienadas e gravadas livremente por seus proprietários, exceto os abrigos para veículos, que não poderão ser alienados ou alugados a pessoas estranhas ao condomínio, salvo autorização expressa na convenção de condomínio. (Redação dada pela Lei nº 12.607, de 2012)
+§ 1 º As partes suscetíveis de utilização independente, tais como apartamentos, escritórios, salas, lojas e sobrelojas, com as respectivas frações ideais no solo e nas outras partes comuns, sujeitam-se a propriedade exclusiva, podendo ser alienadas e gravadas livremente por seus proprietários, exceto os abrigos para veículos, que não poderão ser alienados ou alugados a pessoas estranhas ao condomínio, salvo autorização expressa na convenção de condomínio. (Redação dada pela Lei nº 12.607, de 2012)
 
-§ 2 o O solo, a estrutura do prédio, o telhado, a rede geral de distribuição de água, esgoto, gás e eletricidade, a calefação e refrigeração centrais, e as demais partes comuns, inclusive o acesso ao logradouro público, são utilizados em comum pelos condôminos, não podendo ser alienados separadamente, ou divididos.
+§ 2 º O solo, a estrutura do prédio, o telhado, a rede geral de distribuição de água, esgoto, gás e eletricidade, a calefação e refrigeração centrais, e as demais partes comuns, inclusive o acesso ao logradouro público, são utilizados em comum pelos condôminos, não podendo ser alienados separadamente, ou divididos.
 
-§ 3 o A cada unidade imobiliária caberá, como parte inseparável, uma fração ideal no solo e nas outras partes comuns, que será identificada em forma decimal ou ordinária no instrumento de instituição do condomínio. (Redação dada pela Lei nº 10.931, de 2004)
+§ 3 º A cada unidade imobiliária caberá, como parte inseparável, uma fração ideal no solo e nas outras partes comuns, que será identificada em forma decimal ou ordinária no instrumento de instituição do condomínio. (Redação dada pela Lei nº 10.931, de 2004)
 
-§ 4 o Nenhuma unidade imobiliária pode ser privada do acesso ao logradouro público.
+§ 4 º Nenhuma unidade imobiliária pode ser privada do acesso ao logradouro público.
 
-§ 5 o O terraço de cobertura é parte comum, salvo disposição contrária da escritura de constituição do condomínio.
+§ 5 º O terraço de cobertura é parte comum, salvo disposição contrária da escritura de constituição do condomínio.
 
 Art. 1.332. Institui-se o condomínio edilício por ato entre vivos ou testamento, registrado no Cartório de Registro de Imóveis, devendo constar daquele ato, além do disposto em lei especial:
 
@@ -5396,9 +5396,9 @@ IV - as sanções a que estão sujeitos os condôminos, ou possuidores;
 
 V - o regimento interno.
 
-§ 1 o A convenção poderá ser feita por escritura pública ou por instrumento particular.
+§ 1 º A convenção poderá ser feita por escritura pública ou por instrumento particular.
 
-§ 2 o São equiparados aos proprietários, para os fins deste artigo, salvo disposição em contrário, os promitentes compradores e os cessionários de direitos relativos às unidades autônomas.
+§ 2 º São equiparados aos proprietários, para os fins deste artigo, salvo disposição em contrário, os promitentes compradores e os cessionários de direitos relativos às unidades autônomas.
 
 Art. 1.335. São direitos do condômino:
 
@@ -5420,7 +5420,7 @@ IV - dar às suas partes a mesma destinação que tem a edificação, e não as 
 
 § 1º O condômino que não pagar a sua contribuição ficará sujeito à correção monetária e aos juros moratórios convencionados ou, não sendo previstos, aos juros estabelecidos no art. 406 deste Código, bem como à multa de até 2% (dois por cento) sobre o débito. (Redação dada pela Lei nº 14.905, de 2024) Produção de efeitos
 
-§ 2 o O condômino, que não cumprir qualquer dos deveres estabelecidos nos incisos II a IV, pagará a multa prevista no ato constitutivo ou na convenção, não podendo ela ser superior a cinco vezes o valor de suas contribuições mensais, independentemente das perdas e danos que se apurarem; não havendo disposição expressa, caberá à assembléia geral, por dois terços no mínimo dos condôminos restantes, deliberar sobre a cobrança da multa.
+§ 2 º O condômino, que não cumprir qualquer dos deveres estabelecidos nos incisos II a IV, pagará a multa prevista no ato constitutivo ou na convenção, não podendo ela ser superior a cinco vezes o valor de suas contribuições mensais, independentemente das perdas e danos que se apurarem; não havendo disposição expressa, caberá à assembléia geral, por dois terços no mínimo dos condôminos restantes, deliberar sobre a cobrança da multa.
 
 Art. 1337. O condômino, ou possuidor, que não cumpre reiteradamente com os seus deveres perante o condomínio poderá, por deliberação de três quartos dos condôminos restantes, ser constrangido a pagar multa correspondente até ao quíntuplo do valor atribuído à contribuição para as despesas condominiais, conforme a gravidade das faltas e a reiteração, independentemente das perdas e danos que se apurem.
 
@@ -5430,9 +5430,9 @@ Art. 1.338. Resolvendo o condômino alugar área no abrigo para veículos, prefe
 
 Art. 1.339. Os direitos de cada condômino às partes comuns são inseparáveis de sua propriedade exclusiva; são também inseparáveis das frações ideais correspondentes as unidades imobiliárias, com as suas partes acessórias.
 
-§ 1 o Nos casos deste artigo é proibido alienar ou gravar os bens em separado.
+§ 1 º Nos casos deste artigo é proibido alienar ou gravar os bens em separado.
 
-§ 2 o É permitido ao condômino alienar parte acessória de sua unidade imobiliária a outro condômino, só podendo fazê-lo a terceiro se essa faculdade constar do ato constitutivo do condomínio, e se a ela não se opuser a respectiva assembléia geral.
+§ 2 º É permitido ao condômino alienar parte acessória de sua unidade imobiliária a outro condômino, só podendo fazê-lo a terceiro se essa faculdade constar do ato constitutivo do condomínio, e se a ela não se opuser a respectiva assembléia geral.
 
 Art. 1.340. As despesas relativas a partes comuns de uso exclusivo de um condômino, ou de alguns deles, incumbem a quem delas se serve.
 
@@ -5442,13 +5442,13 @@ I - se voluptuárias, de voto de dois terços dos condôminos;
 
 II - se úteis, de voto da maioria dos condôminos.
 
-§ 1 o As obras ou reparações necessárias podem ser realizadas, independentemente de autorização, pelo síndico, ou, em caso de omissão ou impedimento deste, por qualquer condômino.
+§ 1 º As obras ou reparações necessárias podem ser realizadas, independentemente de autorização, pelo síndico, ou, em caso de omissão ou impedimento deste, por qualquer condômino.
 
-§ 2 o Se as obras ou reparos necessários forem urgentes e importarem em despesas excessivas, determinada sua realização, o síndico ou o condômino que tomou a iniciativa delas dará ciência à assembléia, que deverá ser convocada imediatamente.
+§ 2 º Se as obras ou reparos necessários forem urgentes e importarem em despesas excessivas, determinada sua realização, o síndico ou o condômino que tomou a iniciativa delas dará ciência à assembléia, que deverá ser convocada imediatamente.
 
-§ 3 o Não sendo urgentes, as obras ou reparos necessários, que importarem em despesas excessivas, somente poderão ser efetuadas após autorização da assembléia, especialmente convocada pelo síndico, ou, em caso de omissão ou impedimento deste, por qualquer dos condôminos.
+§ 3 º Não sendo urgentes, as obras ou reparos necessários, que importarem em despesas excessivas, somente poderão ser efetuadas após autorização da assembléia, especialmente convocada pelo síndico, ou, em caso de omissão ou impedimento deste, por qualquer dos condôminos.
 
-§ 4 o O condômino que realizar obras ou reparos necessários será reembolsado das despesas que efetuar, não tendo direito à restituição das que fizer com obras ou reparos de outra natureza, embora de interesse comum.
+§ 4 º O condômino que realizar obras ou reparos necessários será reembolsado das despesas que efetuar, não tendo direito à restituição das que fizer com obras ou reparos de outra natureza, embora de interesse comum.
 
 Art. 1.342. A realização de obras, em partes comuns, em acréscimo às já existentes, a fim de lhes facilitar ou aumentar a utilização, depende da aprovação de dois terços dos votos dos condôminos, não sendo permitidas construções, nas partes comuns, suscetíveis de prejudicar a utilização, por qualquer dos condôminos, das partes próprias, ou comuns.
 
@@ -5485,17 +5485,17 @@ VIII - prestar contas à assembléia, anualmente e quando exigidas;
 
 IX - realizar o seguro da edificação.
 
-§ 1 o Poderá a assembléia investir outra pessoa, em lugar do síndico, em poderes de representação.
+§ 1 º Poderá a assembléia investir outra pessoa, em lugar do síndico, em poderes de representação.
 
-§ 2 o O síndico pode transferir a outrem, total ou parcialmente, os poderes de representação ou as funções administrativas, mediante aprovação da assembléia, salvo disposição em contrário da convenção.
+§ 2 º O síndico pode transferir a outrem, total ou parcialmente, os poderes de representação ou as funções administrativas, mediante aprovação da assembléia, salvo disposição em contrário da convenção.
 
-Art. 1.349. A assembléia, especialmente convocada para o fim estabelecido no § 2 o do artigo antecedente, poderá, pelo voto da maioria absoluta de seus membros, destituir o síndico que praticar irregularidades, não prestar contas, ou não administrar convenientemente o condomínio.
+Art. 1.349. A assembléia, especialmente convocada para o fim estabelecido no § 2 º do artigo antecedente, poderá, pelo voto da maioria absoluta de seus membros, destituir o síndico que praticar irregularidades, não prestar contas, ou não administrar convenientemente o condomínio.
 
 Art. 1.350. Convocará o síndico, anualmente, reunião da assembléia dos condôminos, na forma prevista na convenção, a fim de aprovar o orçamento das despesas, as contribuições dos condôminos e a prestação de contas, e eventualmente eleger-lhe o substituto e alterar o regimento interno.
 
-§ 1 o Se o síndico não convocar a assembléia, um quarto dos condôminos poderá fazê-lo.
+§ 1 º Se o síndico não convocar a assembléia, um quarto dos condôminos poderá fazê-lo.
 
-§ 2 o Se a assembléia não se reunir, o juiz decidirá, a requerimento de qualquer condômino.
+§ 2 º Se a assembléia não se reunir, o juiz decidirá, a requerimento de qualquer condômino.
 
 Art. 1.351. Depende da aprovação de 2/3 (dois terços) dos votos dos condôminos a alteração da convenção, bem como a mudança da destinação do edifício ou da unidade imobiliária. (Redação dada pela Lei nº 14.405, de 2022)
 
@@ -5548,11 +5548,11 @@ Da Extinção do Condomínio
 
 Art. 1.357. Se a edificação for total ou consideravelmente destruída, ou ameace ruína, os condôminos deliberarão em assembléia sobre a reconstrução, ou venda, por votos que representem metade mais uma das frações ideais.
 
-§ 1 o Deliberada a reconstrução, poderá o condômino eximir-se do pagamento das despesas respectivas, alienando os seus direitos a outros condôminos, mediante avaliação judicial.
+§ 1 º Deliberada a reconstrução, poderá o condômino eximir-se do pagamento das despesas respectivas, alienando os seus direitos a outros condôminos, mediante avaliação judicial.
 
-§ 2 o Realizada a venda, em que se preferirá, em condições iguais de oferta, o condômino ao estranho, será repartido o apurado entre os condôminos, proporcionalmente ao valor das suas unidades imobiliárias.
+§ 2 º Realizada a venda, em que se preferirá, em condições iguais de oferta, o condômino ao estranho, será repartido o apurado entre os condôminos, proporcionalmente ao valor das suas unidades imobiliárias.
 
-Art. 1.358. Se ocorrer desapropriação, a indenização será repartida na proporção a que se refere o § 2 o do artigo antecedente.
+Art. 1.358. Se ocorrer desapropriação, a indenização será repartida na proporção a que se refere o § 2 º do artigo antecedente.
 
 Seção IV
 Do Condomínio de Lotes
@@ -5839,11 +5839,11 @@ Da Propriedade Fiduciária
 
 Art. 1.361. Considera-se fiduciária a propriedade resolúvel de coisa móvel infungível que o devedor, com escopo de garantia, transfere ao credor.
 
-§ 1 o Constitui-se a propriedade fiduciária com o registro do contrato, celebrado por instrumento público ou particular, que lhe serve de título, no Registro de Títulos e Documentos do domicílio do devedor, ou, em se tratando de veículos, na repartição competente para o licenciamento, fazendo-se a anotação no certificado de registro.
+§ 1 º Constitui-se a propriedade fiduciária com o registro do contrato, celebrado por instrumento público ou particular, que lhe serve de título, no Registro de Títulos e Documentos do domicílio do devedor, ou, em se tratando de veículos, na repartição competente para o licenciamento, fazendo-se a anotação no certificado de registro.
 
-§ 2 o Com a constituição da propriedade fiduciária, dá-se o desdobramento da posse, tornando-se o devedor possuidor direto da coisa.
+§ 2 º Com a constituição da propriedade fiduciária, dá-se o desdobramento da posse, tornando-se o devedor possuidor direto da coisa.
 
-§ 3 o A propriedade superveniente, adquirida pelo devedor, torna eficaz, desde o arquivamento, a transferência da propriedade fiduciária.
+§ 3 º A propriedade superveniente, adquirida pelo devedor, torna eficaz, desde o arquivamento, a transferência da propriedade fiduciária.
 
 Art. 1.362. O contrato, que serve de título à propriedade fiduciária, conterá:
 
@@ -5970,11 +5970,11 @@ Art. 1.384. A servidão pode ser removida, de um local para outro, pelo dono do 
 
 Art. 1.385. Restringir-se-á o exercício da servidão às necessidades do prédio dominante, evitando-se, quanto possível, agravar o encargo ao prédio serviente.
 
-§ 1 o Constituída para certo fim, a servidão não se pode ampliar a outro.
+§ 1 º Constituída para certo fim, a servidão não se pode ampliar a outro.
 
-§ 2 o Nas servidões de trânsito, a de maior inclui a de menor ônus, e a menor exclui a mais onerosa.
+§ 2 º Nas servidões de trânsito, a de maior inclui a de menor ônus, e a menor exclui a mais onerosa.
 
-§ 3 o Se as necessidades da cultura, ou da indústria, do prédio dominante impuserem à servidão maior largueza, o dono do serviente é obrigado a sofrê-la; mas tem direito a ser indenizado pelo excesso.
+§ 3 º Se as necessidades da cultura, ou da indústria, do prédio dominante impuserem à servidão maior largueza, o dono do serviente é obrigado a sofrê-la; mas tem direito a ser indenizado pelo excesso.
 
 Art. 1.386. As servidões prediais são indivisíveis, e subsistem, no caso de divisão dos imóveis, em benefício de cada uma das porções do prédio dominante, e continuam a gravar cada uma das do prédio serviente, salvo se, por natureza, ou destino, só se aplicarem a certa parte de um ou de outro.
 
@@ -6013,11 +6013,11 @@ Art. 1.391. O usufruto de imóveis, quando não resulte de usucapião, constitui
 
 Art. 1.392. Salvo disposição em contrário, o usufruto estende-se aos acessórios da coisa e seus acrescidos.
 
-§ 1 o Se, entre os acessórios e os acrescidos, houver coisas consumíveis, terá o usufrutuário o dever de restituir, findo o usufruto, as que ainda houver e, das outras, o equivalente em gênero, qualidade e quantidade, ou, não sendo possível, o seu valor, estimado ao tempo da restituição.
+§ 1 º Se, entre os acessórios e os acrescidos, houver coisas consumíveis, terá o usufrutuário o dever de restituir, findo o usufruto, as que ainda houver e, das outras, o equivalente em gênero, qualidade e quantidade, ou, não sendo possível, o seu valor, estimado ao tempo da restituição.
 
-§ 2 o Se há no prédio em que recai o usufruto florestas ou os recursos minerais a que se refere o art. 1.230, devem o dono e o usufrutuário prefixar-lhe a extensão do gozo e a maneira de exploração.
+§ 2 º Se há no prédio em que recai o usufruto florestas ou os recursos minerais a que se refere o art. 1.230, devem o dono e o usufrutuário prefixar-lhe a extensão do gozo e a maneira de exploração.
 
-§ 3 o Se o usufruto recai sobre universalidade ou quota-parte de bens, o usufrutuário tem direito à parte do tesouro achado por outrem, e ao preço pago pelo vizinho do prédio usufruído, para obter meação em parede, cerca, muro, vala ou valado.
+§ 3 º Se o usufruto recai sobre universalidade ou quota-parte de bens, o usufrutuário tem direito à parte do tesouro achado por outrem, e ao preço pago pelo vizinho do prédio usufruído, para obter meação em parede, cerca, muro, vala ou valado.
 
 Art. 1.393. Não se pode transferir o usufruto por alienação; mas o seu exercício pode ceder-se por título gratuito ou oneroso.
 
@@ -6059,9 +6059,9 @@ II - as prestações e os tributos devidos pela posse ou rendimento da coisa usu
 
 Art. 1.404. Incumbem ao dono as reparações extraordinárias e as que não forem de custo módico; mas o usufrutuário lhe pagará os juros do capital despendido com as que forem necessárias à conservação, ou aumentarem o rendimento da coisa usufruída.
 
-§ 1 o Não se consideram módicas as despesas superiores a dois terços do líquido rendimento em um ano.
+§ 1 º Não se consideram módicas as despesas superiores a dois terços do líquido rendimento em um ano.
 
-§ 2 o Se o dono não fizer as reparações a que está obrigado, e que são indispensáveis à conservação da coisa, o usufrutuário pode realizá-las, cobrando daquele a importância despendida.
+§ 2 º Se o dono não fizer as reparações a que está obrigado, e que são indispensáveis à conservação da coisa, o usufrutuário pode realizá-las, cobrando daquele a importância despendida.
 
 Art. 1.405. Se o usufruto recair num patrimônio, ou parte deste, será o usufrutuário obrigado aos juros da dívida que onerar o patrimônio ou a parte dele.
 
@@ -6069,9 +6069,9 @@ Art. 1.406. O usufrutuário é obrigado a dar ciência ao dono de qualquer lesã
 
 Art. 1.407. Se a coisa estiver segurada, incumbe ao usufrutuário pagar, durante o usufruto, as contribuições do seguro.
 
-§ 1 o Se o usufrutuário fizer o seguro, ao proprietário caberá o direito dele resultante contra o segurador.
+§ 1 º Se o usufrutuário fizer o seguro, ao proprietário caberá o direito dele resultante contra o segurador.
 
-§ 2 o Em qualquer hipótese, o direito do usufrutuário fica sub-rogado no valor da indenização do seguro.
+§ 2 º Em qualquer hipótese, o direito do usufrutuário fica sub-rogado no valor da indenização do seguro.
 
 Art. 1.408. Se um edifício sujeito a usufruto for destruído sem culpa do proprietário, não será este obrigado a reconstruí-lo, nem o usufruto se restabelecerá, se o proprietário reconstruir à sua custa o prédio; mas se a indenização do seguro for aplicada à reconstrução do prédio, restabelecer-se-á o usufruto.
 
@@ -6105,9 +6105,9 @@ Do Uso
 
 Art. 1.412. O usuário usará da coisa e perceberá os seus frutos, quanto o exigirem as necessidades suas e de sua família.
 
-§ 1 o Avaliar-se-ão as necessidades pessoais do usuário conforme a sua condição social e o lugar onde viver.
+§ 1 º Avaliar-se-ão as necessidades pessoais do usuário conforme a sua condição social e o lugar onde viver.
 
-§ 2 o As necessidades da família do usuário compreendem as de seu cônjuge, dos filhos solteiros e das pessoas de seu serviço doméstico.
+§ 2 º As necessidades da família do usuário compreendem as de seu cônjuge, dos filhos solteiros e das pessoas de seu serviço doméstico.
 
 Art. 1.413. São aplicáveis ao uso, no que não for contrário à sua natureza, as disposições relativas ao usufruto.
 
@@ -6137,9 +6137,9 @@ Art. 1.419. Nas dívidas garantidas por penhor, anticrese ou hipoteca, o bem dad
 
 Art. 1.420. Só aquele que pode alienar poderá empenhar, hipotecar ou dar em anticrese; só os bens que se podem alienar poderão ser dados em penhor, anticrese ou hipoteca.
 
-§ 1 o A propriedade superveniente torna eficaz, desde o registro, as garantias reais estabelecidas por quem não era dono.
+§ 1 º A propriedade superveniente torna eficaz, desde o registro, as garantias reais estabelecidas por quem não era dono.
 
-§ 2 o A coisa comum a dois ou mais proprietários não pode ser dada em garantia real, na sua totalidade, sem o consentimento de todos; mas cada um pode individualmente dar em garantia real a parte que tiver.
+§ 2 º A coisa comum a dois ou mais proprietários não pode ser dada em garantia real, na sua totalidade, sem o consentimento de todos; mas cada um pode individualmente dar em garantia real a parte que tiver.
 
 Art. 1.421. O pagamento de uma ou mais prestações da dívida não importa exoneração correspondente da garantia, ainda que esta compreenda vários bens, salvo disposição expressa no título ou na quitação.
 
@@ -6171,9 +6171,9 @@ IV - se perecer o bem dado em garantia, e não for substituído;
 
 V - se se desapropriar o bem dado em garantia, hipótese na qual se depositará a parte do preço que for necessária para o pagamento integral do credor.
 
-§ 1 o Nos casos de perecimento da coisa dada em garantia, esta se sub-rogará na indenização do seguro, ou no ressarcimento do dano, em benefício do credor, a quem assistirá sobre ela preferência até seu completo reembolso.
+§ 1 º Nos casos de perecimento da coisa dada em garantia, esta se sub-rogará na indenização do seguro, ou no ressarcimento do dano, em benefício do credor, a quem assistirá sobre ela preferência até seu completo reembolso.
 
-§ 2 o Nos casos dos incisos IV e V, só se vencerá a hipoteca antes do prazo estipulado, se o perecimento, ou a desapropriação recair sobre o bem dado em garantia, e esta não abranger outras; subsistindo, no caso contrário, a dívida reduzida, com a respectiva garantia sobre os demais bens, não desapropriados ou destruídos.
+§ 2 º Nos casos dos incisos IV e V, só se vencerá a hipoteca antes do prazo estipulado, se o perecimento, ou a desapropriação recair sobre o bem dado em garantia, e esta não abranger outras; subsistindo, no caso contrário, a dívida reduzida, com a respectiva garantia sobre os demais bens, não desapropriados ou destruídos.
 
 Art. 1.426. Nas hipóteses do artigo anterior, de vencimento antecipado da dívida, não se compreendem os juros correspondentes ao tempo ainda não decorrido.
 
@@ -6250,9 +6250,9 @@ IV - confundindo-se na mesma pessoa as qualidades de credor e de dono da coisa;
 
 V - dando-se a adjudicação judicial, a remissão ou a venda da coisa empenhada, feita pelo credor ou por ele autorizada.
 
-§ 1 o Presume-se a renúncia do credor quando consentir na venda particular do penhor sem reserva de preço, quando restituir a sua posse ao devedor, ou quando anuir à sua substituição por outra garantia.
+§ 1 º Presume-se a renúncia do credor quando consentir na venda particular do penhor sem reserva de preço, quando restituir a sua posse ao devedor, ou quando anuir à sua substituição por outra garantia.
 
-§ 2 o Operando-se a confusão tão-somente quanto a parte da dívida pignoratícia, subsistirá inteiro o penhor quanto ao resto.
+§ 2 º Operando-se a confusão tão-somente quanto a parte da dívida pignoratícia, subsistirá inteiro o penhor quanto ao resto.
 
 Art. 1.437. Produz efeitos a extinção do penhor depois de averbado o cancelamento do registro, à vista da respectiva prova.
 
@@ -6268,9 +6268,9 @@ Parágrafo único. Prometendo pagar em dinheiro a dívida, que garante com penho
 
 Art. 1.439. O penhor agrícola e o penhor pecuário não podem ser convencionados por prazos superiores aos das obrigações garantidas. (Redação dada pela Lei nº 12.873, de 2013)
 
-§ 1 o Embora vencidos os prazos, permanece a garantia, enquanto subsistirem os bens que a constituem.
+§ 1 º Embora vencidos os prazos, permanece a garantia, enquanto subsistirem os bens que a constituem.
 
-§ 2 o A prorrogação deve ser averbada à margem do registro respectivo, mediante requerimento do credor e do devedor.
+§ 2 º A prorrogação deve ser averbada à margem do registro respectivo, mediante requerimento do credor e do devedor.
 
 Art. 1.440. Se o prédio estiver hipotecado, o penhor rural poderá constituir-se independentemente da anuência do credor hipotecário, mas não lhe prejudica o direito de preferência, nem restringe a extensão da hipoteca, ao ser executada.
 
@@ -6456,13 +6456,13 @@ Parágrafo único. Poderá o adquirente exercer a faculdade de abandonar o imóv
 
 Art. 1.481. Dentro em trinta dias, contados do registro do título aquisitivo, tem o adquirente do imóvel hipotecado o direito de remi-lo, citando os credores hipotecários e propondo importância não inferior ao preço por que o adquiriu.
 
-§ 1 o Se o credor impugnar o preço da aquisição ou a importância oferecida, realizar-se-á licitação, efetuando-se a venda judicial a quem oferecer maior preço, assegurada preferência ao adquirente do imóvel.
+§ 1 º Se o credor impugnar o preço da aquisição ou a importância oferecida, realizar-se-á licitação, efetuando-se a venda judicial a quem oferecer maior preço, assegurada preferência ao adquirente do imóvel.
 
-§ 2 o Não impugnado pelo credor, o preço da aquisição ou o preço proposto pelo adquirente, haver-se-á por definitivamente fixado para a remissão do imóvel, que ficará livre de hipoteca, uma vez pago ou depositado o preço.
+§ 2 º Não impugnado pelo credor, o preço da aquisição ou o preço proposto pelo adquirente, haver-se-á por definitivamente fixado para a remissão do imóvel, que ficará livre de hipoteca, uma vez pago ou depositado o preço.
 
-§ 3 o Se o adquirente deixar de remir o imóvel, sujeitando-o a execução, ficará obrigado a ressarcir os credores hipotecários da desvalorização que, por sua culpa, o mesmo vier a sofrer, além das despesas judiciais da execução.
+§ 3 º Se o adquirente deixar de remir o imóvel, sujeitando-o a execução, ficará obrigado a ressarcir os credores hipotecários da desvalorização que, por sua culpa, o mesmo vier a sofrer, além das despesas judiciais da execução.
 
-§ 4 o Disporá de ação regressiva contra o vendedor o adquirente que ficar privado do imóvel em conseqüência de licitação ou penhora, o que pagar a hipoteca, o que, por causa de adjudicação ou licitação, desembolsar com o pagamento da hipoteca importância excedente à da compra e o que suportar custas e despesas judiciais.
+§ 4 º Disporá de ação regressiva contra o vendedor o adquirente que ficar privado do imóvel em conseqüência de licitação ou penhora, o que pagar a hipoteca, o que, por causa de adjudicação ou licitação, desembolsar com o pagamento da hipoteca importância excedente à da compra e o que suportar custas e despesas judiciais.
 
 Art. 1.482. (Revogado pela Lei n º 13.105, de 2015) (Vigência)
 
@@ -6476,9 +6476,9 @@ Art. 1.486. Podem o credor e o devedor, no ato constitutivo da hipoteca, autoriz
 
 Art. 1.487. A hipoteca pode ser constituída para garantia de dívida futura ou condicionada, desde que determinado o valor máximo do crédito a ser garantido.
 
-§ 1 o Nos casos deste artigo, a execução da hipoteca dependerá de prévia e expressa concordância do devedor quanto à verificação da condição, ou ao montante da dívida.
+§ 1 º Nos casos deste artigo, a execução da hipoteca dependerá de prévia e expressa concordância do devedor quanto à verificação da condição, ou ao montante da dívida.
 
-§ 2 o Havendo divergência entre o credor e o devedor, caberá àquele fazer prova de seu crédito. Reconhecido este, o devedor responderá, inclusive, por perdas e danos, em razão da superveniente desvalorização do imóvel.
+§ 2 º Havendo divergência entre o credor e o devedor, caberá àquele fazer prova de seu crédito. Reconhecido este, o devedor responderá, inclusive, por perdas e danos, em razão da superveniente desvalorização do imóvel.
 
 Art. 1.487-A. A hipoteca poderá, por requerimento do proprietário, ser posteriormente estendida para garantir novas obrigações em favor do mesmo credor, mantidos o registro e a publicidade originais, mas respeitada, em relação à extensão, a prioridade de direitos contraditórios ingressos na matrícula do imóvel. (Incluído pela Lei nº 14.711, de 2023)
 
@@ -6494,11 +6494,11 @@ II - obrigação mais antiga, considerando-se o tempo da averbação, no caso de
 
 Art. 1.488. Se o imóvel, dado em garantia hipotecária, vier a ser loteado, ou se nele se constituir condomínio edilício, poderá o ônus ser dividido, gravando cada lote ou unidade autônoma, se o requererem ao juiz o credor, o devedor ou os donos, obedecida a proporção entre o valor de cada um deles e o crédito.
 
-§ 1 o O credor só poderá se opor ao pedido de desmembramento do ônus, provando que o mesmo importa em diminuição de sua garantia.
+§ 1 º O credor só poderá se opor ao pedido de desmembramento do ônus, provando que o mesmo importa em diminuição de sua garantia.
 
-§ 2 o Salvo convenção em contrário, todas as despesas judiciais ou extrajudiciais necessárias ao desmembramento do ônus correm por conta de quem o requerer.
+§ 2 º Salvo convenção em contrário, todas as despesas judiciais ou extrajudiciais necessárias ao desmembramento do ônus correm por conta de quem o requerer.
 
-§ 3 o O desmembramento do ônus não exonera o devedor originário da responsabilidade a que se refere o art. 1.430, salvo anuência do credor.
+§ 3 º O desmembramento do ônus não exonera o devedor originário da responsabilidade a que se refere o art. 1.430, salvo anuência do credor.
 
 Seção II
 Da Hipoteca Legal
@@ -6538,9 +6538,9 @@ Art. 1.496. Se tiver dúvida sobre a legalidade do registro requerido, o oficial
 
 Art. 1.497. As hipotecas legais, de qualquer natureza, deverão ser registradas e especializadas.
 
-§ 1 o O registro e a especialização das hipotecas legais incumbem a quem está obrigado a prestar a garantia, mas os interessados podem promover a inscrição delas, ou solicitar ao Ministério Público que o faça.
+§ 1 º O registro e a especialização das hipotecas legais incumbem a quem está obrigado a prestar a garantia, mas os interessados podem promover a inscrição delas, ou solicitar ao Ministério Público que o faça.
 
-§ 2 o As pessoas, às quais incumbir o registro e a especialização das hipotecas legais, estão sujeitas a perdas e danos pela omissão.
+§ 2 º As pessoas, às quais incumbir o registro e a especialização das hipotecas legais, estão sujeitas a perdas e danos pela omissão.
 
 Art. 1.498. Vale o registro da hipoteca, enquanto a obrigação perdurar; mas a especialização, em completando vinte anos, deve ser renovada.
 
@@ -6581,23 +6581,23 @@ Da Anticrese
 
 Art. 1.506. Pode o devedor ou outrem por ele, com a entrega do imóvel ao credor, ceder-lhe o direito de perceber, em compensação da dívida, os frutos e rendimentos.
 
-§ 1 o É permitido estipular que os frutos e rendimentos do imóvel sejam percebidos pelo credor à conta de juros, mas se o seu valor ultrapassar a taxa máxima permitida em lei para as operações financeiras, o remanescente será imputado ao capital.
+§ 1 º É permitido estipular que os frutos e rendimentos do imóvel sejam percebidos pelo credor à conta de juros, mas se o seu valor ultrapassar a taxa máxima permitida em lei para as operações financeiras, o remanescente será imputado ao capital.
 
-§ 2 o Quando a anticrese recair sobre bem imóvel, este poderá ser hipotecado pelo devedor ao credor anticrético, ou a terceiros, assim como o imóvel hipotecado poderá ser dado em anticrese.
+§ 2 º Quando a anticrese recair sobre bem imóvel, este poderá ser hipotecado pelo devedor ao credor anticrético, ou a terceiros, assim como o imóvel hipotecado poderá ser dado em anticrese.
 
 Art. 1.507. O credor anticrético pode administrar os bens dados em anticrese e fruir seus frutos e utilidades, mas deverá apresentar anualmente balanço, exato e fiel, de sua administração.
 
-§ 1 o Se o devedor anticrético não concordar com o que se contém no balanço, por ser inexato, ou ruinosa a administração, poderá impugná-lo, e, se o quiser, requerer a transformação em arrendamento, fixando o juiz o valor mensal do aluguel, o qual poderá ser corrigido anualmente.
+§ 1 º Se o devedor anticrético não concordar com o que se contém no balanço, por ser inexato, ou ruinosa a administração, poderá impugná-lo, e, se o quiser, requerer a transformação em arrendamento, fixando o juiz o valor mensal do aluguel, o qual poderá ser corrigido anualmente.
 
-§ 2 o O credor anticrético pode, salvo pacto em sentido contrário, arrendar os bens dados em anticrese a terceiro, mantendo, até ser pago, direito de retenção do imóvel, embora o aluguel desse arrendamento não seja vinculativo para o devedor.
+§ 2 º O credor anticrético pode, salvo pacto em sentido contrário, arrendar os bens dados em anticrese a terceiro, mantendo, até ser pago, direito de retenção do imóvel, embora o aluguel desse arrendamento não seja vinculativo para o devedor.
 
 Art. 1.508. O credor anticrético responde pelas deteriorações que, por culpa sua, o imóvel vier a sofrer, e pelos frutos e rendimentos que, por sua negligência, deixar de perceber.
 
 Art. 1.509. O credor anticrético pode vindicar os seus direitos contra o adquirente dos bens, os credores quirografários e os hipotecários posteriores ao registro da anticrese.
 
-§ 1 o Se executar os bens por falta de pagamento da dívida, ou permitir que outro credor o execute, sem opor o seu direito de retenção ao exeqüente, não terá preferência sobre o preço.
+§ 1 º Se executar os bens por falta de pagamento da dívida, ou permitir que outro credor o execute, sem opor o seu direito de retenção ao exeqüente, não terá preferência sobre o preço.
 
-§ 2 o O credor anticrético não terá preferência sobre a indenização do seguro, quando o prédio seja destruído, nem, se forem desapropriados os bens, com relação à desapropriação.
+§ 2 º O credor anticrético não terá preferência sobre a indenização do seguro, quando o prédio seja destruído, nem, se forem desapropriados os bens, com relação à desapropriação.
 
 Art. 1.510. O adquirente dos bens dados em anticrese poderá remi-los, antes do vencimento da dívida, pagando a sua totalidade à data do pedido de remição e imitir-se-á, se for o caso, na sua posse.
 
@@ -6608,23 +6608,23 @@ DA LAJE
 
 Art. 1.510-A. O proprietário de uma construção-base poderá ceder a superfície superior ou inferior de sua construção a fim de que o titular da laje mantenha unidade distinta daquela originalmente construída sobre o solo. (Incluído pela Lei nº 13.465, de 2017)
 
-§ 1 o O direito real de laje contempla o espaço aéreo ou o subsolo de terrenos públicos ou privados, tomados em projeção vertical, como unidade imobiliária autônoma, não contemplando as demais áreas edificadas ou não pertencentes ao proprietário da construção-base. (Incluído pela Lei nº 13.465, de 2017)
+§ 1 º O direito real de laje contempla o espaço aéreo ou o subsolo de terrenos públicos ou privados, tomados em projeção vertical, como unidade imobiliária autônoma, não contemplando as demais áreas edificadas ou não pertencentes ao proprietário da construção-base. (Incluído pela Lei nº 13.465, de 2017)
 
-§ 2 o O titular do direito real de laje responderá pelos encargos e tributos que incidirem sobre a sua unidade. (Incluído pela Lei nº 13.465, de 2017)
+§ 2 º O titular do direito real de laje responderá pelos encargos e tributos que incidirem sobre a sua unidade. (Incluído pela Lei nº 13.465, de 2017)
 
-§ 3 o Os titulares da laje, unidade imobiliária autônoma constituída em matrícula própria, poderão dela usar, gozar e dispor. (Incluído pela Lei nº 13.465, de 2017)
+§ 3 º Os titulares da laje, unidade imobiliária autônoma constituída em matrícula própria, poderão dela usar, gozar e dispor. (Incluído pela Lei nº 13.465, de 2017)
 
-§ 4 o A instituição do direito real de laje não implica a atribuição de fração ideal de terreno ao titular da laje ou a participação proporcional em áreas já edificadas. (Incluído pela Lei nº 13.465, de 2017)
+§ 4 º A instituição do direito real de laje não implica a atribuição de fração ideal de terreno ao titular da laje ou a participação proporcional em áreas já edificadas. (Incluído pela Lei nº 13.465, de 2017)
 
-§ 5 o Os Municípios e o Distrito Federal poderão dispor sobre posturas edilícias e urbanísticas associadas ao direito real de laje. (Incluído pela Lei nº 13.465, de 2017)
+§ 5 º Os Municípios e o Distrito Federal poderão dispor sobre posturas edilícias e urbanísticas associadas ao direito real de laje. (Incluído pela Lei nº 13.465, de 2017)
 
-§ 6 o O titular da laje poderá ceder a superfície de sua construção para a instituição de um sucessivo direito real de laje, desde que haja autorização expressa dos titulares da construção-base e das demais lajes, respeitadas as posturas edilícias e urbanísticas vigentes. (Incluído pela Lei nº 13.465, de 2017)
+§ 6 º O titular da laje poderá ceder a superfície de sua construção para a instituição de um sucessivo direito real de laje, desde que haja autorização expressa dos titulares da construção-base e das demais lajes, respeitadas as posturas edilícias e urbanísticas vigentes. (Incluído pela Lei nº 13.465, de 2017)
 
 Art. 1.510-B. É expressamente vedado ao titular da laje prejudicar com obras novas ou com falta de reparação a segurança, a linha arquitetônica ou o arranjo estético do edifício, observadas as posturas previstas em legislação local. (Incluído pela Lei nº 13.465, de 2017)
 
 Art. 1.510-C. Sem prejuízo, no que couber, das normas aplicáveis aos condomínios edilícios, para fins do direito real de laje, as despesas necessárias à conservação e fruição das partes que sirvam a todo o edifício e ao pagamento de serviços de interesse comum serão partilhadas entre o proprietário da construção-base e o titular da laje, na proporção que venha a ser estipulada em contrato. (Incluído pela Lei nº 13.465, de 2017)
 
-§ 1 o São partes que servem a todo o edifício: (Incluído pela Lei nº 13.465, de 2017)
+§ 1 º São partes que servem a todo o edifício: (Incluído pela Lei nº 13.465, de 2017)
 
 I - os alicerces, colunas, pilares, paredes-mestras e todas as partes restantes que constituam a estrutura do prédio; (Incluído pela Lei nº 13.465, de 2017)
 
@@ -6634,13 +6634,13 @@ III - as instalações gerais de água, esgoto, eletricidade, aquecimento, ar co
 
 IV - em geral, as coisas que sejam afetadas ao uso de todo o edifício. (Incluído pela Lei nº 13.465, de 2017)
 
-§ 2 o É assegurado, em qualquer caso, o direito de qualquer interessado em promover reparações urgentes na construção na forma do parágrafo único do art. 249 deste Código. (Incluído pela Lei nº 13.465, de 2017)
+§ 2 º É assegurado, em qualquer caso, o direito de qualquer interessado em promover reparações urgentes na construção na forma do parágrafo único do art. 249 deste Código. (Incluído pela Lei nº 13.465, de 2017)
 
 Art. 1.510-D. Em caso de alienação de qualquer das unidades sobrepostas, terão direito de preferência, em igualdade de condições com terceiros, os titulares da construção-base e da laje, nessa ordem, que serão cientificados por escrito para que se manifestem no prazo de trinta dias, salvo se o contrato dispuser de modo diverso. (Incluído pela Lei nº 13.465, de 2017)
 
-§ 1 o O titular da construção-base ou da laje a quem não se der conhecimento da alienação poderá, mediante depósito do respectivo preço, haver para si a parte alienada a terceiros, se o requerer no prazo decadencial de cento e oitenta dias, contado da data de alienação. (Incluído pela Lei nº 13.465, de 2017)
+§ 1 º O titular da construção-base ou da laje a quem não se der conhecimento da alienação poderá, mediante depósito do respectivo preço, haver para si a parte alienada a terceiros, se o requerer no prazo decadencial de cento e oitenta dias, contado da data de alienação. (Incluído pela Lei nº 13.465, de 2017)
 
-§ 2 o Se houver mais de uma laje, terá preferência, sucessivamente, o titular das lajes ascendentes e o titular das lajes descendentes, assegurada a prioridade para a laje mais próxima à unidade sobreposta a ser alienada. (Incluído pela Lei nº 13.465, de 2017)
+§ 2 º Se houver mais de uma laje, terá preferência, sucessivamente, o titular das lajes ascendentes e o titular das lajes descendentes, assegurada a prioridade para a laje mais próxima à unidade sobreposta a ser alienada. (Incluído pela Lei nº 13.465, de 2017)
 
 Art. 1.510-E. A ruína da construção-base implica extinção do direito real de laje, salvo: (Incluído pela Lei nº 13.465, de 2017)
 
@@ -6676,11 +6676,11 @@ Art. 1.515. O casamento religioso, que atender às exigências da lei para a val
 
 Art. 1.516. O registro do casamento religioso submete-se aos mesmos requisitos exigidos para o casamento civil.
 
-§ 1 o O registro civil do casamento religioso deverá ser promovido dentro de noventa dias de sua realização, mediante comunicação do celebrante ao ofício competente, ou por iniciativa de qualquer interessado, desde que haja sido homologada previamente a habilitação regulada neste Código. Após o referido prazo, o registro dependerá de nova habilitação.
+§ 1 º O registro civil do casamento religioso deverá ser promovido dentro de noventa dias de sua realização, mediante comunicação do celebrante ao ofício competente, ou por iniciativa de qualquer interessado, desde que haja sido homologada previamente a habilitação regulada neste Código. Após o referido prazo, o registro dependerá de nova habilitação.
 
-§ 2 o O casamento religioso, celebrado sem as formalidades exigidas neste Código, terá efeitos civis se, a requerimento do casal, for registrado, a qualquer tempo, no registro civil, mediante prévia habilitação perante a autoridade competente e observado o prazo do art. 1.532.
+§ 2 º O casamento religioso, celebrado sem as formalidades exigidas neste Código, terá efeitos civis se, a requerimento do casal, for registrado, a qualquer tempo, no registro civil, mediante prévia habilitação perante a autoridade competente e observado o prazo do art. 1.532.
 
-§ 3 o Será nulo o registro civil do casamento religioso se, antes dele, qualquer dos consorciados houver contraído com outrem casamento civil.
+§ 3 º Será nulo o registro civil do casamento religioso se, antes dele, qualquer dos consorciados houver contraído com outrem casamento civil.
 
 CAPÍTULO II
 Da Capacidade PARA O CASAMENTO
@@ -6777,9 +6777,9 @@ Art. 1.533. Celebrar-se-á o casamento, no dia, hora e lugar previamente designa
 
 Art. 1.534. A solenidade realizar-se-á na sede do cartório, com toda publicidade, a portas abertas, presentes pelo menos duas testemunhas, parentes ou não dos contraentes, ou, querendo as partes e consentindo a autoridade celebrante, noutro edifício público ou particular.
 
-§ 1 o Quando o casamento for em edifício particular, ficará este de portas abertas durante o ato.
+§ 1 º Quando o casamento for em edifício particular, ficará este de portas abertas durante o ato.
 
-§ 2 o Serão quatro as testemunhas na hipótese do parágrafo anterior e se algum dos contraentes não souber ou não puder escrever.
+§ 2 º Serão quatro as testemunhas na hipótese do parágrafo anterior e se algum dos contraentes não souber ou não puder escrever.
 
 Art. 1.535. Presentes os contraentes, em pessoa ou por procurador especial, juntamente com as testemunhas e o oficial do registro, o presidente do ato, ouvida aos nubentes a afirmação de que pretendem casar por livre e espontânea vontade, declarará efetuado o casamento, nestes termos:"De acordo com a vontade que ambos acabais de afirmar perante mim, de vos receberdes por marido e mulher, eu, em nome da lei, vos declaro casados."
 
@@ -6813,9 +6813,9 @@ Parágrafo único. O nubente que, por algum dos fatos mencionados neste artigo, 
 
 Art. 1.539. No caso de moléstia grave de um dos nubentes, o presidente do ato irá celebrá-lo onde se encontrar o impedido, sendo urgente, ainda que à noite, perante duas testemunhas que saibam ler e escrever.
 
-§ 1 o A falta ou impedimento da autoridade competente para presidir o casamento suprir-se-á por qualquer dos seus substitutos legais, e a do oficial do Registro Civil por outro ad hoc, nomeado pelo presidente do ato.
+§ 1 º A falta ou impedimento da autoridade competente para presidir o casamento suprir-se-á por qualquer dos seus substitutos legais, e a do oficial do Registro Civil por outro ad hoc, nomeado pelo presidente do ato.
 
-§ 2 o O termo avulso, lavrado pelo oficial ad hoc, será registrado no respectivo registro dentro em cinco dias, perante duas testemunhas, ficando arquivado.
+§ 2 º O termo avulso, lavrado pelo oficial ad hoc, será registrado no respectivo registro dentro em cinco dias, perante duas testemunhas, ficando arquivado.
 
 Art. 1.540. Quando algum dos contraentes estiver em iminente risco de vida, não obtendo a presença da autoridade à qual incumba presidir o ato, nem a de seu substituto, poderá o casamento ser celebrado na presença de seis testemunhas, que com os nubentes não tenham parentesco em linha reta, ou, na colateral, até segundo grau.
 
@@ -6827,25 +6827,25 @@ II - que este parecia em perigo de vida, mas em seu juízo;
 
 III - que, em sua presença, declararam os contraentes, livre e espontaneamente, receber-se por marido e mulher.
 
-§ 1 o Autuado o pedido e tomadas as declarações, o juiz procederá às diligências necessárias para verificar se os contraentes podiam ter-se habilitado, na forma ordinária, ouvidos os interessados que o requererem, dentro em quinze dias.
+§ 1 º Autuado o pedido e tomadas as declarações, o juiz procederá às diligências necessárias para verificar se os contraentes podiam ter-se habilitado, na forma ordinária, ouvidos os interessados que o requererem, dentro em quinze dias.
 
-§ 2 o Verificada a idoneidade dos cônjuges para o casamento, assim o decidirá a autoridade competente, com recurso voluntário às partes.
+§ 2 º Verificada a idoneidade dos cônjuges para o casamento, assim o decidirá a autoridade competente, com recurso voluntário às partes.
 
-§ 3 o Se da decisão não se tiver recorrido, ou se ela passar em julgado, apesar dos recursos interpostos, o juiz mandará registrá-la no livro do Registro dos Casamentos.
+§ 3 º Se da decisão não se tiver recorrido, ou se ela passar em julgado, apesar dos recursos interpostos, o juiz mandará registrá-la no livro do Registro dos Casamentos.
 
-§ 4 o O assento assim lavrado retrotrairá os efeitos do casamento, quanto ao estado dos cônjuges, à data da celebração.
+§ 4 º O assento assim lavrado retrotrairá os efeitos do casamento, quanto ao estado dos cônjuges, à data da celebração.
 
-§ 5 o Serão dispensadas as formalidades deste e do artigo antecedente, se o enfermo convalescer e puder ratificar o casamento na presença da autoridade competente e do oficial do registro.
+§ 5 º Serão dispensadas as formalidades deste e do artigo antecedente, se o enfermo convalescer e puder ratificar o casamento na presença da autoridade competente e do oficial do registro.
 
 Art. 1.542. O casamento pode celebrar-se mediante procuração, por instrumento público, com poderes especiais.
 
-§ 1 o A revogação do mandato não necessita chegar ao conhecimento do mandatário; mas, celebrado o casamento sem que o mandatário ou o outro contraente tivessem ciência da revogação, responderá o mandante por perdas e danos.
+§ 1 º A revogação do mandato não necessita chegar ao conhecimento do mandatário; mas, celebrado o casamento sem que o mandatário ou o outro contraente tivessem ciência da revogação, responderá o mandante por perdas e danos.
 
-§ 2 o O nubente que não estiver em iminente risco de vida poderá fazer-se representar no casamento nuncupativo.
+§ 2 º O nubente que não estiver em iminente risco de vida poderá fazer-se representar no casamento nuncupativo.
 
-§ 3 o A eficácia do mandato não ultrapassará noventa dias.
+§ 3 º A eficácia do mandato não ultrapassará noventa dias.
 
-§ 4 o Só por instrumento público se poderá revogar o mandato.
+§ 4 º Só por instrumento público se poderá revogar o mandato.
 
 CAPÍTULO VII
 Das Provas do Casamento
@@ -6854,7 +6854,7 @@ Art. 1.543. O casamento celebrado no Brasil prova-se pela certidão do registro.
 
 Parágrafo único. Justificada a falta ou perda do registro civil, é admissível qualquer outra espécie de prova.
 
-Art. 1.544. O casamento de brasileiro, celebrado no estrangeiro, perante as respectivas autoridades ou os cônsules brasileiros, deverá ser registrado em cento e oitenta dias, a contar da volta de um ou de ambos os cônjuges ao Brasil, no cartório do respectivo domicílio, ou, em sua falta, no 1 o Ofício da Capital do Estado em que passarem a residir.
+Art. 1.544. O casamento de brasileiro, celebrado no estrangeiro, perante as respectivas autoridades ou os cônsules brasileiros, deverá ser registrado em cento e oitenta dias, a contar da volta de um ou de ambos os cônjuges ao Brasil, no cartório do respectivo domicílio, ou, em sua falta, no 1 º Ofício da Capital do Estado em que passarem a residir.
 
 Art. 1.545. O casamento de pessoas que, na posse do estado de casadas, não possam manifestar vontade, ou tenham falecido, não se pode contestar em prejuízo da prole comum, salvo mediante certidão do Registro Civil que prove que já era casada alguma delas, quando contraiu o casamento impugnado.
 
@@ -6887,9 +6887,9 @@ V - realizado pelo mandatário, sem que ele ou o outro contraente soubesse da re
 
 VI - por incompetência da autoridade celebrante.
 
-§ 1 o . Equipara-se à revogação a invalidade do mandato judicialmente decretada. (Redação dada pela Lei nº 13.146, de 2015) (Vigência)
+§ 1 º . Equipara-se à revogação a invalidade do mandato judicialmente decretada. (Redação dada pela Lei nº 13.146, de 2015) (Vigência)
 
-§ 2 o A pessoa com deficiência mental ou intelectual em idade núbia poderá contrair matrimônio, expressando sua vontade diretamente ou por meio de seu responsável ou curador. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
+§ 2 º A pessoa com deficiência mental ou intelectual em idade núbia poderá contrair matrimônio, expressando sua vontade diretamente ou por meio de seu responsável ou curador. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
 
 Art. 1.551. Não se anulará, por motivo de idade, o casamento de que resultou gravidez.
 
@@ -6907,9 +6907,9 @@ Art. 1.554. Subsiste o casamento celebrado por aquele que, sem possuir a compet�
 
 Art. 1.555. O casamento do menor em idade núbil, quando não autorizado por seu representante legal, só poderá ser anulado se a ação for proposta em cento e oitenta dias, por iniciativa do incapaz, ao deixar de sê-lo, de seus representantes legais ou de seus herdeiros necessários.
 
-§ 1 o O prazo estabelecido neste artigo será contado do dia em que cessou a incapacidade, no primeiro caso; a partir do casamento, no segundo; e, no terceiro, da morte do incapaz.
+§ 1 º O prazo estabelecido neste artigo será contado do dia em que cessou a incapacidade, no primeiro caso; a partir do casamento, no segundo; e, no terceiro, da morte do incapaz.
 
-§ 2 o Não se anulará o casamento quando à sua celebração houverem assistido os representantes legais do incapaz, ou tiverem, por qualquer modo, manifestado sua aprovação.
+§ 2 º Não se anulará o casamento quando à sua celebração houverem assistido os representantes legais do incapaz, ou tiverem, por qualquer modo, manifestado sua aprovação.
 
 Art. 1.556. O casamento pode ser anulado por vício da vontade, se houve por parte de um dos nubentes, ao consentir, erro essencial quanto à pessoa do outro.
 
@@ -6937,15 +6937,15 @@ III - três anos, nos casos dos incisos I a IV do art. 1.557;
 
 IV - quatro anos, se houver coação.
 
-§ 1 o Extingue-se, em cento e oitenta dias, o direito de anular o casamento dos menores de dezesseis anos, contado o prazo para o menor do dia em que perfez essa idade; e da data do casamento, para seus representantes legais ou ascendentes.
+§ 1 º Extingue-se, em cento e oitenta dias, o direito de anular o casamento dos menores de dezesseis anos, contado o prazo para o menor do dia em que perfez essa idade; e da data do casamento, para seus representantes legais ou ascendentes.
 
-§ 2 o Na hipótese do inciso V do art. 1.550, o prazo para anulação do casamento é de cento e oitenta dias, a partir da data em que o mandante tiver conhecimento da celebração.
+§ 2 º Na hipótese do inciso V do art. 1.550, o prazo para anulação do casamento é de cento e oitenta dias, a partir da data em que o mandante tiver conhecimento da celebração.
 
 Art. 1.561. Embora anulável ou mesmo nulo, se contraído de boa-fé por ambos os cônjuges, o casamento, em relação a estes como aos filhos, produz todos os efeitos até o dia da sentença anulatória.
 
-§ 1 o Se um dos cônjuges estava de boa-fé ao celebrar o casamento, os seus efeitos civis só a ele e aos filhos aproveitarão.
+§ 1 º Se um dos cônjuges estava de boa-fé ao celebrar o casamento, os seus efeitos civis só a ele e aos filhos aproveitarão.
 
-§ 2 o Se ambos os cônjuges estavam de má-fé ao celebrar o casamento, os seus efeitos civis só aos filhos aproveitarão.
+§ 2 º Se ambos os cônjuges estavam de má-fé ao celebrar o casamento, os seus efeitos civis só aos filhos aproveitarão.
 
 Art. 1.562. Antes de mover a ação de nulidade do casamento, a de anulação, a de separação judicial, a de divórcio direto ou a de dissolução de união estável, poderá requerer a parte, comprovando sua necessidade, a separação de corpos, que será concedida pelo juiz com a possível brevidade.
 
@@ -6962,9 +6962,9 @@ Da Eficácia do Casamento
 
 Art. 1.565. Pelo casamento, homem e mulher assumem mutuamente a condição de consortes, companheiros e responsáveis pelos encargos da família.
 
-§ 1 o Qualquer dos nubentes, querendo, poderá acrescer ao seu o sobrenome do outro.
+§ 1 º Qualquer dos nubentes, querendo, poderá acrescer ao seu o sobrenome do outro.
 
-§ 2 o O planejamento familiar é de livre decisão do casal, competindo ao Estado propiciar recursos educacionais e financeiros para o exercício desse direito, vedado qualquer tipo de coerção por parte de instituições privadas ou públicas.
+§ 2 º O planejamento familiar é de livre decisão do casal, competindo ao Estado propiciar recursos educacionais e financeiros para o exercício desse direito, vedado qualquer tipo de coerção por parte de instituições privadas ou públicas.
 
 Art. 1.566. São deveres de ambos os cônjuges:
 
@@ -7001,17 +7001,17 @@ III - pela separação judicial;
 
 IV - pelo divórcio.
 
-§ 1 o O casamento válido só se dissolve pela morte de um dos cônjuges ou pelo divórcio, aplicando-se a presunção estabelecida neste Código quanto ao ausente.
+§ 1 º O casamento válido só se dissolve pela morte de um dos cônjuges ou pelo divórcio, aplicando-se a presunção estabelecida neste Código quanto ao ausente.
 
-§ 2 o Dissolvido o casamento pelo divórcio direto ou por conversão, o cônjuge poderá manter o nome de casado; salvo, no segundo caso, dispondo em contrário a sentença de separação judicial.
+§ 2 º Dissolvido o casamento pelo divórcio direto ou por conversão, o cônjuge poderá manter o nome de casado; salvo, no segundo caso, dispondo em contrário a sentença de separação judicial.
 
 Art. 1.572. Qualquer dos cônjuges poderá propor a ação de separação judicial, imputando ao outro qualquer ato que importe grave violação dos deveres do casamento e torne insuportável a vida em comum.
 
-§ 1 o A separação judicial pode também ser pedida se um dos cônjuges provar ruptura da vida em comum há mais de um ano e a impossibilidade de sua reconstituição.
+§ 1 º A separação judicial pode também ser pedida se um dos cônjuges provar ruptura da vida em comum há mais de um ano e a impossibilidade de sua reconstituição.
 
-§ 2 o O cônjuge pode ainda pedir a separação judicial quando o outro estiver acometido de doença mental grave, manifestada após o casamento, que torne impossível a continuação da vida em comum, desde que, após uma duração de dois anos, a enfermidade tenha sido reconhecida de cura improvável.
+§ 2 º O cônjuge pode ainda pedir a separação judicial quando o outro estiver acometido de doença mental grave, manifestada após o casamento, que torne impossível a continuação da vida em comum, desde que, após uma duração de dois anos, a enfermidade tenha sido reconhecida de cura improvável.
 
-§ 3 o No caso do parágrafo 2 o , reverterão ao cônjuge enfermo, que não houver pedido a separação judicial, os remanescentes dos bens que levou para o casamento, e se o regime dos bens adotado o permitir, a meação dos adquiridos na constância da sociedade conjugal.
+§ 3 º No caso do parágrafo 2 º , reverterão ao cônjuge enfermo, que não houver pedido a separação judicial, os remanescentes dos bens que levou para o casamento, e se o regime dos bens adotado o permitir, a meação dos adquiridos na constância da sociedade conjugal.
 
 Art. 1.573. Podem caracterizar a impossibilidade da comunhão de vida a ocorrência de algum dos seguintes motivos:
 
@@ -7053,9 +7053,9 @@ II - manifesta distinção entre o seu nome de família e o dos filhos havidos d
 
 III - dano grave reconhecido na decisão judicial.
 
-§ 1 o O cônjuge inocente na ação de separação judicial poderá renunciar, a qualquer momento, ao direito de usar o sobrenome do outro.
+§ 1 º O cônjuge inocente na ação de separação judicial poderá renunciar, a qualquer momento, ao direito de usar o sobrenome do outro.
 
-§ 2 o Nos demais casos caberá a opção pela conservação do nome de casado.
+§ 2 º Nos demais casos caberá a opção pela conservação do nome de casado.
 
 Art. 1.579. O divórcio não modificará os direitos e deveres dos pais em relação aos filhos.
 
@@ -7063,9 +7063,9 @@ Parágrafo único. Novo casamento de qualquer dos pais, ou de ambos, não poder�
 
 Art. 1.580. Decorrido um ano do trânsito em julgado da sentença que houver decretado a separação judicial, ou da decisão concessiva da medida cautelar de separação de corpos, qualquer das partes poderá requerer sua conversão em divórcio.
 
-§ 1 o A conversão em divórcio da separação judicial dos cônjuges será decretada por sentença, da qual não constará referência à causa que a determinou.
+§ 1 º A conversão em divórcio da separação judicial dos cônjuges será decretada por sentença, da qual não constará referência à causa que a determinou.
 
-§ 2 o O divórcio poderá ser requerido, por um ou por ambos os cônjuges, no caso de comprovada separação de fato por mais de dois anos.
+§ 2 º O divórcio poderá ser requerido, por um ou por ambos os cônjuges, no caso de comprovada separação de fato por mais de dois anos.
 
 Art. 1.581. O divórcio pode ser concedido sem que haja prévia partilha de bens.
 
@@ -7078,9 +7078,9 @@ Da Proteção da Pessoa dos Filhos
 
 Art. 1.583. A guarda será unilateral ou compartilhada. (Redação dada pela Lei nº 11.698, de 2008).
 
-§ 1 o Compreende-se por guarda unilateral a atribuída a um só dos genitores ou a alguém que o substitua (art. 1.584, § 5 o ) e, por guarda compartilhada a responsabilização conjunta e o exercício de direitos e deveres do pai e da mãe que não vivam sob o mesmo teto, concernentes ao poder familiar dos filhos comuns. (Incluído pela Lei nº 11.698, de 2008).
+§ 1 º Compreende-se por guarda unilateral a atribuída a um só dos genitores ou a alguém que o substitua (art. 1.584, § 5 º ) e, por guarda compartilhada a responsabilização conjunta e o exercício de direitos e deveres do pai e da mãe que não vivam sob o mesmo teto, concernentes ao poder familiar dos filhos comuns. (Incluído pela Lei nº 11.698, de 2008).
 
-§ 2 o Na guarda compartilhada, o tempo de convívio com os filhos deve ser dividido de forma equilibrada com a mãe e com o pai, sempre tendo em vista as condições fáticas e os interesses dos filhos. (Redação dada pela Lei nº 13.058, de 2014)
+§ 2 º Na guarda compartilhada, o tempo de convívio com os filhos deve ser dividido de forma equilibrada com a mãe e com o pai, sempre tendo em vista as condições fáticas e os interesses dos filhos. (Redação dada pela Lei nº 13.058, de 2014)
 
 I - (revogado); (Redação dada pela Lei nº 13.058, de 2014)
 
@@ -7142,9 +7142,9 @@ Art. 1.594. Contam-se, na linha reta, os graus de parentesco pelo número de ger
 
 Art. 1.595. Cada cônjuge ou companheiro é aliado aos parentes do outro pelo vínculo da afinidade.
 
-§ 1 o O parentesco por afinidade limita-se aos ascendentes, aos descendentes e aos irmãos do cônjuge ou companheiro.
+§ 1 º O parentesco por afinidade limita-se aos ascendentes, aos descendentes e aos irmãos do cônjuge ou companheiro.
 
-§ 2 o Na linha reta, a afinidade não se extingue com a dissolução do casamento ou da união estável.
+§ 2 º Na linha reta, a afinidade não se extingue com a dissolução do casamento ou da união estável.
 
 CAPÍTULO II
 Da Filiação
@@ -7227,9 +7227,9 @@ Art. 1.617. A filiação materna ou paterna pode resultar de casamento declarado
 CAPÍTULO IV
 Da Adoção
 
-Art. 1.618. A adoção de crianças e adolescentes será deferida na forma prevista pela Lei n o 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente. (Redação dada pela Lei nº 12.010, de 2009) Vigência
+Art. 1.618. A adoção de crianças e adolescentes será deferida na forma prevista pela Lei n º 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente. (Redação dada pela Lei nº 12.010, de 2009) Vigência
 
-Art. 1.619. A adoção de maiores de 18 (dezoito) anos dependerá da assistência efetiva do poder público e de sentença constitutiva, aplicando-se, no que couber, as regras gerais da Lei n o 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente. (Redação dada pela Lei nº 12.010, de 2009) Vigência
+Art. 1.619. A adoção de maiores de 18 (dezoito) anos dependerá da assistência efetiva do poder público e de sentença constitutiva, aplicando-se, no que couber, as regras gerais da Lei n º 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente. (Redação dada pela Lei nº 12.010, de 2009) Vigência
 
 Art. 1.620. a 1.629. (Revogados pela Lei nº 12.010, de 2009) Vigência
 
@@ -7279,7 +7279,7 @@ Art. 1.635. Extingue-se o poder familiar:
 
 I - pela morte dos pais ou do filho;
 
-II - pela emancipação, nos termos do art. 5 o , parágrafo único;
+II - pela emancipação, nos termos do art. 5 º , parágrafo único;
 
 III - pela maioridade;
 
@@ -7332,9 +7332,9 @@ Disposições Gerais
 
 Art. 1.639. É lícito aos nubentes, antes de celebrado o casamento, estipular, quanto aos seus bens, o que lhes aprouver.
 
-§ 1 o O regime de bens entre os cônjuges começa a vigorar desde a data do casamento.
+§ 1 º O regime de bens entre os cônjuges começa a vigorar desde a data do casamento.
 
-§ 2 o É admissível alteração do regime de bens, mediante autorização judicial em pedido motivado de ambos os cônjuges, apurada a procedência das razões invocadas e ressalvados os direitos de terceiros.
+§ 2 º É admissível alteração do regime de bens, mediante autorização judicial em pedido motivado de ambos os cônjuges, apurada a procedência das razões invocadas e ressalvados os direitos de terceiros.
 
 Art. 1.640. Não havendo convenção, ou sendo ela nula ou ineficaz, vigorará, quanto aos bens entre os cônjuges, o regime da comunhão parcial.
 
@@ -7462,11 +7462,11 @@ Art. 1.662. No regime da comunhão parcial, presumem-se adquiridos na constânci
 
 Art. 1.663. A administração do patrimônio comum compete a qualquer dos cônjuges.
 
-§ 1 o As dívidas contraídas no exercício da administração obrigam os bens comuns e particulares do cônjuge que os administra, e os do outro na razão do proveito que houver auferido.
+§ 1 º As dívidas contraídas no exercício da administração obrigam os bens comuns e particulares do cônjuge que os administra, e os do outro na razão do proveito que houver auferido.
 
-§ 2 o A anuência de ambos os cônjuges é necessária para os atos, a título gratuito, que impliquem cessão do uso ou gozo dos bens comuns.
+§ 2 º A anuência de ambos os cônjuges é necessária para os atos, a título gratuito, que impliquem cessão do uso ou gozo dos bens comuns.
 
-§ 3 o Em caso de malversação dos bens, o juiz poderá atribuir a administração a apenas um dos cônjuges.
+§ 3 º Em caso de malversação dos bens, o juiz poderá atribuir a administração a apenas um dos cônjuges.
 
 Art. 1.664. Os bens da comunhão respondem pelas obrigações contraídas pelo marido ou pela mulher para atender aos encargos da família, às despesas de administração e às decorrentes de imposição legal.
 
@@ -7591,9 +7591,9 @@ Dos Alimentos
 
 Art. 1.694. Podem os parentes, os cônjuges ou companheiros pedir uns aos outros os alimentos de que necessitem para viver de modo compatível com a sua condição social, inclusive para atender às necessidades de sua educação.
 
-§ 1 o Os alimentos devem ser fixados na proporção das necessidades do reclamante e dos recursos da pessoa obrigada.
+§ 1 º Os alimentos devem ser fixados na proporção das necessidades do reclamante e dos recursos da pessoa obrigada.
 
-§ 2 o Os alimentos serão apenas os indispensáveis à subsistência, quando a situação de necessidade resultar de culpa de quem os pleiteia.
+§ 2 º Os alimentos serão apenas os indispensáveis à subsistência, quando a situação de necessidade resultar de culpa de quem os pleiteia.
 
 Art. 1.695. São devidos os alimentos quando quem os pretende não tem bens suficientes, nem pode prover, pelo seu trabalho, à própria mantença, e aquele, de quem se reclamam, pode fornecê-los, sem desfalque do necessário ao seu sustento.
 
@@ -7644,11 +7644,11 @@ Art. 1.712. O bem de família consistirá em prédio residencial urbano ou rural
 
 Art. 1.713. Os valores mobiliários, destinados aos fins previstos no artigo antecedente, não poderão exceder o valor do prédio instituído em bem de família, à época de sua instituição.
 
-§ 1 o Deverão os valores mobiliários ser devidamente individualizados no instrumento de instituição do bem de família.
+§ 1 º Deverão os valores mobiliários ser devidamente individualizados no instrumento de instituição do bem de família.
 
-§ 2 o Se se tratar de títulos nominativos, a sua instituição como bem de família deverá constar dos respectivos livros de registro.
+§ 2 º Se se tratar de títulos nominativos, a sua instituição como bem de família deverá constar dos respectivos livros de registro.
 
-§ 3 o O instituidor poderá determinar que a administração dos valores mobiliários seja confiada a instituição financeira, bem como disciplinar a forma de pagamento da respectiva renda aos beneficiários, caso em que a responsabilidade dos administradores obedecerá às regras do contrato de depósito.
+§ 3 º O instituidor poderá determinar que a administração dos valores mobiliários seja confiada a instituição financeira, bem como disciplinar a forma de pagamento da respectiva renda aos beneficiários, caso em que a responsabilidade dos administradores obedecerá às regras do contrato de depósito.
 
 Art. 1.714. O bem de família, quer instituído pelos cônjuges ou por terceiro, constitui-se pelo registro de seu título no Registro de Imóveis.
 
@@ -7660,7 +7660,7 @@ Art. 1.716. A isenção de que trata o artigo antecedente durará enquanto viver
 
 Art. 1.717. O prédio e os valores mobiliários, constituídos como bem da família, não podem ter destino diverso do previsto no art. 1.712 ou serem alienados sem o consentimento dos interessados e seus representantes legais, ouvido o Ministério Público.
 
-Art. 1.718. Qualquer forma de liquidação da entidade administradora, a que se refere o § 3 o do art. 1.713, não atingirá os valores a ela confiados, ordenando o juiz a sua transferência para outra instituição semelhante, obedecendo-se, no caso de falência, ao disposto sobre pedido de restituição.
+Art. 1.718. Qualquer forma de liquidação da entidade administradora, a que se refere o § 3 º do art. 1.713, não atingirá os valores a ela confiados, ordenando o juiz a sua transferência para outra instituição semelhante, obedecendo-se, no caso de falência, ao disposto sobre pedido de restituição.
 
 Art. 1.719. Comprovada a impossibilidade da manutenção do bem de família nas condições em que foi instituído, poderá o juiz, a requerimento dos interessados, extingui-lo ou autorizar a sub-rogação dos bens que o constituem em outros, ouvidos o instituidor e o Ministério Público.
 
@@ -7679,9 +7679,9 @@ DA UNIÃO ESTÁVEL
 
 Art. 1.723. É reconhecida como entidade familiar a união estável entre o homem e a mulher, configurada na convivência pública, contínua e duradoura e estabelecida com o objetivo de constituição de família.
 
-§ 1 o A união estável não se constituirá se ocorrerem os impedimentos do art. 1.521; não se aplicando a incidência do inciso VI no caso de a pessoa casada se achar separada de fato ou judicialmente.
+§ 1 º A união estável não se constituirá se ocorrerem os impedimentos do art. 1.521; não se aplicando a incidência do inciso VI no caso de a pessoa casada se achar separada de fato ou judicialmente.
 
-§ 2 o As causas suspensivas do art. 1.523 não impedirão a caracterização da união estável.
+§ 2 º As causas suspensivas do art. 1.523 não impedirão a caracterização da união estável.
 
 Art. 1.724. As relações pessoais entre os companheiros obedecerão aos deveres de lealdade, respeito e assistência, e de guarda, sustento e educação dos filhos.
 
@@ -7730,11 +7730,11 @@ III - quando removidos por não idôneos o tutor legítimo e o testamentário.
 
 Art. 1.733. Aos irmãos órfãos dar-se-á um só tutor.
 
-§ 1 o No caso de ser nomeado mais de um tutor por disposição testamentária sem indicação de precedência, entende-se que a tutela foi cometida ao primeiro, e que os outros lhe sucederão pela ordem de nomeação, se ocorrer morte, incapacidade, escusa ou qualquer outro impedimento.
+§ 1 º No caso de ser nomeado mais de um tutor por disposição testamentária sem indicação de precedência, entende-se que a tutela foi cometida ao primeiro, e que os outros lhe sucederão pela ordem de nomeação, se ocorrer morte, incapacidade, escusa ou qualquer outro impedimento.
 
-§ 2 o Quem institui um menor herdeiro, ou legatário seu, poderá nomear-lhe curador especial para os bens deixados, ainda que o beneficiário se encontre sob o poder familiar, ou tutela.
+§ 2 º Quem institui um menor herdeiro, ou legatário seu, poderá nomear-lhe curador especial para os bens deixados, ainda que o beneficiário se encontre sob o poder familiar, ou tutela.
 
-Art. 1.734. As crianças e os adolescentes cujos pais forem desconhecidos, falecidos ou que tiverem sido suspensos ou destituídos do poder familiar terão tutores nomeados pelo Juiz ou serão incluídos em programa de colocação familiar, na forma prevista pela Lei n o 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente. (Redação dada pela Lei nº 12.010, de 2009) Vigência
+Art. 1.734. As crianças e os adolescentes cujos pais forem desconhecidos, falecidos ou que tiverem sido suspensos ou destituídos do poder familiar terão tutores nomeados pelo Juiz ou serão incluídos em programa de colocação familiar, na forma prevista pela Lei n º 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente. (Redação dada pela Lei nº 12.010, de 2009) Vigência
 
 Seção II
 Dos Incapazes de Exercer a Tutela
@@ -7847,26 +7847,26 @@ Art. 1.751. Antes de assumir a tutela, o tutor declarará tudo o que o menor lhe
 
 Art. 1.752. O tutor responde pelos prejuízos que, por culpa, ou dolo, causar ao tutelado; mas tem direito a ser pago pelo que realmente despender no exercício da tutela, salvo no caso do art. 1.734, e a perceber remuneração proporcional à importância dos bens administrados.
 
-§ 1 o Ao protutor será arbitrada uma gratificação módica pela fiscalização efetuada.
+§ 1 º Ao protutor será arbitrada uma gratificação módica pela fiscalização efetuada.
 
-§ 2 o São solidariamente responsáveis pelos prejuízos as pessoas às quais competia fiscalizar a atividade do tutor, e as que concorreram para o dano.
+§ 2 º São solidariamente responsáveis pelos prejuízos as pessoas às quais competia fiscalizar a atividade do tutor, e as que concorreram para o dano.
 
 Seção V
 Dos Bens do Tutelado
 
 Art. 1.753. Os tutores não podem conservar em seu poder dinheiro dos tutelados, além do necessário para as despesas ordinárias com o seu sustento, a sua educação e a administração de seus bens.
 
-§ 1 o Se houver necessidade, os objetos de ouro e prata, pedras preciosas e móveis serão avaliados por pessoa idônea e, após autorização judicial, alienados, e o seu produto convertido em títulos, obrigações e letras de responsabilidade direta ou indireta da União ou dos Estados, atendendo-se preferentemente à rentabilidade, e recolhidos ao estabelecimento bancário oficial ou aplicado na aquisição de imóveis, conforme for determinado pelo juiz.
+§ 1 º Se houver necessidade, os objetos de ouro e prata, pedras preciosas e móveis serão avaliados por pessoa idônea e, após autorização judicial, alienados, e o seu produto convertido em títulos, obrigações e letras de responsabilidade direta ou indireta da União ou dos Estados, atendendo-se preferentemente à rentabilidade, e recolhidos ao estabelecimento bancário oficial ou aplicado na aquisição de imóveis, conforme for determinado pelo juiz.
 
-§ 2 o O mesmo destino previsto no parágrafo antecedente terá o dinheiro proveniente de qualquer outra procedência.
+§ 2 º O mesmo destino previsto no parágrafo antecedente terá o dinheiro proveniente de qualquer outra procedência.
 
-§ 3 o Os tutores respondem pela demora na aplicação dos valores acima referidos, pagando os juros legais desde o dia em que deveriam dar esse destino, o que não os exime da obrigação, que o juiz fará efetiva, da referida aplicação.
+§ 3 º Os tutores respondem pela demora na aplicação dos valores acima referidos, pagando os juros legais desde o dia em que deveriam dar esse destino, o que não os exime da obrigação, que o juiz fará efetiva, da referida aplicação.
 
 Art. 1.754. Os valores que existirem em estabelecimento bancário oficial, na forma do artigo antecedente, não se poderão retirar, senão mediante ordem do juiz, e somente:
 
 I - para as despesas com o sustento e educação do tutelado, ou a administração de seus bens;
 
-II - para se comprarem bens imóveis e títulos, obrigações ou letras, nas condições previstas no § 1 o do artigo antecedente;
+II - para se comprarem bens imóveis e títulos, obrigações ou letras, nas condições previstas no § 1 º do artigo antecedente;
 
 III - para se empregarem em conformidade com o disposto por quem os houver doado, ou deixado;
 
@@ -7881,7 +7881,7 @@ Art. 1.756. No fim de cada ano de administração, os tutores submeterão ao jui
 
 Art. 1.757. Os tutores prestarão contas de dois em dois anos, e também quando, por qualquer motivo, deixarem o exercício da tutela ou toda vez que o juiz achar conveniente.
 
-Parágrafo único. As contas serão prestadas em juízo, e julgadas depois da audiência dos interessados, recolhendo o tutor imediatamente a estabelecimento bancário oficial os saldos, ou adquirindo bens imóveis, ou títulos, obrigações ou letras, na forma do § 1 o do art. 1.753.
+Parágrafo único. As contas serão prestadas em juízo, e julgadas depois da audiência dos interessados, recolhendo o tutor imediatamente a estabelecimento bancário oficial os saldos, ou adquirindo bens imóveis, ou títulos, obrigações ou letras, na forma do § 1 º do art. 1.753.
 
 Art. 1.758. Finda a tutela pela emancipação ou maioridade, a quitação do menor não produzirá efeito antes de aprovadas as contas pelo juiz, subsistindo inteira, até então, a responsabilidade do tutor.
 
@@ -7950,11 +7950,11 @@ Art. 1.774. Aplicam-se à curatela as disposições concernentes à tutela, com 
 
 Art. 1.775. O cônjuge ou companheiro, não separado judicialmente ou de fato, é, de direito, curador do outro, quando interdito.
 
-§1 o Na falta do cônjuge ou companheiro, é curador legítimo o pai ou a mãe; na falta destes, o descendente que se demonstrar mais apto.
+§1 º Na falta do cônjuge ou companheiro, é curador legítimo o pai ou a mãe; na falta destes, o descendente que se demonstrar mais apto.
 
-§ 2 o Entre os descendentes, os mais próximos precedem aos mais remotos.
+§ 2 º Entre os descendentes, os mais próximos precedem aos mais remotos.
 
-§ 3 o Na falta das pessoas mencionadas neste artigo, compete ao juiz a escolha do curador.
+§ 3 º Na falta das pessoas mencionadas neste artigo, compete ao juiz a escolha do curador.
 
 Art. 1.775-A. Na nomeação de curador para a pessoa com deficiência, o juiz poderá estabelecer curatela compartilhada a mais de uma pessoa. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
 
@@ -7962,7 +7962,7 @@ Art. 1.776. (Revogado pela Lei nº 13.146, de 2015) (Vigência)
 
 Art. 1.777. As pessoas referidas no inciso I do art. 1.767 receberão todo o apoio necessário para ter preservado o direito à convivência familiar e comunitária, sendo evitado o seu recolhimento em estabelecimento que os afaste desse convívio. (Redação dada pela Lei nº 13.146, de 2015) (Vigência)
 
-Art. 1.778. A autoridade do curador estende-se à pessoa e aos bens dos filhos do curatelado, observado o art. 5 o .
+Art. 1.778. A autoridade do curador estende-se à pessoa e aos bens dos filhos do curatelado, observado o art. 5 º .
 
 Seção II
 Da Curatela do Nascituro e do Enfermo ou Portador de Deficiência Física
@@ -7989,23 +7989,23 @@ Da Tomada de Decisão Apoiada
 
 Art. 1.783-A. A tomada de decisão apoiada é o processo pelo qual a pessoa com deficiência elege pelo menos 2 (duas) pessoas idôneas, com as quais mantenha vínculos e que gozem de sua confiança, para prestar-lhe apoio na tomada de decisão sobre atos da vida civil, fornecendo-lhes os elementos e informações necessários para que possa exercer sua capacidade. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
 
-§ 1 o Para formular pedido de tomada de decisão apoiada, a pessoa com deficiência e os apoiadores devem apresentar termo em que constem os limites do apoio a ser oferecido e os compromissos dos apoiadores, inclusive o prazo de vigência do acordo e o respeito à vontade, aos direitos e aos interesses da pessoa que devem apoiar. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
+§ 1 º Para formular pedido de tomada de decisão apoiada, a pessoa com deficiência e os apoiadores devem apresentar termo em que constem os limites do apoio a ser oferecido e os compromissos dos apoiadores, inclusive o prazo de vigência do acordo e o respeito à vontade, aos direitos e aos interesses da pessoa que devem apoiar. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
 
-§ 2 o O pedido de tomada de decisão apoiada será requerido pela pessoa a ser apoiada, com indicação expressa das pessoas aptas a prestarem o apoio previsto no caput deste artigo. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
+§ 2 º O pedido de tomada de decisão apoiada será requerido pela pessoa a ser apoiada, com indicação expressa das pessoas aptas a prestarem o apoio previsto no caput deste artigo. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
 
-§ 3 o Antes de se pronunciar sobre o pedido de tomada de decisão apoiada, o juiz, assistido por equipe multidisciplinar, após oitiva do Ministério Público, ouvirá pessoalmente o requerente e as pessoas que lhe prestarão apoio. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
+§ 3 º Antes de se pronunciar sobre o pedido de tomada de decisão apoiada, o juiz, assistido por equipe multidisciplinar, após oitiva do Ministério Público, ouvirá pessoalmente o requerente e as pessoas que lhe prestarão apoio. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
 
-§ 4 o A decisão tomada por pessoa apoiada terá validade e efeitos sobre terceiros, sem restrições, desde que esteja inserida nos limites do apoio acordado. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
+§ 4 º A decisão tomada por pessoa apoiada terá validade e efeitos sobre terceiros, sem restrições, desde que esteja inserida nos limites do apoio acordado. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
 
-§ 5 o Terceiro com quem a pessoa apoiada mantenha relação negocial pode solicitar que os apoiadores contra-assinem o contrato ou acordo, especificando, por escrito, sua função em relação ao apoiado. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
+§ 5 º Terceiro com quem a pessoa apoiada mantenha relação negocial pode solicitar que os apoiadores contra-assinem o contrato ou acordo, especificando, por escrito, sua função em relação ao apoiado. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
 
-§ 6 o Em caso de negócio jurídico que possa trazer risco ou prejuízo relevante, havendo divergência de opiniões entre a pessoa apoiada e um dos apoiadores, deverá o juiz, ouvido o Ministério Público, decidir sobre a questão. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
+§ 6 º Em caso de negócio jurídico que possa trazer risco ou prejuízo relevante, havendo divergência de opiniões entre a pessoa apoiada e um dos apoiadores, deverá o juiz, ouvido o Ministério Público, decidir sobre a questão. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
 
-§ 7 o Se o apoiador agir com negligência, exercer pressão indevida ou não adimplir as obrigações assumidas, poderá a pessoa apoiada ou qualquer pessoa apresentar denúncia ao Ministério Público ou ao juiz. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
+§ 7 º Se o apoiador agir com negligência, exercer pressão indevida ou não adimplir as obrigações assumidas, poderá a pessoa apoiada ou qualquer pessoa apresentar denúncia ao Ministério Público ou ao juiz. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
 
-§ 8 o Se procedente a denúncia, o juiz destituirá o apoiador e nomeará, ouvida a pessoa apoiada e se for de seu interesse, outra pessoa para prestação de apoio. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
+§ 8 º Se procedente a denúncia, o juiz destituirá o apoiador e nomeará, ouvida a pessoa apoiada e se for de seu interesse, outra pessoa para prestação de apoio. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
 
-§ 9 o A pessoa apoiada pode, a qualquer tempo, solicitar o término de acordo firmado em processo de tomada de decisão apoiada. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
+§ 9 º A pessoa apoiada pode, a qualquer tempo, solicitar o término de acordo firmado em processo de tomada de decisão apoiada. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
 
 § 10. O apoiador pode solicitar ao juiz a exclusão de sua participação do processo de tomada de decisão apoiada, sendo seu desligamento condicionado à manifestação do juiz sobre a matéria. (Incluído pela Lei nº 13.146, de 2015) (Vigência)
 
@@ -8053,11 +8053,11 @@ Art. 1.792. O herdeiro não responde por encargos superiores às forças da hera
 
 Art. 1.793. O direito à sucessão aberta, bem como o quinhão de que disponha o co-herdeiro, pode ser objeto de cessão por escritura pública.
 
-§ 1 o Os direitos, conferidos ao herdeiro em conseqüência de substituição ou de direito de acrescer, presumem-se não abrangidos pela cessão feita anteriormente.
+§ 1 º Os direitos, conferidos ao herdeiro em conseqüência de substituição ou de direito de acrescer, presumem-se não abrangidos pela cessão feita anteriormente.
 
-§ 2 o É ineficaz a cessão, pelo co-herdeiro, de seu direito hereditário sobre qualquer bem da herança considerado singularmente.
+§ 2 º É ineficaz a cessão, pelo co-herdeiro, de seu direito hereditário sobre qualquer bem da herança considerado singularmente.
 
-§ 3 o Ineficaz é a disposição, sem prévia autorização do juiz da sucessão, por qualquer herdeiro, de bem componente do acervo hereditário, pendente a indivisibilidade.
+§ 3 º Ineficaz é a disposição, sem prévia autorização do juiz da sucessão, por qualquer herdeiro, de bem componente do acervo hereditário, pendente a indivisibilidade.
 
 Art. 1.794. O co-herdeiro não poderá ceder a sua quota hereditária a pessoa estranha à sucessão, se outro co-herdeiro a quiser, tanto por tanto.
 
@@ -8092,13 +8092,13 @@ III - as pessoas jurídicas, cuja organização for determinada pelo testador so
 
 Art. 1.800. No caso do inciso I do artigo antecedente, os bens da herança serão confiados, após a liquidação ou partilha, a curador nomeado pelo juiz.
 
-§ 1 o Salvo disposição testamentária em contrário, a curatela caberá à pessoa cujo filho o testador esperava ter por herdeiro, e, sucessivamente, às pessoas indicadas no art. 1.775.
+§ 1 º Salvo disposição testamentária em contrário, a curatela caberá à pessoa cujo filho o testador esperava ter por herdeiro, e, sucessivamente, às pessoas indicadas no art. 1.775.
 
-§ 2 o Os poderes, deveres e responsabilidades do curador, assim nomeado, regem-se pelas disposições concernentes à curatela dos incapazes, no que couber.
+§ 2 º Os poderes, deveres e responsabilidades do curador, assim nomeado, regem-se pelas disposições concernentes à curatela dos incapazes, no que couber.
 
-§ 3 o Nascendo com vida o herdeiro esperado, ser-lhe-á deferida a sucessão, com os frutos e rendimentos relativos à deixa, a partir da morte do testador.
+§ 3 º Nascendo com vida o herdeiro esperado, ser-lhe-á deferida a sucessão, com os frutos e rendimentos relativos à deixa, a partir da morte do testador.
 
-§ 4 o Se, decorridos dois anos após a abertura da sucessão, não for concebido o herdeiro esperado, os bens reservados, salvo disposição em contrário do testador, caberão aos herdeiros legítimos.
+§ 4 º Se, decorridos dois anos após a abertura da sucessão, não for concebido o herdeiro esperado, os bens reservados, salvo disposição em contrário do testador, caberão aos herdeiros legítimos.
 
 Art. 1.801. Não podem ser nomeados herdeiros nem legatários:
 
@@ -8125,9 +8125,9 @@ Parágrafo único. A transmissão tem-se por não verificada quando o herdeiro r
 
 Art. 1.805. A aceitação da herança, quando expressa, faz-se por declaração escrita; quando tácita, há de resultar tão-somente de atos próprios da qualidade de herdeiro.
 
-§ 1 o Não exprimem aceitação de herança os atos oficiosos, como o funeral do finado, os meramente conservatórios, ou os de administração e guarda provisória.
+§ 1 º Não exprimem aceitação de herança os atos oficiosos, como o funeral do finado, os meramente conservatórios, ou os de administração e guarda provisória.
 
-§ 2 o Não importa igualmente aceitação a cessão gratuita, pura e simples, da herança, aos demais co-herdeiros.
+§ 2 º Não importa igualmente aceitação a cessão gratuita, pura e simples, da herança, aos demais co-herdeiros.
 
 Art. 1.806. A renúncia da herança deve constar expressamente de instrumento público ou termo judicial.
 
@@ -8135,9 +8135,9 @@ Art. 1.807. O interessado em que o herdeiro declare se aceita, ou não, a heran�
 
 Art. 1.808. Não se pode aceitar ou renunciar a herança em parte, sob condição ou a termo.
 
-§ 1 o O herdeiro, a quem se testarem legados, pode aceitá-los, renunciando a herança; ou, aceitando-a, repudiá-los.
+§ 1 º O herdeiro, a quem se testarem legados, pode aceitá-los, renunciando a herança; ou, aceitando-a, repudiá-los.
 
-§ 2 o O herdeiro, chamado, na mesma sucessão, a mais de um quinhão hereditário, sob títulos sucessórios diversos, pode livremente deliberar quanto aos quinhões que aceita e aos que renuncia.
+§ 2 º O herdeiro, chamado, na mesma sucessão, a mais de um quinhão hereditário, sob títulos sucessórios diversos, pode livremente deliberar quanto aos quinhões que aceita e aos que renuncia.
 
 Art. 1.809. Falecendo o herdeiro antes de declarar se aceita a herança, o poder de aceitar passa-lhe aos herdeiros, a menos que se trate de vocação adstrita a uma condição suspensiva, ainda não verificada.
 
@@ -8151,9 +8151,9 @@ Art. 1.812. São irrevogáveis os atos de aceitação ou de renúncia da heranç
 
 Art. 1.813. Quando o herdeiro prejudicar os seus credores, renunciando à herança, poderão eles, com autorização do juiz, aceitá-la em nome do renunciante.
 
-§ 1 o A habilitação dos credores se fará no prazo de trinta dias seguintes ao conhecimento do fato.
+§ 1 º A habilitação dos credores se fará no prazo de trinta dias seguintes ao conhecimento do fato.
 
-§ 2 o Pagas as dívidas do renunciante, prevalece a renúncia quanto ao remanescente, que será devolvido aos demais herdeiros.
+§ 2 º Pagas as dívidas do renunciante, prevalece a renúncia quanto ao remanescente, que será devolvido aos demais herdeiros.
 
 CAPÍTULO V
 Dos Excluídos da Sucessão
@@ -8168,9 +8168,9 @@ III - que, por violência ou meios fraudulentos, inibirem ou obstarem o autor da
 
 Art. 1.815. A exclusão do herdeiro ou legatário, em qualquer desses casos de indignidade, será declarada por sentença.
 
-§ 1 o O direito de demandar a exclusão do herdeiro ou legatário extingue-se em quatro anos, contados da abertura da sucessão. (Redação dada pela Lei nº 13.532, de 2017)
+§ 1 º O direito de demandar a exclusão do herdeiro ou legatário extingue-se em quatro anos, contados da abertura da sucessão. (Redação dada pela Lei nº 13.532, de 2017)
 
-§ 2 o Na hipótese do inciso I do art. 1.814, o Ministério Público tem legitimidade para demandar a exclusão do herdeiro ou legatário. (Incluído pela Lei nº 13.532, de 2017)
+§ 2 º Na hipótese do inciso I do art. 1.814, o Ministério Público tem legitimidade para demandar a exclusão do herdeiro ou legatário. (Incluído pela Lei nº 13.532, de 2017)
 
 Art. 1.815-A. Em qualquer dos casos de indignidade previstos no art. 1.814, o trânsito em julgado da sentença penal condenatória acarretará a imediata exclusão do herdeiro ou legatário indigno, independentemente da sentença prevista no caput do art. 1.815 deste Código. (Incluído pela Lei nº 14.661, de 2023)
 
@@ -8248,9 +8248,9 @@ Art. 1.835. Na linha descendente, os filhos sucedem por cabeça, e os outros des
 
 Art. 1.836. Na falta de descendentes, são chamados à sucessão os ascendentes, em concorrência com o cônjuge sobrevivente.
 
-§ 1 o Na classe dos ascendentes, o grau mais próximo exclui o mais remoto, sem distinção de linhas.
+§ 1 º Na classe dos ascendentes, o grau mais próximo exclui o mais remoto, sem distinção de linhas.
 
-§ 2 o Havendo igualdade em grau e diversidade em linha, os ascendentes da linha paterna herdam a metade, cabendo a outra aos da linha materna.
+§ 2 º Havendo igualdade em grau e diversidade em linha, os ascendentes da linha paterna herdam a metade, cabendo a outra aos da linha materna.
 
 Art. 1.837. Concorrendo com ascendente em primeiro grau, ao cônjuge tocará um terço da herança; caber-lhe-á a metade desta se houver um só ascendente, ou se maior for aquele grau.
 
@@ -8266,11 +8266,11 @@ Art. 1.842. Não concorrendo à herança irmão bilateral, herdarão, em partes 
 
 Art. 1.843. Na falta de irmãos, herdarão os filhos destes e, não os havendo, os tios.
 
-§ 1 o Se concorrerem à herança somente filhos de irmãos falecidos, herdarão por cabeça.
+§ 1 º Se concorrerem à herança somente filhos de irmãos falecidos, herdarão por cabeça.
 
-§ 2 o Se concorrem filhos de irmãos bilaterais com filhos de irmãos unilaterais, cada um destes herdará a metade do que herdar cada um daqueles.
+§ 2 º Se concorrem filhos de irmãos bilaterais com filhos de irmãos unilaterais, cada um destes herdará a metade do que herdar cada um daqueles.
 
-§ 3 o Se todos forem filhos de irmãos bilaterais, ou todos de irmãos unilaterais, herdarão por igual.
+§ 3 º Se todos forem filhos de irmãos bilaterais, ou todos de irmãos unilaterais, herdarão por igual.
 
 Art. 1.844. Não sobrevivendo cônjuge, ou companheiro, nem parente algum sucessível, ou tendo eles renunciado a herança, esta se devolve ao Município ou ao Distrito Federal, se localizada nas respectivas circunscrições, ou à União, quando situada em território federal.
 
@@ -8285,9 +8285,9 @@ Art. 1.847. Calcula-se a legítima sobre o valor dos bens existentes na abertura
 
 Art. 1.848. Salvo se houver justa causa, declarada no testamento, não pode o testador estabelecer cláusula de inalienabilidade, impenhorabilidade, e de incomunicabilidade, sobre os bens da legítima.
 
-§ 1 o Não é permitido ao testador estabelecer a conversão dos bens da legítima em outros de espécie diversa.
+§ 1 º Não é permitido ao testador estabelecer a conversão dos bens da legítima em outros de espécie diversa.
 
-§ 2 o Mediante autorização judicial e havendo justa causa, podem ser alienados os bens gravados, convertendo-se o produto em outros bens, que ficarão sub-rogados nos ônus dos primeiros.
+§ 2 º Mediante autorização judicial e havendo justa causa, podem ser alienados os bens gravados, convertendo-se o produto em outros bens, que ficarão sub-rogados nos ônus dos primeiros.
 
 Art. 1.849. O herdeiro necessário, a quem o testador deixar a sua parte disponível, ou algum legado, não perderá o direito à legítima.
 
@@ -8316,9 +8316,9 @@ DO TESTAMENTO EM GERAL
 
 Art. 1.857. Toda pessoa capaz pode dispor, por testamento, da totalidade dos seus bens, ou de parte deles, para depois de sua morte.
 
-§ 1 o A legítima dos herdeiros necessários não poderá ser incluída no testamento.
+§ 1 º A legítima dos herdeiros necessários não poderá ser incluída no testamento.
 
-§ 2 o São válidas as disposições testamentárias de caráter não patrimonial, ainda que o testador somente a elas se tenha limitado.
+§ 2 º São válidas as disposições testamentárias de caráter não patrimonial, ainda que o testador somente a elas se tenha limitado.
 
 Art. 1.858. O testamento é ato personalíssimo, podendo ser mudado a qualquer tempo.
 
@@ -8404,9 +8404,9 @@ Do Testamento Particular
 
 Art. 1.876. O testamento particular pode ser escrito de próprio punho ou mediante processo mecânico.
 
-§ 1 o Se escrito de próprio punho, são requisitos essenciais à sua validade seja lido e assinado por quem o escreveu, na presença de pelo menos três testemunhas, que o devem subscrever.
+§ 1 º Se escrito de próprio punho, são requisitos essenciais à sua validade seja lido e assinado por quem o escreveu, na presença de pelo menos três testemunhas, que o devem subscrever.
 
-§ 2 o Se elaborado por processo mecânico, não pode conter rasuras ou espaços em branco, devendo ser assinado pelo testador, depois de o ter lido na presença de pelo menos três testemunhas, que o subscreverão.
+§ 2 º Se elaborado por processo mecânico, não pode conter rasuras ou espaços em branco, devendo ser assinado pelo testador, depois de o ter lido na presença de pelo menos três testemunhas, que o subscreverão.
 
 Art. 1.877. Morto o testador, publicar-se-á em juízo o testamento, com citação dos herdeiros legítimos.
 
@@ -8467,11 +8467,11 @@ Do Testamento Militar
 
 Art. 1.893. O testamento dos militares e demais pessoas a serviço das Forças Armadas em campanha, dentro do País ou fora dele, assim como em praça sitiada, ou que esteja de comunicações interrompidas, poderá fazer-se, não havendo tabelião ou seu substituto legal, ante duas, ou três testemunhas, se o testador não puder, ou não souber assinar, caso em que assinará por ele uma delas.
 
-§ 1 o Se o testador pertencer a corpo ou seção de corpo destacado, o testamento será escrito pelo respectivo comandante, ainda que de graduação ou posto inferior.
+§ 1 º Se o testador pertencer a corpo ou seção de corpo destacado, o testamento será escrito pelo respectivo comandante, ainda que de graduação ou posto inferior.
 
-§ 2 o Se o testador estiver em tratamento em hospital, o testamento será escrito pelo respectivo oficial de saúde, ou pelo diretor do estabelecimento.
+§ 2 º Se o testador estiver em tratamento em hospital, o testamento será escrito pelo respectivo oficial de saúde, ou pelo diretor do estabelecimento.
 
-§ 3 o Se o testador for o oficial mais graduado, o testamento será escrito por aquele que o substituir.
+§ 3 º Se o testador for o oficial mais graduado, o testamento será escrito por aquele que o substituir.
 
 Art. 1.894. Se o testador souber escrever, poderá fazer o testamento de seu punho, contanto que o date e assine por extenso, e o apresente aberto ou cerrado, na presença de duas testemunhas ao auditor, ou ao oficial de patente, que lhe faça as vezes neste mister.
 
@@ -8556,9 +8556,9 @@ Art. 1.917. O legado de coisa que deva encontrar-se em determinado lugar só ter
 
 Art. 1.918. O legado de crédito, ou de quitação de dívida, terá eficácia somente até a importância desta, ou daquele, ao tempo da morte do testador.
 
-§ 1 o Cumpre-se o legado, entregando o herdeiro ao legatário o título respectivo.
+§ 1 º Cumpre-se o legado, entregando o herdeiro ao legatário o título respectivo.
 
-§ 2 o Este legado não compreende as dívidas posteriores à data do testamento.
+§ 2 º Este legado não compreende as dívidas posteriores à data do testamento.
 
 Art. 1.919. Não o declarando expressamente o testador, não se reputará compensação da sua dívida o legado que ele faça ao credor.
 
@@ -8577,9 +8577,9 @@ Dos Efeitos do Legado e do seu Pagamento
 
 Art. 1.923. Desde a abertura da sucessão, pertence ao legatário a coisa certa, existente no acervo, salvo se o legado estiver sob condição suspensiva.
 
-§ 1 o Não se defere de imediato a posse da coisa, nem nela pode o legatário entrar por autoridade própria.
+§ 1 º Não se defere de imediato a posse da coisa, nem nela pode o legatário entrar por autoridade própria.
 
-§ 2 o O legado de coisa certa existente na herança transfere também ao legatário os frutos que produzir, desde a morte do testador, exceto se dependente de condição suspensiva, ou de termo inicial.
+§ 2 º O legado de coisa certa existente na herança transfere também ao legatário os frutos que produzir, desde a morte do testador, exceto se dependente de condição suspensiva, ou de termo inicial.
 
 Art. 1.924. O direito de pedir o legado não se exercerá, enquanto se litigue sobre a validade do testamento, e, nos legados condicionais, ou a prazo, enquanto esteja pendente a condição ou o prazo não se vença.
 
@@ -8732,15 +8732,15 @@ Art. 1.966. O remanescente pertencerá aos herdeiros legítimos, quando o testad
 
 Art. 1.967. As disposições que excederem a parte disponível reduzir-se-ão aos limites dela, de conformidade com o disposto nos parágrafos seguintes.
 
-§ 1 o Em se verificando excederem as disposições testamentárias a porção disponível, serão proporcionalmente reduzidas as quotas do herdeiro ou herdeiros instituídos, até onde baste, e, não bastando, também os legados, na proporção do seu valor.
+§ 1 º Em se verificando excederem as disposições testamentárias a porção disponível, serão proporcionalmente reduzidas as quotas do herdeiro ou herdeiros instituídos, até onde baste, e, não bastando, também os legados, na proporção do seu valor.
 
-§ 2 o Se o testador, prevenindo o caso, dispuser que se inteirem, de preferência, certos herdeiros e legatários, a redução far-se-á nos outros quinhões ou legados, observando-se a seu respeito a ordem estabelecida no parágrafo antecedente.
+§ 2 º Se o testador, prevenindo o caso, dispuser que se inteirem, de preferência, certos herdeiros e legatários, a redução far-se-á nos outros quinhões ou legados, observando-se a seu respeito a ordem estabelecida no parágrafo antecedente.
 
 Art. 1.968. Quando consistir em prédio divisível o legado sujeito a redução, far-se-á esta dividindo-o proporcionalmente.
 
-§ 1 o Se não for possível a divisão, e o excesso do legado montar a mais de um quarto do valor do prédio, o legatário deixará inteiro na herança o imóvel legado, ficando com o direito de pedir aos herdeiros o valor que couber na parte disponível; se o excesso não for de mais de um quarto, aos herdeiros fará tornar em dinheiro o legatário, que ficará com o prédio.
+§ 1 º Se não for possível a divisão, e o excesso do legado montar a mais de um quarto do valor do prédio, o legatário deixará inteiro na herança o imóvel legado, ficando com o direito de pedir aos herdeiros o valor que couber na parte disponível; se o excesso não for de mais de um quarto, aos herdeiros fará tornar em dinheiro o legatário, que ficará com o prédio.
 
-§ 2 o Se o legatário for ao mesmo tempo herdeiro necessário, poderá inteirar sua legítima no mesmo imóvel, de preferencia aos outros, sempre que ela e a parte subsistente do legado lhe absorverem o valor.
+§ 2 º Se o legatário for ao mesmo tempo herdeiro necessário, poderá inteirar sua legítima no mesmo imóvel, de preferencia aos outros, sempre que ela e a parte subsistente do legado lhe absorverem o valor.
 
 CAPÍTULO XII
 Da Revogação do Testamento
@@ -8831,9 +8831,9 @@ Do Pagamento das Dívidas
 
 Art. 1.997. A herança responde pelo pagamento das dívidas do falecido; mas, feita a partilha, só respondem os herdeiros, cada qual em proporção da parte que na herança lhe coube.
 
-§ 1 o Quando, antes da partilha, for requerido no inventário o pagamento de dívidas constantes de documentos, revestidos de formalidades legais, constituindo prova bastante da obrigação, e houver impugnação, que não se funde na alegação de pagamento, acompanhada de prova valiosa, o juiz mandará reservar, em poder do inventariante, bens suficientes para solução do débito, sobre os quais venha a recair oportunamente a execução.
+§ 1 º Quando, antes da partilha, for requerido no inventário o pagamento de dívidas constantes de documentos, revestidos de formalidades legais, constituindo prova bastante da obrigação, e houver impugnação, que não se funde na alegação de pagamento, acompanhada de prova valiosa, o juiz mandará reservar, em poder do inventariante, bens suficientes para solução do débito, sobre os quais venha a recair oportunamente a execução.
 
-§ 2 o No caso previsto no parágrafo antecedente, o credor será obrigado a iniciar a ação de cobrança no prazo de trinta dias, sob pena de se tornar de nenhum efeito a providência indicada.
+§ 2 º No caso previsto no parágrafo antecedente, o credor será obrigado a iniciar a ação de cobrança no prazo de trinta dias, sob pena de se tornar de nenhum efeito a providência indicada.
 
 Art. 1.998. As despesas funerárias, haja ou não herdeiros legítimos, sairão do monte da herança; mas as de sufrágios por alma do falecido só obrigarão a herança quando ordenadas em testamento ou codicilo.
 
@@ -8856,9 +8856,9 @@ Parágrafo único. Se, computados os valores das doações feitas em adiantament
 
 Art. 2.004. O valor de colação dos bens doados será aquele, certo ou estimativo, que lhes atribuir o ato de liberalidade.
 
-§ 1 o Se do ato de doação não constar valor certo, nem houver estimação feita naquela época, os bens serão conferidos na partilha pelo que então se calcular valessem ao tempo da liberalidade.
+§ 1 º Se do ato de doação não constar valor certo, nem houver estimação feita naquela época, os bens serão conferidos na partilha pelo que então se calcular valessem ao tempo da liberalidade.
 
-§ 2 o Só o valor dos bens doados entrará em colação; não assim o das benfeitorias acrescidas, as quais pertencerão ao herdeiro donatário, correndo também à conta deste os rendimentos ou lucros, assim como os danos e perdas que eles sofrerem.
+§ 2 º Só o valor dos bens doados entrará em colação; não assim o das benfeitorias acrescidas, as quais pertencerão ao herdeiro donatário, correndo também à conta deste os rendimentos ou lucros, assim como os danos e perdas que eles sofrerem.
 
 Art. 2.005. São dispensadas da colação as doações que o doador determinar saiam da parte disponível, contanto que não a excedam, computado o seu valor ao tempo da doação.
 
@@ -8868,13 +8868,13 @@ Art. 2.006. A dispensa da colação pode ser outorgada pelo doador em testamento
 
 Art. 2.007. São sujeitas à redução as doações em que se apurar excesso quanto ao que o doador poderia dispor, no momento da liberalidade.
 
-§ 1 o O excesso será apurado com base no valor que os bens doados tinham, no momento da liberalidade.
+§ 1 º O excesso será apurado com base no valor que os bens doados tinham, no momento da liberalidade.
 
-§ 2 o A redução da liberalidade far-se-á pela restituição ao monte do excesso assim apurado; a restituição será em espécie, ou, se não mais existir o bem em poder do donatário, em dinheiro, segundo o seu valor ao tempo da abertura da sucessão, observadas, no que forem aplicáveis, as regras deste Código sobre a redução das disposições testamentárias.
+§ 2 º A redução da liberalidade far-se-á pela restituição ao monte do excesso assim apurado; a restituição será em espécie, ou, se não mais existir o bem em poder do donatário, em dinheiro, segundo o seu valor ao tempo da abertura da sucessão, observadas, no que forem aplicáveis, as regras deste Código sobre a redução das disposições testamentárias.
 
-§ 3 o Sujeita-se a redução, nos termos do parágrafo antecedente, a parte da doação feita a herdeiros necessários que exceder a legítima e mais a quota disponível.
+§ 3 º Sujeita-se a redução, nos termos do parágrafo antecedente, a parte da doação feita a herdeiros necessários que exceder a legítima e mais a quota disponível.
 
-§ 4 o Sendo várias as doações a herdeiros necessários, feitas em diferentes datas, serão elas reduzidas a partir da última, até a eliminação do excesso.
+§ 4 º Sendo várias as doações a herdeiros necessários, feitas em diferentes datas, serão elas reduzidas a partir da última, até a eliminação do excesso.
 
 Art. 2.008. Aquele que renunciou a herança ou dela foi excluído, deve, não obstante, conferir as doações recebidas, para o fim de repor o que exceder o disponível.
 
@@ -8903,9 +8903,9 @@ Art. 2.018. É válida a partilha feita por ascendente, por ato entre vivos ou d
 
 Art. 2.019. Os bens insuscetíveis de divisão cômoda, que não couberem na meação do cônjuge sobrevivente ou no quinhão de um só herdeiro, serão vendidos judicialmente, partilhando-se o valor apurado, a não ser que haja acordo para serem adjudicados a todos.
 
-§ 1 o Não se fará a venda judicial se o cônjuge sobrevivente ou um ou mais herdeiros requererem lhes seja adjudicado o bem, repondo aos outros, em dinheiro, a diferença, após avaliação atualizada.
+§ 1 º Não se fará a venda judicial se o cônjuge sobrevivente ou um ou mais herdeiros requererem lhes seja adjudicado o bem, repondo aos outros, em dinheiro, a diferença, após avaliação atualizada.
 
-§ 2 o Se a adjudicação for requerida por mais de um herdeiro, observar-se-á o processo da licitação.
+§ 2 º Se a adjudicação for requerida por mais de um herdeiro, observar-se-á o processo da licitação.
 
 Art. 2.020. Os herdeiros em posse dos bens da herança, o cônjuge sobrevivente e o inventariante são obrigados a trazer ao acervo os frutos que perceberam, desde a abertura da sucessão; têm direito ao reembolso das despesas necessárias e úteis que fizeram, e respondem pelo dano a que, por dolo ou culpa, deram causa.
 
@@ -8936,9 +8936,9 @@ DAS Disposições Finais e Transitórias
 
 Art. 2.028. Serão os da lei anterior os prazos, quando reduzidos por este Código, e se, na data de sua entrada em vigor, já houver transcorrido mais da metade do tempo estabelecido na lei revogada.
 
-Art. 2.029. Até dois anos após a entrada em vigor deste Código, os prazos estabelecidos no parágrafo único do art. 1.238 e no parágrafo único do art. 1.242 serão acrescidos de dois anos, qualquer que seja o tempo transcorrido na vigência do anterior, Lei n o 3.071, de 1 o de janeiro de 1916.
+Art. 2.029. Até dois anos após a entrada em vigor deste Código, os prazos estabelecidos no parágrafo único do art. 1.238 e no parágrafo único do art. 1.242 serão acrescidos de dois anos, qualquer que seja o tempo transcorrido na vigência do anterior, Lei n º 3.071, de 1 º de janeiro de 1916.
 
-Art. 2.030. O acréscimo de que trata o artigo antecedente, será feito nos casos a que se refere o § 4 o do art. 1.228.
+Art. 2.030. O acréscimo de que trata o artigo antecedente, será feito nos casos a que se refere o § 4 º do art. 1.228.
 
 Art. 2.031. As associações, sociedades e fundações, constituídas na forma das leis anteriores, bem como os empresários, deverão se adaptar às disposições deste Código até 11 de janeiro de 2007. (Redação dada pela Lei nº 11.127, de 2005)
 
@@ -8958,33 +8958,33 @@ Art. 2.036. A locação de prédio urbano, que esteja sujeita à lei especial, p
 
 Art. 2.037. Salvo disposição em contrário, aplicam-se aos empresários e sociedades empresárias as disposições de lei não revogadas por este Código, referentes a comerciantes, ou a sociedades comerciais, bem como a atividades mercantis.
 
-Art. 2.038. Fica proibida a constituição de enfiteuses e subenfiteuses, subordinando-se as existentes, até sua extinção, às disposições do Código Civil anterior, Lei n o 3.071, de 1 o de janeiro de 1916, e leis posteriores.
+Art. 2.038. Fica proibida a constituição de enfiteuses e subenfiteuses, subordinando-se as existentes, até sua extinção, às disposições do Código Civil anterior, Lei n º 3.071, de 1 º de janeiro de 1916, e leis posteriores.
 
-§ 1 o Nos aforamentos a que se refere este artigo é defeso:
+§ 1 º Nos aforamentos a que se refere este artigo é defeso:
 
 I - cobrar laudêmio ou prestação análoga nas transmissões de bem aforado, sobre o valor das construções ou plantações;
 
 II - constituir subenfiteuse.
 
-§ 2 o A enfiteuse dos terrenos de marinha e acrescidos regula-se por lei especial.
+§ 2 º A enfiteuse dos terrenos de marinha e acrescidos regula-se por lei especial.
 
-Art. 2.039. O regime de bens nos casamentos celebrados na vigência do Código Civil anterior, Lei n o 3.071, de 1 o de janeiro de 1916, é o por ele estabelecido.
+Art. 2.039. O regime de bens nos casamentos celebrados na vigência do Código Civil anterior, Lei n º 3.071, de 1 º de janeiro de 1916, é o por ele estabelecido.
 
-Art. 2.040. A hipoteca legal dos bens do tutor ou curador, inscrita em conformidade com o inciso IV do art. 827 do Código Civil anterior, Lei n o 3.071, de 1 o de janeiro de 1916, poderá ser cancelada, obedecido o disposto no parágrafo único do art. 1.745 deste Código.
+Art. 2.040. A hipoteca legal dos bens do tutor ou curador, inscrita em conformidade com o inciso IV do art. 827 do Código Civil anterior, Lei n º 3.071, de 1 º de janeiro de 1916, poderá ser cancelada, obedecido o disposto no parágrafo único do art. 1.745 deste Código.
 
-Art. 2.041. As disposições deste Código relativas à ordem da vocação hereditária (arts. 1.829 a 1.844) não se aplicam à sucessão aberta antes de sua vigência, prevalecendo o disposto na lei anterior (Lei n o 3.071, de 1 o de janeiro de 1916).
+Art. 2.041. As disposições deste Código relativas à ordem da vocação hereditária (arts. 1.829 a 1.844) não se aplicam à sucessão aberta antes de sua vigência, prevalecendo o disposto na lei anterior (Lei n º 3.071, de 1 º de janeiro de 1916).
 
-Art. 2.042. Aplica-se o disposto no caput do art. 1.848, quando aberta a sucessão no prazo de um ano após a entrada em vigor deste Código, ainda que o testamento tenha sido feito na vigência do anterior, Lei n o 3.071, de 1 o de janeiro de 1916; se, no prazo, o testador não aditar o testamento para declarar a justa causa de cláusula aposta à legítima, não subsistirá a restrição.
+Art. 2.042. Aplica-se o disposto no caput do art. 1.848, quando aberta a sucessão no prazo de um ano após a entrada em vigor deste Código, ainda que o testamento tenha sido feito na vigência do anterior, Lei n º 3.071, de 1 º de janeiro de 1916; se, no prazo, o testador não aditar o testamento para declarar a justa causa de cláusula aposta à legítima, não subsistirá a restrição.
 
 Art. 2.043. Até que por outra forma se disciplinem, continuam em vigor as disposições de natureza processual, administrativa ou penal, constantes de leis cujos preceitos de natureza civil hajam sido incorporados a este Código.
 
 Art. 2.044. Este Código entrará em vigor 1 (um) ano após a sua publicação.
 
-Art. 2.045. Revogam-se a Lei n o 3.071, de 1 o de janeiro de 1916 - Código Civil e a Parte Primeira do Código Comercial, Lei n o 556, de 25 de junho de 1850.
+Art. 2.045. Revogam-se a Lei n º 3.071, de 1 º de janeiro de 1916 - Código Civil e a Parte Primeira do Código Comercial, Lei n º 556, de 25 de junho de 1850.
 
 Art. 2.046. Todas as remissões, em diplomas legislativos, aos Códigos referidos no artigo antecedente, consideram-se feitas às disposições correspondentes deste Código.
 
-Brasília, 10 de janeiro de 2002; 181 o da Independência e 114 o da República.
+Brasília, 10 de janeiro de 2002; 181 º da Independência e 114 º da República.
 
 FERNANDO HENRIQUE CARDOSO
 Aloysio Nunes Ferreira Filho

@@ -10,7 +10,7 @@ Presidência da República
 Casa Civil
 Subchefia para Assuntos Jurídicos
 
-LEI No 8.245, DE 18 DE OUTUBRO DE 1991.
+LEI Nº 8.245, DE 18 DE OUTUBRO DE 1991.
 
 Mensagem de veto
 
@@ -58,9 +58,9 @@ Parágrafo único. Ausente a vênia conjugal, o cônjuge não estará obrigado a
 
 ~~Art. 4º Durante o prazo estipulado para a duração do contrato, não poderá o locador reaver o imóvel alugado. O locatário, todavia, poderá devolvê - lo, pagando a multa pactuada, segundo a proporção prevista no art. 924 do Código Civil e, na sua falta, a que for judicialmente estipulada. ~~
 
-~~ Art. 4o Durante o prazo estipulado para a duração do contrato, não poderá o locador reaver o imóvel alugado. O locatário, todavia, poderá devolvê-lo, pagando a multa pactuada, proporcionalmente ao período de cumprimento do contrato, ou, na sua falta, a que for judicialmente estipulada. (Redação dada pela Lei nº 12.112, de 2009)~~
+~~ Art. 4º Durante o prazo estipulado para a duração do contrato, não poderá o locador reaver o imóvel alugado. O locatário, todavia, poderá devolvê-lo, pagando a multa pactuada, proporcionalmente ao período de cumprimento do contrato, ou, na sua falta, a que for judicialmente estipulada. (Redação dada pela Lei nº 12.112, de 2009)~~
 
-Art. 4o Durante o prazo estipulado para a duração do contrato, não poderá o locador reaver o imóvel alugado. Com exceção ao que estipula o § 2o do art. 54-A, o locatário, todavia, poderá devolvê-lo, pagando a multa pactuada, proporcional ao período de cumprimento do contrato, ou, na sua falta, a que for judicialmente estipulada. (Redação dada pela Lei nº 12.744, de 2012)
+Art. 4º Durante o prazo estipulado para a duração do contrato, não poderá o locador reaver o imóvel alugado. Com exceção ao que estipula o § 2º do art. 54-A, o locatário, todavia, poderá devolvê-lo, pagando a multa pactuada, proporcional ao período de cumprimento do contrato, ou, na sua falta, a que for judicialmente estipulada. (Redação dada pela Lei nº 12.744, de 2012)
 
 Parágrafo único. O locatário ficará dispensado da multa se a devolução do imóvel decorrer de transferência, pelo seu empregador, privado ou público, para prestar serviços em localidades diversas daquela do início do contrato, e se notificar, por escrito, o locador com prazo de, no mínimo, trinta dias de antecedência.
 
@@ -106,9 +106,9 @@ II - nas locações com finalidade não residencial, o espólio e, se for o caso
 
 Art. 12. Em casos de separação de fato, separação judicial, divórcio ou dissolução da união estável, a locação residencial prosseguirá automaticamente com o cônjuge ou companheiro que permanecer no imóvel. (Redação dada pela Lei nº 12.112, de 2009)
 
-§ 1o Nas hipóteses previstas neste artigo e no art. 11, a sub-rogação será comunicada por escrito ao locador e ao fiador, se esta for a modalidade de garantia locatícia. (Incluído pela Lei nº 12.112, de 2009)
+§ 1º Nas hipóteses previstas neste artigo e no art. 11, a sub-rogação será comunicada por escrito ao locador e ao fiador, se esta for a modalidade de garantia locatícia. (Incluído pela Lei nº 12.112, de 2009)
 
-§ 2o O fiador poderá exonerar-se das suas responsabilidades no prazo de 30 (trinta) dias contado do recebimento da comunicação oferecida pelo sub-rogado, ficando responsável pelos efeitos da fiança durante 120 (cento e vinte) dias após a notificação ao locador. (Incluído pela Lei nº 12.112, de 2009)
+§ 2º O fiador poderá exonerar-se das suas responsabilidades no prazo de 30 (trinta) dias contado do recebimento da comunicação oferecida pelo sub-rogado, ficando responsável pelos efeitos da fiança durante 120 (cento e vinte) dias após a notificação ao locador. (Incluído pela Lei nº 12.112, de 2009)
 
 Art. 13. A cessão da locação, a sublocação e o empréstimo do imóvel, total ou parcialmente, dependem do consentimento prévio e escrito do locador.
 
@@ -116,7 +116,7 @@ Art. 13. A cessão da locação, a sublocação e o empréstimo do imóvel, tota
 
 § 2º Desde que notificado por escrito pelo locatário, de ocorrência de uma das hipóteses deste artigo, o locador terá o prazo de trinta dias para manifestar formalmente a sua oposição.
 
-§ 3o (VETADO) (Incluído pela Lei nº 12.112, de 2009)
+§ 3º (VETADO) (Incluído pela Lei nº 12.112, de 2009)
 
 SEÇÃO II
 
@@ -274,9 +274,9 @@ Art. 31. Em se tratando de alienação de mais de uma unidade imobiliária, o di
 
 Art. 32. O direito de preferência não alcança os casos de perda da propriedade ou venda por decisão judicial, permuta, doação, integralização de capital, cisão, fusão e incorporação.
 
-~~ Parágrafo único. Nos contratos firmados a partir de 1o de outubro de 2001, o direito de preferência de que trata este artigo não alcançará também os casos de constituição da propriedade fiduciária e de perda da propriedade ou venda por quaisquer formas de realização de garantia, inclusive mediante leilão extrajudicial, devendo essa condição constar expressamente em cláusula contratual específica, destacando-se das demais por sua apresentação gráfica. (Incluído pela Medida Provisória nº 2.223, de 2001)~~
+~~ Parágrafo único. Nos contratos firmados a partir de 1º de outubro de 2001, o direito de preferência de que trata este artigo não alcançará também os casos de constituição da propriedade fiduciária e de perda da propriedade ou venda por quaisquer formas de realização de garantia, inclusive mediante leilão extrajudicial, devendo essa condição constar expressamente em cláusula contratual específica, destacando-se das demais por sua apresentação gráfica. (Incluído pela Medida Provisória nº 2.223, de 2001)~~
 
-Parágrafo único. Nos contratos firmados a partir de 1o de outubro de 2001, o direito de preferência de que trata este artigo não alcançará também os casos de constituição da propriedade fiduciária e de perda da propriedade ou venda por quaisquer formas de realização de garantia, inclusive mediante leilão extrajudicial, devendo essa condição constar expressamente em cláusula contratual específica, destacando-se das demais por sua apresentação gráfica. (Incluído pela Lei nº 10.931, de 2004)
+Parágrafo único. Nos contratos firmados a partir de 1º de outubro de 2001, o direito de preferência de que trata este artigo não alcançará também os casos de constituição da propriedade fiduciária e de perda da propriedade ou venda por quaisquer formas de realização de garantia, inclusive mediante leilão extrajudicial, devendo essa condição constar expressamente em cláusula contratual específica, destacando-se das demais por sua apresentação gráfica. (Incluído pela Lei nº 10.931, de 2004)
 
 Art. 33. O locatário preterido no seu direito de preferência poderá reclamar do alienante as perdas e danos ou, depositando o preço e demais despesas do ato de transferência, haver para si o imóvel locado, se o requerer no prazo de seis meses, a contar do registro do ato no cartório de imóveis, desde que o contrato de locação esteja averbado pelo menos trinta dias antes da alienação junto à matrícula do imóvel.
 
@@ -482,11 +482,11 @@ b) as despesas com obras ou substituições de equipamentos, que impliquem modif
 
 Art. 54-A. Na locação não residencial de imóvel urbano na qual o locador procede à prévia aquisição, construção ou substancial reforma, por si mesmo ou por terceiros, do imóvel então especificado pelo pretendente à locação, a fim de que seja a este locado por prazo determinado, prevalecerão as condições livremente pactuadas no contrato respectivo e as disposições procedimentais previstas nesta Lei. (Incluído pela Lei nº 12.744, de 2012)
 
-§ 1o Poderá ser convencionada a renúncia ao direito de revisão do valor dos aluguéis durante o prazo de vigência do contrato de locação. (Incluído pela Lei nº 12.744, de 2012)
+§ 1º Poderá ser convencionada a renúncia ao direito de revisão do valor dos aluguéis durante o prazo de vigência do contrato de locação. (Incluído pela Lei nº 12.744, de 2012)
 
-§ 2o Em caso de denúncia antecipada do vínculo locatício pelo locatário, compromete-se este a cumprir a multa convencionada, que não excederá, porém, a soma dos valores dos aluguéis a receber até o termo final da locação. (Incluído pela Lei nº 12.744, de 2012)
+§ 2º Em caso de denúncia antecipada do vínculo locatício pelo locatário, compromete-se este a cumprir a multa convencionada, que não excederá, porém, a soma dos valores dos aluguéis a receber até o termo final da locação. (Incluído pela Lei nº 12.744, de 2012)
 
-§ 3o (VETADO). (Incluído pela Lei nº 12.744, de 2012)
+§ 3º (VETADO). (Incluído pela Lei nº 12.744, de 2012)
 
 Art. 55. Considera - se locação não residencial quando o locatário for pessoa jurídica e o imóvel, destinar - se ao uso de seus titulares, diretores, sócios, gerentes, executivos ou empregados.
 
@@ -534,7 +534,7 @@ IV - a morte do locatário sem deixar sucessor legítimo na locação, de acordo
 
 V - a permanência do sublocatário no imóvel, extinta a locação, celebrada com o locatário.
 
-VI – o disposto no inciso IV do art. 9o, havendo a necessidade de se produzir reparações urgentes no imóvel, determinadas pelo poder público, que não possam ser normalmente executadas com a permanência do locatário, ou, podendo, ele se recuse a consenti-las; (Incluído pela Lei nº 12.112, de 2009)
+VI – o disposto no inciso IV do art. 9º, havendo a necessidade de se produzir reparações urgentes no imóvel, determinadas pelo poder público, que não possam ser normalmente executadas com a permanência do locatário, ou, podendo, ele se recuse a consenti-las; (Incluído pela Lei nº 12.112, de 2009)
 
 VII – o término do prazo notificatório previsto no parágrafo único do art. 40, sem apresentação de nova garantia apta a manter a segurança inaugural do contrato; (Incluído pela Lei nº 12.112, de 2009)
 
@@ -544,7 +544,7 @@ IX – a falta de pagamento de aluguel e acessórios da locação no vencimento,
 
 § 2º Qualquer que seja o fundamento da ação dar - se - á ciência do pedido aos sublocatários, que poderão intervir no processo como assistentes.
 
-§ 3o No caso do inciso IX do § 1o deste artigo, poderá o locatário evitar a rescisão da locação e elidir a liminar de desocupação se, dentro dos 15 (quinze) dias concedidos para a desocupação do imóvel e independentemente de cálculo, efetuar depósito judicial que contemple a totalidade dos valores devidos, na forma prevista no inciso II do art. 62. (Incluído pela Lei nº 12.112, de 2009)
+§ 3º No caso do inciso IX do § 1º deste artigo, poderá o locatário evitar a rescisão da locação e elidir a liminar de desocupação se, dentro dos 15 (quinze) dias concedidos para a desocupação do imóvel e independentemente de cálculo, efetuar depósito judicial que contemple a totalidade dos valores devidos, na forma prevista no inciso II do art. 62. (Incluído pela Lei nº 12.112, de 2009)
 
 Art. 60. Nas ações de despejo fundadas no inciso IV do art. 9º, inciso IV do art. 47 e inciso II do art. 53, a petição inicial deverá ser instruída com prova da propriedade do imóvel ou do compromisso registrado.
 
@@ -596,7 +596,7 @@ a) entre a citação e a sentença de primeira instância houverem decorrido mai
 
 ~~ b) o despejo houver sido decretado com fundamento nos incisos II e III do art. 9° ou no § 2° do art. 46. ~~
 
-b) o despejo houver sido decretado com fundamento no art. 9o ou no § 2o do art. 46. (Redação dada pela Lei nº 12.112, de 2009)
+b) o despejo houver sido decretado com fundamento no art. 9º ou no § 2º do art. 46. (Redação dada pela Lei nº 12.112, de 2009)
 
 § 2° Tratando-se de estabelecimento de ensino autorizado e fiscalizado pelo Poder Público, respeitado o prazo mínimo de seis meses e o máximo de um ano, o juiz disporá de modo que a desocupação coincida com o período de férias escolares.
 
@@ -608,7 +608,7 @@ b) o despejo houver sido decretado com fundamento no art. 9o ou no § 2o do art.
 
 ~~ Art. 64. Salvo nas hipóteses das ações fundadas nos incisos I, II e IV do art. 9°, a execução provisória do despejo dependerá de caução não inferior a doze meses e nem superior a dezoito meses do aluguel, atualizado até a data do depósito da caução. ~~
 
-Art. 64. Salvo nas hipóteses das ações fundadas no art. 9o, a execução provisória do despejo dependerá de caução não inferior a 6 (seis) meses nem superior a 12 (doze) meses do aluguel, atualizado até a data da prestação da caução. (Redação dada pela Lei nº 12.112, de 2009)
+Art. 64. Salvo nas hipóteses das ações fundadas no art. 9º, a execução provisória do despejo dependerá de caução não inferior a 6 (seis) meses nem superior a 12 (doze) meses do aluguel, atualizado até a data da prestação da caução. (Redação dada pela Lei nº 12.112, de 2009)
 
 § 1° A caução poderá ser real ou fidejussória e será prestada nos autos da execução provisória.
 
@@ -742,11 +742,11 @@ Art. 73. Renovada a locação, as diferenças dos aluguéis vencidos serão exec
 
 Art. 74. Não sendo renovada a locação, o juiz determinará a expedição de mandado de despejo, que conterá o prazo de 30 (trinta) dias para a desocupação voluntária, se houver pedido na contestação. (Redação dada pela Lei nº 12.112, de 2009)
 
-§ 1o (VETADO) (Incluído dada pela Lei nº 12.112, de 2009)
+§ 1º (VETADO) (Incluído dada pela Lei nº 12.112, de 2009)
 
-§ 2o (VETADO) (Incluído dada pela Lei nº 12.112, de 2009)
+§ 2º (VETADO) (Incluído dada pela Lei nº 12.112, de 2009)
 
-§ 3o (VETADO) (Incluído dada pela Lei nº 12.112, de 2009)
+§ 3º (VETADO) (Incluído dada pela Lei nº 12.112, de 2009)
 
 Art. 75. Na hipótese do inciso III do art. 72, a sentença fixará desde logo a indenização devida ao locatário em conseqüência da não prorrogação da locação, solidariamente devida pelo locador e o proponente.
 

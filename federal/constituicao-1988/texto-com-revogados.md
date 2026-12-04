@@ -1070,9 +1070,9 @@ V - 4% (quatro por cento) para Municípios com população entre 3.000.001 (trê
 
 VI - 3,5% (três inteiros e cinco décimos por cento) para Municípios com população acima de 8.000.001 (oito milhões e um) habitantes. (Incluído pela Emenda Constituição Constitucional nº 58, de 2009)
 
-§ 1o A Câmara Municipal não gastará mais de setenta por cento de sua receita com folha de pagamento, incluído o gasto com o subsídio de seus Vereadores. (Incluído pela Emenda Constitucional nº 25, de 2000)
+§ 1º A Câmara Municipal não gastará mais de setenta por cento de sua receita com folha de pagamento, incluído o gasto com o subsídio de seus Vereadores. (Incluído pela Emenda Constitucional nº 25, de 2000)
 
-§ 2o Constitui crime de responsabilidade do Prefeito Municipal: (Incluído pela Emenda Constitucional nº 25, de 2000)
+§ 2º Constitui crime de responsabilidade do Prefeito Municipal: (Incluído pela Emenda Constitucional nº 25, de 2000)
 
 I - efetuar repasse que supere os limites definidos neste artigo; (Incluído pela Emenda Constitucional nº 25, de 2000)
 
@@ -1080,7 +1080,7 @@ II - não enviar o repasse até o dia vinte de cada mês; ou (Incluído pela Eme
 
 III - enviá-lo a menor em relação à proporção fixada na Lei Orçamentária. (Incluído pela Emenda Constitucional nº 25, de 2000)
 
-§ 3o Constitui crime de responsabilidade do Presidente da Câmara Municipal o desrespeito ao § 1o deste artigo. (Incluído pela Emenda Constitucional nº 25, de 2000)
+§ 3º Constitui crime de responsabilidade do Presidente da Câmara Municipal o desrespeito ao § 1º deste artigo. (Incluído pela Emenda Constitucional nº 25, de 2000)
 
 Art. 30. Compete aos Municípios:
 

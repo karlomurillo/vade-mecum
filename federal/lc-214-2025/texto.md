@@ -3808,7 +3808,7 @@ XXIV - sociedades seguradoras;
 
 XXV - resseguradores, incluídos resseguradores locais, resseguradores admitidos e resseguradores eventuais;
 
-XXVI - entidades abertas de previdência complementar e fechadas que não atendam aos requisitos mencionados no art. 26, § 9o, desta Lei Complementar;
+XXVI - entidades abertas de previdência complementar e fechadas que não atendam aos requisitos mencionados no art. 26, § 9º, desta Lei Complementar;
 
 XXVII - sociedades de capitalização;
 
@@ -3850,7 +3850,7 @@ Art. 184. Os serviços que, por disposição regulatória, somente possam ser pr
 
 § 2º Os serviços de manutenção e encerramento de conta de pagamento pré-paga e pós-paga prestados por instituições de pagamento e remunerados por tarifa e comissão também ficam sujeitos às normas gerais de incidência do IBS e da CBS previstas no Título I deste Livro.
 
-§ 3o Também ficam sujeitos às normas gerais de incidência do IBS e da CBS previstas no Título I deste Livro e, se for o caso, aos regimes diferenciados de que trata o Título IV deste Livro e não se sujeitam ao disposto no regime específico deste Capítulo, os demais serviços que forem prestados pelos fornecedores de que trata o art. 183 e não forem definidos como serviços financeiros no art. 182 desta Lei Complementar.
+§ 3º Também ficam sujeitos às normas gerais de incidência do IBS e da CBS previstas no Título I deste Livro e, se for o caso, aos regimes diferenciados de que trata o Título IV deste Livro e não se sujeitam ao disposto no regime específico deste Capítulo, os demais serviços que forem prestados pelos fornecedores de que trata o art. 183 e não forem definidos como serviços financeiros no art. 182 desta Lei Complementar.
 
 Seção II
 
@@ -3896,13 +3896,13 @@ V - perdas incorridas no recebimento de créditos decorrentes das atividades das
 
 VI - despesas com assessores de investimento, consultores de valores mobiliários e correspondentes registrados no Banco Central do Brasil, relativas às operações de que tratam os incisos I a III do caput do art. 182 desta Lei Complementar, desde que esses serviços não tenham sido prestados por empregados ou administradores da empresa.
 
-§ 1o O conceito de receitas das operações:
+§ 1º O conceito de receitas das operações:
 
 I - não inclui o valor do principal, caso se trate de operações de crédito;
 
 II - corresponde à diferença entre o valor de alienação do ativo e o seu custo de aquisição, caso se trate de alienação de títulos e valores mobiliários.
 
-§ 2o As despesas financeiras com captação de recursos não incluem o pagamento do principal.
+§ 2º As despesas financeiras com captação de recursos não incluem o pagamento do principal.
 
 § 3º Na hipótese de estorno por qualquer razão, em contrapartida à conta de patrimônio líquido a que se refere o inciso IV do caput deste artigo, os valores anteriormente deduzidos deverão ser adicionados na base de cálculo.
 
@@ -3934,9 +3934,9 @@ II - despesas da securitização, consistindo na emissão, distribuição, cust�
 
 § 4º O Conselho Monetário Nacional e o Banco Central do Brasil, observadas as respectivas competências, regulamentarão as regras de enquadramento e desenquadramento dos requisitos previstos neste artigo.
 
-§ 5o Aplica-se o disposto neste artigo ao Fundo de Investimento em Direitos Creditórios (FIDC) que liquide antecipadamente recebíveis comerciais por meio de desconto de duplicatas, notas promissórias, cheques e outros títulos mercantis, conforme definidos em regulamentação a ser expedida pelo Conselho Monetário Nacional, caso não seja classificado como entidade de investimento, de acordo com o disposto no art. 23 da Lei nº 14.754, de 12 de dezembro de 2023, e em sua regulamentação.
+§ 5º Aplica-se o disposto neste artigo ao Fundo de Investimento em Direitos Creditórios (FIDC) que liquide antecipadamente recebíveis comerciais por meio de desconto de duplicatas, notas promissórias, cheques e outros títulos mercantis, conforme definidos em regulamentação a ser expedida pelo Conselho Monetário Nacional, caso não seja classificado como entidade de investimento, de acordo com o disposto no art. 23 da Lei nº 14.754, de 12 de dezembro de 2023, e em sua regulamentação.
 
-§ 6o Não ficam sujeitos à incidência do IBS e da CBS os cotistas dos fundos a que se refere o § 5º deste artigo.
+§ 6º Não ficam sujeitos à incidência do IBS e da CBS os cotistas dos fundos a que se refere o § 5º deste artigo.
 
 Art. 194. Os contribuintes no regime regular que não estejam sujeitos ao regime específico desta Seção e sejam tomadores de operações de crédito de que trata o inciso I do caput do art. 182 desta Lei Complementar poderão apropriar créditos do IBS e da CBS pela mesma alíquota devida sobre essas operações de crédito, aplicada sobre as despesas financeiras relativas a essas operações efetivamente pagas, pelo regime de caixa e calculadas a partir das seguintes deduções sobre o valor de cada parcela, após a data de seu o pagamento:
 
@@ -4344,7 +4344,7 @@ Art. 229. Os serviços de ativos virtuais de que trata o inciso XVI do caput do 
 
 § 1º Os ativos virtuais de que trata o caput deste artigo são as representações digitais de valor que podem ser negociadas ou transferidas por meios eletrônicos e utilizadas para realização de pagamentos ou com propósito de investimento, nos termos da Lei nº 14.478, de 21 de dezembro de 2022, não incluindo as representações digitais consideradas como valores mobiliários, que ficam sujeitas ao disposto na Seção III deste Capítulo.
 
-§ 2o As aquisições de bens e de serviços com ativos virtuais ficam sujeitas às regras previstas nas normas gerais de incidência de que trata o Título I deste Livro ou ao respectivo regime diferenciado ou específico aplicável ao bem ou serviço adquirido, nos termos desta Lei Complementar.
+§ 2º As aquisições de bens e de serviços com ativos virtuais ficam sujeitas às regras previstas nas normas gerais de incidência de que trata o Título I deste Livro ou ao respectivo regime diferenciado ou específico aplicável ao bem ou serviço adquirido, nos termos desta Lei Complementar.
 
 Art. 230. O contribuinte no regime regular que adquirir serviços de ativos virtuais poderá apropriar créditos do IBS e da CBS, com base nos valores pagos pelo fornecedor.
 
@@ -4384,7 +4384,7 @@ b) reverter o efeito das deduções da base de cálculo permitidas para esses se
 
 II - nas demais operações sujeitas ao regime específico de serviços financeiros, deverá fazer o mesmo cálculo previsto no inciso I deste parágrafo, consideradas as receitas de operação de cada natureza, conforme o disposto neste Capítulo, e, quando aplicável, a permissão de dedução de despesas da base de cálculo das respectivas operações.
 
-§ 2º Não são considerados exportados os serviços financeiros prestados a entidades no exterior que sejam filiais, controladas ou investidas, preponderantemente, por residentes ou domiciliados no País que não sejam contribuintes do IBS e da CBS no regime regular, individualmente ou em conjunto com partes relacionadas, conforme definidas no §§ 2º a 6o do art. 5º desta Lei Complementar.
+§ 2º Não são considerados exportados os serviços financeiros prestados a entidades no exterior que sejam filiais, controladas ou investidas, preponderantemente, por residentes ou domiciliados no País que não sejam contribuintes do IBS e da CBS no regime regular, individualmente ou em conjunto com partes relacionadas, conforme definidas no §§ 2º a 6º do art. 5º desta Lei Complementar.
 
 § 3º No caso de operações realizadas nos mercados financeiro e de capitais nos termos da regulamentação do Conselho Monetário Nacional, o disposto no § 2º deste artigo aplicar-se-á exclusivamente nos casos em que a informação sobre a entidade no exterior ser controlada ou investida, preponderantemente, por residentes ou domiciliados no País, seja indicada, pelo representante legal de tal entidade no exterior, no cadastro a que se refere o art. 59 desta Lei Complementar, conforme previsto no regulamento.
 
@@ -10480,7 +10480,7 @@ V - a partir de 1º de janeiro de 2033, em relação aos arts. 518 e 543; e
 
 VI - a partir de 1º de janeiro de 2026, em relação aos demais dispositivos.
 
-Brasília, 16 de janeiro de 2025; 204o da Independência e 137o da República.
+Brasília, 16 de janeiro de 2025; 204º da Independência e 137º da República.
 
 LUIZ INÁCIO LULA DA SILVA
 
@@ -16884,7 +16884,7 @@ De 180.000,01 a 360.000,00
 
 4.500,00
 
-3a Faixa
+3ª Faixa
 
 De 360.000,01 a 720.000,00
 
