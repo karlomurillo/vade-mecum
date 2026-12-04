@@ -32,7 +32,7 @@ SEÇÃO I
 
 Da locação em geral
 
-Art. 1º A locação de imóvel urbano regula - se pelo disposto nesta lei:
+Art. 1º A locação de imóvel urbano regula-se pelo disposto nesta lei:
 
 Parágrafo único. Continuam regulados pelo Código Civil e pelas leis especiais:
 
@@ -44,13 +44,13 @@ a) as locações:
 
 3. de espaços destinados à publicidade;
 
-4. em apart- hotéis, hotéis - residência ou equiparados, assim considerados aqueles que prestam serviços regulares a seus usuários e como tais sejam autorizados a funcionar;
+4. em apart- hotéis, hotéis-residência ou equiparados, assim considerados aqueles que prestam serviços regulares a seus usuários e como tais sejam autorizados a funcionar;
 
 b) o arrendamento mercantil, em qualquer de suas modalidades.
 
-Art. 2º Havendo mais de um locador ou mais de um locatário, entende - se que são solidários se o contrário não se estipulou.
+Art. 2º Havendo mais de um locador ou mais de um locatário, entende-se que são solidários se o contrário não se estipulou.
 
-Parágrafo único. Os ocupantes de habitações coletivas multifamiliares presumem - se locatários ou sublocatários.
+Parágrafo único. Os ocupantes de habitações coletivas multifamiliares presumem-se locatários ou sublocatários.
 
 Art. 3º O contrato de locação pode ser ajustado por qualquer prazo, dependendo de vênia conjugal, se igual ou superior a dez anos.
 
@@ -70,13 +70,13 @@ Parágrafo único. Na ausência do aviso, o locador poderá exigir quantia corre
 
 Art. 7º Nos casos de extinção de usufruto ou de fideicomisso, a locação celebrada pelo usufrutuário ou fiduciário poderá ser denunciada, com o prazo de trinta dias para a desocupação, salvo se tiver havido aquiescência escrita do nuproprietário ou do fideicomissário, ou se a propriedade estiver consolidada em mãos do usufrutuário ou do fiduciário.
 
-Parágrafo único. A denúncia deverá ser exercitada no prazo de noventa dias contados da extinção do fideicomisso ou da averbação da extinção do usufruto, presumindo - se, após esse prazo, a concordância na manutenção da locação.
+Parágrafo único. A denúncia deverá ser exercitada no prazo de noventa dias contados da extinção do fideicomisso ou da averbação da extinção do usufruto, presumindo-se, após esse prazo, a concordância na manutenção da locação.
 
 Art. 8º Se o imóvel for alienado durante a locação, o adquirente poderá denunciar o contrato, com o prazo de noventa dias para a desocupação, salvo se a locação for por tempo determinado e o contrato contiver cláusula de vigência em caso de alienação e estiver averbado junto à matrícula do imóvel.
 
 § 1º Idêntico direito terá o promissário comprador e o promissário cessionário, em caráter irrevogável, com imissão na posse do imóvel e título registrado junto à matrícula do mesmo.
 
-§ 2º A denúncia deverá ser exercitada no prazo de noventa dias contados do registro da venda ou do compromisso, presumindo - se, após esse prazo, a concordância na manutenção da locação.
+§ 2º A denúncia deverá ser exercitada no prazo de noventa dias contados do registro da venda ou do compromisso, presumindo-se, após esse prazo, a concordância na manutenção da locação.
 
 Art. 9º A locação também poderá ser desfeita:
 
@@ -86,11 +86,11 @@ II - em decorrência da prática de infração legal ou contratual;
 
 III - em decorrência da falta de pagamento do aluguel e demais encargos;
 
-IV - para a realização de reparações urgentes determinadas pelo Poder Público, que não possam ser normalmente executadas com a permanência do locatário no imóvel ou, podendo, ele se recuse a consenti - las.
+IV - para a realização de reparações urgentes determinadas pelo Poder Público, que não possam ser normalmente executadas com a permanência do locatário no imóvel ou, podendo, ele se recuse a consenti-las.
 
-Art. 10. Morrendo o locador, a locação transmite - se aos herdeiros.
+Art. 10. Morrendo o locador, a locação transmite-se aos herdeiros.
 
-Art. 11. Morrendo o locatário, ficarão sub - rogados nos seus direitos e obrigações:
+Art. 11. Morrendo o locatário, ficarão sub-rogados nos seus direitos e obrigações:
 
 I - nas locações com finalidade residencial, o cônjuge sobrevivente ou o companheiro e, sucessivamente, os herdeiros necessários e as pessoas que viviam na dependência econômica do de cujus , desde que residentes no imóvel;
 
@@ -114,9 +114,9 @@ SEÇÃO II
 
 Das sublocações
 
-Art. 14. Aplicam - se às sublocações, no que couber, as disposições relativas às locações.
+Art. 14. Aplicam-se às sublocações, no que couber, as disposições relativas às locações.
 
-Art. 15. Rescindida ou finda a locação, qualquer que seja sua causa, resolvem - se as sublocações, assegurado o direito de indenização do sublocatário contra o sublocador.
+Art. 15. Rescindida ou finda a locação, qualquer que seja sua causa, resolvem-se as sublocações, assegurado o direito de indenização do sublocatário contra o sublocador.
 
 Art. 16. O sublocatário responde subsidiariamente ao locador pela importância que dever ao sublocador, quando este for demandado e, ainda, pelos aluguéis que se vencerem durante a lide.
 
@@ -130,7 +130,7 @@ Parágrafo único. Nas locações residenciais serão observadas os critérios d
 
 Art. 18. É lícito às partes fixar, de comum acordo, novo valor para o aluguel, bem como inserir ou modificar cláusula de reajuste.
 
-Art. 19. Não havendo acordo, o locador ou locatário, após três anos de vigência do contrato ou do acordo anteriormente realizado, poderão pedir revisão judicial do aluguel, a fim de ajustá - lo ao preço de mercado.
+Art. 19. Não havendo acordo, o locador ou locatário, após três anos de vigência do contrato ou do acordo anteriormente realizado, poderão pedir revisão judicial do aluguel, a fim de ajustá-lo ao preço de mercado.
 
 Art. 20. Salvo as hipóteses do art. 42 e da locação para temporada, o locador não poderá exigir o pagamento antecipado do aluguel.
 
@@ -184,7 +184,7 @@ Art. 23. O locatário é obrigado a:
 
 I - pagar pontualmente o aluguel e os encargos da locação, legal ou contratualmente exigíveis, no prazo estipulado ou, em sua falta, até o sexto dia útil do mês seguinte ao vencido, no imóvel locado, quando outro local não tiver sido indicado no contrato;
 
-II - servir - se do imóvel para o uso convencionado ou presumido, compatível com a natureza deste e com o fim a que se destina, devendo tratá - lo com o mesmo cuidado como se fosse seu;
+II - servir-se do imóvel para o uso convencionado ou presumido, compatível com a natureza deste e com o fim a que se destina, devendo tratá-lo com o mesmo cuidado como se fosse seu;
 
 III - restituir o imóvel, finda a locação, no estado em que o recebeu, salvo as deteriorações decorrentes do seu uso normal;
 
@@ -240,9 +240,9 @@ Art. 24. Nos imóveis utilizados como habitação coletiva multifamiliar, os loc
 
 Art. 25. Atribuída ao locatário a responsabilidade pelo pagamento dos tributos, encargos e despesas ordinárias de condomínio, o locador poderá cobrar tais verbas juntamente com o aluguel do mês a que se refiram.
 
-Parágrafo único. Se o locador antecipar os pagamentos, a ele pertencerão as vantagens daí advindas, salvo se o locatário reembolsá - lo integralmente.
+Parágrafo único. Se o locador antecipar os pagamentos, a ele pertencerão as vantagens daí advindas, salvo se o locatário reembolsá-lo integralmente.
 
-Art. 26. Necessitando o imóvel de reparos urgentes, cuja realização incumba ao locador, o locatário é obrigado a consenti - los.
+Art. 26. Necessitando o imóvel de reparos urgentes, cuja realização incumba ao locador, o locatário é obrigado a consenti-los.
 
 Parágrafo único. Se os reparos durarem mais de dez dias, o locatário terá direito ao abatimento do aluguel, proporcional ao período excedente; se mais de trinta dias, poderá resilir o contrato.
 
@@ -250,7 +250,7 @@ SEÇÃO V
 
 Do direito de preferência
 
-Art. 27. No caso de venda, promessa de venda, cessão ou promessa de cessão de direitos ou dação em pagamento, o locatário tem preferência para adquirir o imóvel locado, em igualdade de condições com terceiros, devendo o locador dar - lhe conhecimento do negócio mediante notificação judicial, extrajudicial ou outro meio de ciência inequívoca.
+Art. 27. No caso de venda, promessa de venda, cessão ou promessa de cessão de direitos ou dação em pagamento, o locatário tem preferência para adquirir o imóvel locado, em igualdade de condições com terceiros, devendo o locador dar-lhe conhecimento do negócio mediante notificação judicial, extrajudicial ou outro meio de ciência inequívoca.
 
 Parágrafo único. A comunicação deverá conter todas as condições do negócio e, em especial, o preço, a forma de pagamento, a existência de ônus reais, bem como o local e horário em que pode ser examinada a documentação pertinente.
 
@@ -270,7 +270,7 @@ Parágrafo único. Nos contratos firmados a partir de 1º de outubro de 2001, o 
 
 Art. 33. O locatário preterido no seu direito de preferência poderá reclamar do alienante as perdas e danos ou, depositando o preço e demais despesas do ato de transferência, haver para si o imóvel locado, se o requerer no prazo de seis meses, a contar do registro do ato no cartório de imóveis, desde que o contrato de locação esteja averbado pelo menos trinta dias antes da alienação junto à matrícula do imóvel.
 
-Parágrafo único. A averbação far - se - á à vista de qualquer das vias do contrato de locação desde que subscrito também por duas testemunhas.
+Parágrafo único. A averbação far-se-á à vista de qualquer das vias do contrato de locação desde que subscrito também por duas testemunhas.
 
 Art. 34. Havendo condomínio no imóvel, a preferência do condômino terá prioridade sobre a do locatário.
 
@@ -350,9 +350,9 @@ III - cobrar antecipadamente o aluguel, salvo a hipótese do art. 42 e da locaç
 
 Art. 44. Constitui crime de ação pública, punível com detenção de três meses a um ano, que poderá ser substituída pela prestação de serviços à comunidade:
 
-I - recusar - se o locador ou sublocador, nas habitações coletivas multifamiliares, a fornecer recibo discriminado do aluguel e encargos;
+I - recusar-se o locador ou sublocador, nas habitações coletivas multifamiliares, a fornecer recibo discriminado do aluguel e encargos;
 
-II - deixar o retomante, dentro de cento e oitenta dias após a entrega do imóvel, no caso do inciso III do art. 47, de usá - lo para o fim declarado ou, usando - o , não o fizer pelo prazo mínimo de um ano;
+II - deixar o retomante, dentro de cento e oitenta dias após a entrega do imóvel, no caso do inciso III do art. 47, de usá-lo para o fim declarado ou, usando-o , não o fizer pelo prazo mínimo de um ano;
 
 III - não iniciar o proprietário, promissário comprador ou promissário cessionário, nos casos do inciso IV do art. 9º, inciso IV do art. 47, inciso I do art. 52 e inciso II do art. 53, a demolição ou a reparação do imóvel, dentro de sessenta dias contados de sua entrega;
 
@@ -376,11 +376,11 @@ Da locação residencial
 
 Art. 46. Nas locações ajustadas por escrito e por prazo igual ou superior a trinta meses, a resolução do contrato ocorrerá findo o prazo estipulado, independentemente de notificação ou aviso.
 
-§ 1º Findo o prazo ajustado, se o locatário continuar na posse do imóvel alugado por mais de trinta dias sem oposição do locador, presumir - se - á prorrogada a locação por prazo indeterminado, mantidas as demais cláusulas e condições do contrato.
+§ 1º Findo o prazo ajustado, se o locatário continuar na posse do imóvel alugado por mais de trinta dias sem oposição do locador, presumir-se-á prorrogada a locação por prazo indeterminado, mantidas as demais cláusulas e condições do contrato.
 
 § 2º Ocorrendo a prorrogação, o locador poderá denunciar o contrato a qualquer tempo, concedido o prazo de trinta dias para desocupação.
 
-Art. 47. Quando ajustada verbalmente ou por escrito e como prazo inferior a trinta meses, findo o prazo estabelecido, a locação prorroga - se automaticamente, por prazo indeterminado, somente podendo ser retomado o imóvel:
+Art. 47. Quando ajustada verbalmente ou por escrito e como prazo inferior a trinta meses, findo o prazo estabelecido, a locação prorroga-se automaticamente, por prazo indeterminado, somente podendo ser retomado o imóvel:
 
 I - Nos casos do art. 9º;
 
@@ -404,13 +404,13 @@ SEÇÃO II
 
 Das locação para temporada
 
-Art. 48. Considera - se locação para temporada aquela destinada à residência temporária do locatário, para prática de lazer, realização de cursos, tratamento de saúde, feitura de obras em seu imóvel, e outros fatos que decorrem tão-somente de determinado tempo, e contratada por prazo não superior a noventa dias, esteja ou não mobiliado o imóvel.
+Art. 48. Considera-se locação para temporada aquela destinada à residência temporária do locatário, para prática de lazer, realização de cursos, tratamento de saúde, feitura de obras em seu imóvel, e outros fatos que decorrem tão-somente de determinado tempo, e contratada por prazo não superior a noventa dias, esteja ou não mobiliado o imóvel.
 
 Parágrafo único. No caso de a locação envolver imóvel mobiliado, constará do contrato, obrigatoriamente, a descrição dos móveis e utensílios que o guarnecem, bem como o estado em que se encontram.
 
 Art. 49. O locador poderá receber de uma só vez e antecipadamente os aluguéis e encargos, bem como exigir qualquer das modalidades de garantia previstas no art. 37 para atender as demais obrigações do contrato.
 
-Art. 50. Findo o prazo ajustado, se o locatário permanecer no imóvel sem oposição do locador por mais de trinta dias, presumir - se - á prorrogada a locação por tempo indeterminado, não mais sendo exigível o pagamento antecipado do aluguel e dos encargos.
+Art. 50. Findo o prazo ajustado, se o locatário permanecer no imóvel sem oposição do locador por mais de trinta dias, presumir-se-á prorrogada a locação por tempo indeterminado, não mais sendo exigível o pagamento antecipado do aluguel e dos encargos.
 
 Parágrafo único. Ocorrendo a prorrogação, o locador somente poderá denunciar o contrato após trinta meses de seu início ou nas hipóteses do art. 47.
 
@@ -430,9 +430,9 @@ III - o locatário esteja explorando seu comércio, no mesmo ramo, pelo prazo m�
 
 § 2º Quando o contrato autorizar que o locatário utilize o imóvel para as atividades de sociedade de que faça parte e que a esta passe a pertencer o fundo de comércio, o direito a renovação poderá ser exercido pelo locatário ou pela sociedade.
 
-§ 3º Dissolvida a sociedade comercial por morte de um dos sócios, o sócio sobrevivente fica sub - rogado no direito a renovação, desde que continue no mesmo ramo.
+§ 3º Dissolvida a sociedade comercial por morte de um dos sócios, o sócio sobrevivente fica sub-rogado no direito a renovação, desde que continue no mesmo ramo.
 
-§ 4º O direito a renovação do contrato estende - se às locações celebradas por indústrias e sociedades civis com fim lucrativo, regularmente constituídas, desde que ocorrentes os pressupostos previstos neste artigo.
+§ 4º O direito a renovação do contrato estende-se às locações celebradas por indústrias e sociedades civis com fim lucrativo, regularmente constituídas, desde que ocorrentes os pressupostos previstos neste artigo.
 
 § 5º Do direito a renovação decai aquele que não propuser a ação no interregno de um ano, no máximo, até seis meses, no mínimo, anteriores à data da finalização do prazo do contrato em vigor.
 
@@ -460,7 +460,7 @@ Art. 54. Nas relações entre lojistas e empreendedores de shopping center , pre
 
 a) as despesas referidas nas alíneas a , b e d do parágrafo único do art. 22; e
 
-b) as despesas com obras ou substituições de equipamentos, que impliquem modificar o projeto ou o memorial descritivo da data do habite - se e obras de paisagismo nas partes de uso comum.
+b) as despesas com obras ou substituições de equipamentos, que impliquem modificar o projeto ou o memorial descritivo da data do habite-se e obras de paisagismo nas partes de uso comum.
 
 § 2º As despesas cobradas do locatário devem ser previstas em orçamento, salvo casos de urgência ou força maior, devidamente demonstradas, podendo o locatário, a cada sessenta dias, por si ou entidade de classe exigir a comprovação das mesmas.
 
@@ -472,11 +472,11 @@ Art. 54-A. Na locação não residencial de imóvel urbano na qual o locador pro
 
 § 3º (VETADO). (Incluído pela Lei nº 12.744, de 2012)
 
-Art. 55. Considera - se locação não residencial quando o locatário for pessoa jurídica e o imóvel, destinar - se ao uso de seus titulares, diretores, sócios, gerentes, executivos ou empregados.
+Art. 55. Considera-se locação não residencial quando o locatário for pessoa jurídica e o imóvel, destinar-se ao uso de seus titulares, diretores, sócios, gerentes, executivos ou empregados.
 
 Art. 56. Nos demais casos de locação não residencial, o contrato por prazo determinado cessa, de pleno direito, findo o prazo estipulado, independentemente de notificação ou aviso.
 
-Parágrafo único. Findo o prazo estipulado, se o locatário permanecer no imóvel por mais de trinta dias sem oposição do locador, presumir - se - á prorrogada a locação nas condições ajustadas, mas sem prazo determinado.
+Parágrafo único. Findo o prazo estipulado, se o locatário permanecer no imóvel por mais de trinta dias sem oposição do locador, presumir-se-á prorrogada a locação nas condições ajustadas, mas sem prazo determinado.
 
 Art. 57. O contrato de locação por prazo indeterminado pode ser denunciado por escrito, pelo locador, concedidos ao locatário trinta dias para a desocupação.
 
@@ -488,7 +488,7 @@ CAPÍTULO I
 
 Das Disposições Gerais
 
-Art. 58. Ressalvados os casos previstos no parágrafo único do art. 1º, nas ações de despejo, consignação em pagamento de aluguel e acessório da locação, revisionais de aluguel e renovatórias de locação, observar - se - á o seguinte:
+Art. 58. Ressalvados os casos previstos no parágrafo único do art. 1º, nas ações de despejo, consignação em pagamento de aluguel e acessório da locação, revisionais de aluguel e renovatórias de locação, observar-se-á o seguinte:
 
 I - os processos tramitam durante as férias forenses e não se suspendem pela superveniência delas;
 
@@ -496,7 +496,7 @@ II - é competente para conhecer e julgar tais ações o foro do lugar da situa�
 
 III - o valor da causa corresponderá a doze meses de aluguel, ou, na hipótese do inciso II do art. 47, a três salários vigentes por ocasião do ajuizamento;
 
-IV - desde que autorizado no contrato, a citação, intimação ou notificação far - se - á mediante correspondência com aviso de recebimento, ou, tratando - se de pessoa jurídica ou firma individual, também mediante telex ou fac-símile , ou, ainda, sendo necessário, pelas demais formas previstas no Código de Processo Civil;
+IV - desde que autorizado no contrato, a citação, intimação ou notificação far-se-á mediante correspondência com aviso de recebimento, ou, tratando-se de pessoa jurídica ou firma individual, também mediante telex ou fac-símile , ou, ainda, sendo necessário, pelas demais formas previstas no Código de Processo Civil;
 
 V - os recursos interpostos contra as sentenças terão efeito somente devolutivo.
 
@@ -506,7 +506,7 @@ Das Ações de Despejo
 
 Art. 59. Com as modificações constantes deste capítulo, as ações de despejo terão o rito ordinário.
 
-§ 1º Conceder - se - á liminar para desocupação em quinze dias, independentemente da audiência da parte contrária e desde que prestada a caução no valor equivalente a três meses de aluguel, nas ações que tiverem por fundamento exclusivo:
+§ 1º Conceder-se-á liminar para desocupação em quinze dias, independentemente da audiência da parte contrária e desde que prestada a caução no valor equivalente a três meses de aluguel, nas ações que tiverem por fundamento exclusivo:
 
 I - o descumprimento do mútuo acordo (art. 9º, inciso I), celebrado por escrito e assinado pelas partes e por duas testemunhas, no qual tenha sido ajustado o prazo mínimo de seis meses para desocupação, contado da assinatura do instrumento;
 
@@ -526,7 +526,7 @@ VIII – o término do prazo da locação não residencial, tendo sido proposta 
 
 IX – a falta de pagamento de aluguel e acessórios da locação no vencimento, estando o contrato desprovido de qualquer das garantias previstas no art. 37, por não ter sido contratada ou em caso de extinção ou pedido de exoneração dela, independentemente de motivo. (Incluído pela Lei nº 12.112, de 2009)
 
-§ 2º Qualquer que seja o fundamento da ação dar - se - á ciência do pedido aos sublocatários, que poderão intervir no processo como assistentes.
+§ 2º Qualquer que seja o fundamento da ação dar-se-á ciência do pedido aos sublocatários, que poderão intervir no processo como assistentes.
 
 § 3º No caso do inciso IX do § 1º deste artigo, poderá o locatário evitar a rescisão da locação e elidir a liminar de desocupação se, dentro dos 15 (quinze) dias concedidos para a desocupação do imóvel e independentemente de cálculo, efetuar depósito judicial que contemple a totalidade dos valores devidos, na forma prevista no inciso II do art. 62. (Incluído pela Lei nº 12.112, de 2009)
 
@@ -552,7 +552,7 @@ III – efetuada a purga da mora, se o locador alegar que a oferta não é integ
 
 IV – não sendo integralmente complementado o depósito, o pedido de rescisão prosseguirá pela diferença, podendo o locador levantar a quantia depositada; (Redação dada pela Lei nº 12.112, de 2009)
 
-V - os aluguéis que forem vencendo até a sentença deverão ser depositados à disposição do juízo, nos respectivos vencimentos, podendo o locador levantá - los desde que incontroversos;
+V - os aluguéis que forem vencendo até a sentença deverão ser depositados à disposição do juízo, nos respectivos vencimentos, podendo o locador levantá-los desde que incontroversos;
 
 VI - havendo cumulação dos pedidos de rescisão da locação e cobrança dos aluguéis, a execução desta pode ter início antes da desocupação do imóvel, caso ambos tenham sido acolhidos.
 
