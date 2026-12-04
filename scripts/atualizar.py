@@ -51,7 +51,7 @@ PAUSA_ENTRE_NORMAS = 3  # segundos, para não sobrecarregar os sites oficiais
 # Aumente este número sempre que mudar a forma de converter o texto. Na
 # execução seguinte, os textos são refeitos sem que a diferença seja
 # registrada como alteração legislativa em ALTERACOES.md.
-VERSAO_CONVERSAO = 3
+VERSAO_CONVERSAO = 4
 
 # Quantas vezes baixar a mesma página procurando a versão já guardada
 # (os servidores do Planalto entregam versões diferentes da mesma norma).
@@ -174,6 +174,7 @@ RE_DISPOSITIVO = re.compile(
     r"|[a-z]\))"
 )
 REVOGADO_INI, REVOGADO_FIM = "", ""
+HIFEN = ""
 
 
 def html_para_texto(conteudo: bytes, manter_revogados: bool) -> str:
@@ -211,6 +212,12 @@ def html_para_texto(conteudo: bytes, manter_revogados: bool) -> str:
         if novo != str(trecho):
             trecho.replace_with(NavigableString(novo))
 
+    # Hífen de palavra isolado em itálico ("regula <i>-</i> se", "sub <i>-</i>
+    # rogado") → "regula-se". Os espaços em volta são retirados no fim.
+    for italico in sopa.find_all(["i", "em"]):
+        if italico.get_text().strip() in ("-", "‑"):
+            italico.replace_with(NavigableString(HIFEN))
+
     # Ordinal sobrescrito (<sup>o</sup>, <u><sup>o</sup></u>) → º / ª,
     # para que "Art. 1<sup>o</sup>" vire "Art. 1º" como no restante da base.
     for sup in sopa.find_all("sup"):
@@ -234,6 +241,7 @@ def html_para_texto(conteudo: bytes, manter_revogados: bool) -> str:
     linhas: list[str] = []
     for paragrafo in texto.split(PARAGRAFO):
         for linha in paragrafo.split(QUEBRA):
+            linha = re.sub(r"\s*" + HIFEN + r"\s*", "-", linha)
             linha = re.sub(r" {2,}", " ", linha).strip()
             linha = re.sub(r"(\s*\|\s*)+$", "", linha)  # sobra de tabela
             linha = re.sub(r"~~\s*~~", "", linha).strip()  # tachado vazio
