@@ -2,7 +2,7 @@
 
 > Fonte oficial: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12990.htm
 > Norma revogada: último texto da compilação oficial, sem as marcas de tachado, só para consulta. Ver o aviso abaixo.
-> Cópia para consulta. Não substitui o texto publicado no Diário Oficial.
+> Cópia para consulta. Não substitui a publicação oficial (Diário Oficial, DEOAB, DJe).
 
 ---
 

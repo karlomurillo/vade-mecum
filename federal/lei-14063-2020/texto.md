@@ -2,7 +2,7 @@
 
 > Fonte oficial: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14063.htm
 > Redação vigente: os trechos tachados na compilação oficial (revogados ou com redação anterior) foram removidos. Para vê-los, abra texto-com-revogados.md.
-> Cópia para consulta. Não substitui o texto publicado no Diário Oficial.
+> Cópia para consulta. Não substitui a publicação oficial (Diário Oficial, DEOAB, DJe).
 
 ---
 

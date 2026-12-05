@@ -2,7 +2,7 @@
 
 > Fonte oficial: https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101compilado.htm
 > Redação vigente: os trechos tachados na compilação oficial (revogados ou com redação anterior) foram removidos. Para vê-los, abra texto-com-revogados.md.
-> Cópia para consulta. Não substitui o texto publicado no Diário Oficial.
+> Cópia para consulta. Não substitui a publicação oficial (Diário Oficial, DEOAB, DJe).
 
 ---
 

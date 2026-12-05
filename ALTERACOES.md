@@ -3,6 +3,11 @@
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
 ## 2026-12-05
+- **Código de Normas da Corregedoria-Geral do Foro Extrajudicial de Santa Catarina (versão consolidada mais recente publicada pelo TJSC)** — incluída na base.
+- **Código de Normas da Corregedoria-Geral da Justiça de Santa Catarina — Foro Judicial (CNCGJ/SC, edição 2025 (Provimento CGJ n. 22/2025) com atualizações)** — incluída na base.
+- **Provimento nº 149/2023 da Corregedoria Nacional de Justiça (Código Nacional de Normas da Corregedoria Nacional de Justiça — Foro Extrajudicial (CNN/CN/CNJ-Extra))** — incluída na base.
+- **Resolução nº 02/2015 do Conselho Federal da OAB (Código de Ética e Disciplina da OAB — texto consolidado)** — incluída na base.
+- **Regulamento Geral do Estatuto da Advocacia e da OAB (Conselho Federal da OAB — texto consolidado)** — incluída na base.
 - **Lei nº 12.990/2014 (Cotas raciais em concursos (revogada; aplica-se a editais anteriores à Lei nº 15.142/2025))** — incluída na base.
 - **Lei nº 6.729/1979 (Lei Ferrari (concessão comercial de veículos))** — incluída na base.
 - **Lei nº 4.886/1965 (Representação comercial)** — incluída na base.

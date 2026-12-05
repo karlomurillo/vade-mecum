@@ -1,6 +1,6 @@
 # Situação da base
 
-Última execução: **05/12/2026 15:08** (horário de Brasília).
+Última execução: **05/12/2026 17:41** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
@@ -102,3 +102,8 @@
 | Lei Complementar nº 150/2015 — Contrato de trabalho doméstico | `federal/lc-150-2015` | OK | 2026-12-05 | 2026-12-05 | 48 |
 | Decreto-Lei nº 2.848/1940 — Código Penal | `federal/dl-2848-1940` | OK | 2026-12-05 | 2026-12-05 | 429 |
 | Decreto-Lei nº 3.689/1941 — Código de Processo Penal | `federal/dl-3689-1941` | OK | 2026-12-05 | 2026-12-05 | 846 |
+| Regulamento Geral do Estatuto da Advocacia e da OAB — Conselho Federal da OAB — texto consolidado | `oab/regulamento-geral-eaoab` | OK | 2026-12-05 | 2026-12-05 | 182 |
+| Resolução nº 02/2015 do Conselho Federal da OAB — Código de Ética e Disciplina da OAB — texto consolidado | `oab/codigo-etica-disciplina-oab` | OK | 2026-12-05 | 2026-12-05 | 86 |
+| Provimento nº 149/2023 da Corregedoria Nacional de Justiça — Código Nacional de Normas da Corregedoria Nacional de Justiça — Foro Extrajudicial (CNN/CN/CNJ-Extra) | `cnj/provimento-149-2023` | OK | 2026-12-05 | 2026-12-05 | 928 |
+| Código de Normas da Corregedoria-Geral da Justiça de Santa Catarina — Foro Judicial — CNCGJ/SC, edição 2025 (Provimento CGJ n. 22/2025) com atualizações | `sc/tjsc-codigo-normas-judicial` | OK | 2026-12-05 | 2026-12-05 | 583 |
+| Código de Normas da Corregedoria-Geral do Foro Extrajudicial de Santa Catarina — versão consolidada mais recente publicada pelo TJSC | `sc/tjsc-codigo-normas-extrajudicial` | OK | 2026-12-05 | 2026-12-05 | 1458 |
