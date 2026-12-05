@@ -5,7 +5,7 @@ Este repositório é a base de legislação do escritório do Dr. Karlo Murillo 
 ## Como consultar
 
 - Comece por `STATUS.md`: diz quais normas existem, em que pasta e se a última coleta deu certo.
-- Texto vigente: `<esfera>/<id>/texto.md`. Procure o artigo com `grep -nE "^Art\. 51([^0-9]|$)" federal/lei-8245-1991/texto.md` (o padrão serve para "51º", "51.", "51-A", "1.º" e, com ponto de milhar, `"^Art\. 1\.051([^0-9]|$)"`) e leia o trecho inteiro com o Read, incluindo parágrafos, incisos e alíneas até o artigo seguinte.
+- Texto vigente: `<esfera>/<id>/texto.md`. Procure o artigo com `grep -nE "^Art(\.|igo) 51([^0-9]|$)" federal/lei-8245-1991/texto.md` (o padrão serve para "Art. 51º", "51.", "51-A", "1.º", "Artigo 51" e, com ponto de milhar, `"^Art(\.|igo) 1\.051([^0-9]|$)"`) e leia o trecho inteiro com o Read, incluindo parágrafos, incisos e alíneas até o artigo seguinte.
 - Redação revogada ou anterior: `texto-com-revogados.md` (trechos tachados entre `~~ ~~`) e o histórico do Git (`git log -p -- <arquivo>`; o clone é raso, então busque mais histórico com `git fetch --depth=N` quando precisar de datas antigas).
 - Busca temática em todas as normas: `grep -rn -i "garantia" --include=texto.md .`
 - Pastas: `federal/` (Planalto), `oab/` (Regulamento Geral e Código de Ética), `cnj/` (Provimento 149/2023 — Código Nacional de Normas do Foro Extrajudicial), `sc/` (Constituição e leis do Estado, pela ALESC, e Códigos de Normas do TJSC), `joinville/` (legislação urbanística consolidada pela Prefeitura: Plano Diretor, LOT, EIV).
@@ -17,7 +17,8 @@ Este repositório é a base de legislação do escritório do Dr. Karlo Murillo 
 - Se a norma ou o dispositivo não estiver na base, diga **NÃO ENCONTREI** na base e indique onde conferir. Nunca reconstrua o texto de memória.
 - Se `STATUS.md` mostrar ERRO ou coleta antiga para a norma, avise que o texto pode estar desatualizado.
 - Situação **REVOGADA** no `STATUS.md`: a norma foi revogada por inteiro; o `texto.md` traz o último texto só para consulta (fatos, contratos ou editais anteriores). Ao citar, diga que está revogada e por qual norma (a nota de revogação está no início do texto).
-- Normas aprovadas mas ainda fora da coleta estão em `PENDENTES.md` (ex.: Lei Uniforme de Genebra, Lei Orgânica de Joinville). Para elas, diga **NÃO ENCONTREI** na base.
+- **Lei Uniforme de Genebra** (`federal/decreto-57663-1966`): os Anexos são **transcrição conferida** do Diário Oficial (fonte só em imagem), marcada "OK (transcrição conferida)" no STATUS e não atualizada automaticamente. Anexo I (Lei Uniforme, arts. 1 a 78) e Anexo II (reservas, arts. 1 a 23) recomeçam a numeração: ao citar, diga de qual anexo é o artigo e lembre as reservas do Brasil (arts. 2, 3, 5, 6, 7, 9, 10, 13, 15, 16, 17, 19 e 20 do Anexo II).
+- Normas aprovadas mas ainda fora da coleta estão em `PENDENTES.md` (ex.: Lei Orgânica de Joinville). Para elas, diga **NÃO ENCONTREI** na base.
 - A base é cópia para consulta; o texto oficial é o da publicação oficial (Diário Oficial, DOE/SC, DOEM Joinville, DEOAB, DJe).
 
 ## Ampliação sob demanda (decisão de 05/12/2026)

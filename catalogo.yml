@@ -541,8 +541,14 @@ normas:
       - https://www.planalto.gov.br/ccivil_03/leis/l5474compilado.htm
       - https://www.planalto.gov.br/ccivil_03/leis/l5474compilada.htm
       - https://www.planalto.gov.br/ccivil_03/leis/l5474.htm
-  # Decreto nº 57.663/1966 (Lei Uniforme de Genebra): fora da coleta automática.
-  # O texto da Lei Uniforme (Anexo I) só existe em PDF digitalizado. Ver PENDENTES.md.
+  - id: decreto-57663-1966
+    esfera: federal
+    titulo: Decreto nº 57.663/1966
+    apelido: "Lei Uniforme de Genebra — letras de câmbio e notas promissórias (Anexos I e II transcritos e conferidos do D.O.U.)"
+    manual: true   # Anexos só em imagem no Planalto: transcrição conferida, não é rebaixada
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/anexo/an57663-66.pdf
   - id: lei-10931-2004
     esfera: federal
     titulo: Lei nº 10.931/2004

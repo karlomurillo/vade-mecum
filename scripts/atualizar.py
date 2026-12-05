@@ -529,6 +529,26 @@ def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None
     registro = estado.setdefault(norma["id"], {})
     registro["ultima_tentativa"] = agora().isoformat(timespec="seconds")
 
+    # Norma transcrita e conferida à mão (fonte só em imagem): não é baixada
+    # nem reescrita; só aparece no STATUS.
+    if norma.get("manual"):
+        if not arq_vigente.exists():
+            registro.update({"situacao": "ERRO", "erro": "texto.md da transcrição não encontrado"})
+            return
+        texto = arq_vigente.read_text(encoding="utf-8")
+        if registro.get("situacao") != "OK":
+            registrar_alteracao(norma, "incluída na base (transcrição conferida do Diário Oficial).")
+            registro["ultima_alteracao"] = agora().strftime("%Y-%m-%d")
+        registro.update({
+            "situacao": "OK", "erro": None, "aviso": None, "manual": True,
+            "fonte": norma["fontes"][0] if norma.get("fontes") else None,
+            "ultima_coleta_ok": registro.get("ultima_coleta_ok") or agora().isoformat(timespec="seconds"),
+            "artigos": sum(1 for l in texto.splitlines() if RE_ARTIGO.match(l)),
+            "caracteres": len(texto),
+        })
+        print(f"[OK] {norma['id']}: transcrição manual mantida")
+        return
+
     anterior = arq_vigente.read_text(encoding="utf-8") if arq_vigente.exists() else None
     corpo_anterior = anterior.split("---\n\n", 1)[-1] if anterior else None
     mesma_conversao = registro.get("versao_conversao") == VERSAO_CONVERSAO
@@ -673,6 +693,8 @@ def escrever_status(normas: list[dict], estado: dict) -> None:
             situacao = "OK (ver aviso)"
         elif r.get("revogada"):
             situacao = "REVOGADA"
+        elif r.get("manual"):
+            situacao = "OK (transcrição conferida)"
         coleta = r.get("ultima_coleta_ok", "—")[:10]
         linhas.append(
             f"| {nome} | `{n['esfera']}/{n['id']}` | {situacao} | {coleta} "
