@@ -1,6 +1,6 @@
 # Situação da base
 
-Última execução: **05/12/2026 17:52** (horário de Brasília).
+Última execução: **05/12/2026 18:53** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
@@ -107,3 +107,15 @@
 | Provimento nº 149/2023 da Corregedoria Nacional de Justiça — Código Nacional de Normas da Corregedoria Nacional de Justiça — Foro Extrajudicial (CNN/CN/CNJ-Extra) | `cnj/provimento-149-2023` | OK | 2026-12-05 | 2026-12-05 | 928 |
 | Código de Normas da Corregedoria-Geral da Justiça de Santa Catarina — Foro Judicial — CNCGJ/SC, edição 2025 (Provimento CGJ n. 22/2025) com atualizações | `sc/tjsc-codigo-normas-judicial` | OK | 2026-12-05 | 2026-12-05 | 583 |
 | Código de Normas da Corregedoria-Geral do Foro Extrajudicial de Santa Catarina — versão consolidada mais recente publicada pelo TJSC | `sc/tjsc-codigo-normas-extrajudicial` | OK | 2026-12-05 | 2026-12-05 | 1458 |
+| Constituição do Estado de Santa Catarina de 1989 — CE/SC | `sc/sc-constituicao-1989` | OK | 2026-12-05 | 2026-12-05 | 261 |
+| Lei nº 6.745/1985 do Estado de Santa Catarina — Estatuto dos Servidores Públicos Civis do Estado de Santa Catarina | `sc/sc-lei-6745-1985` | OK | 2026-12-05 | 2026-12-05 | 177 |
+| Lei nº 17.292/2017 do Estado de Santa Catarina — Consolidação dos direitos das pessoas com deficiência (inclui reserva de vagas em concursos) | `sc/sc-lei-17292-2017` | OK | 2026-12-05 | 2026-12-05 | 200 |
+| Lei Complementar nº 755/2019 do Estado de Santa Catarina — Emolumentos dos serviços notariais e de registro | `sc/sc-lc-755-2019` | OK | 2026-12-05 | 2026-12-05 | 116 |
+| Lei nº 17.654/2018 do Estado de Santa Catarina — Taxa de Serviços Judiciais (TSJ) | `sc/sc-lei-17654-2018` | OK | 2026-12-05 | 2026-12-05 | 22 |
+| Lei nº 5.624/1979 do Estado de Santa Catarina — Código de Divisão e Organização Judiciárias do Estado | `sc/sc-lei-5624-1979` | OK | 2026-12-05 | 2026-12-05 | 466 |
+| Lei nº 13.136/2004 do Estado de Santa Catarina — ITCMD | `sc/sc-lei-13136-2004` | OK | 2026-12-05 | 2026-12-05 | 19 |
+| Lei nº 10.297/1996 do Estado de Santa Catarina — ICMS | `sc/sc-lei-10297-1996` | OK | 2026-12-05 | 2026-12-05 | 197 |
+| Lei nº 7.543/1988 do Estado de Santa Catarina — IPVA | `sc/sc-lei-7543-1988` | OK | 2026-12-05 | 2026-12-05 | 24 |
+| Lei Complementar nº 620/2022 do Município de Joinville — Plano Diretor de Desenvolvimento Sustentável (PDDS) | `joinville/joinville-lc-620-2022` | OK | 2026-12-05 | 2026-12-05 | 150 |
+| Lei Complementar nº 470/2017 do Município de Joinville — Lei de Ordenamento Territorial (LOT) — texto da lei, sem os anexos | `joinville/joinville-lc-470-2017` | OK | 2026-12-05 | 2026-12-05 | 113 |
+| Lei Complementar nº 336/2011 do Município de Joinville — Estudo Prévio de Impacto de Vizinhança (EIV) | `joinville/joinville-lc-336-2011` | OK | 2026-12-05 | 2026-12-05 | 12 |

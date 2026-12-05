@@ -3,6 +3,18 @@
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
 ## 2026-12-05
+- **Lei Complementar nº 336/2011 do Município de Joinville (Estudo Prévio de Impacto de Vizinhança (EIV))** — incluída na base.
+- **Lei Complementar nº 470/2017 do Município de Joinville (Lei de Ordenamento Territorial (LOT) — texto da lei, sem os anexos)** — incluída na base.
+- **Lei Complementar nº 620/2022 do Município de Joinville (Plano Diretor de Desenvolvimento Sustentável (PDDS))** — incluída na base.
+- **Lei nº 7.543/1988 do Estado de Santa Catarina (IPVA)** — incluída na base.
+- **Lei nº 10.297/1996 do Estado de Santa Catarina (ICMS)** — incluída na base.
+- **Lei nº 13.136/2004 do Estado de Santa Catarina (ITCMD)** — incluída na base.
+- **Lei nº 5.624/1979 do Estado de Santa Catarina (Código de Divisão e Organização Judiciárias do Estado)** — incluída na base.
+- **Lei nº 17.654/2018 do Estado de Santa Catarina (Taxa de Serviços Judiciais (TSJ))** — incluída na base.
+- **Lei Complementar nº 755/2019 do Estado de Santa Catarina (Emolumentos dos serviços notariais e de registro)** — incluída na base.
+- **Lei nº 17.292/2017 do Estado de Santa Catarina (Consolidação dos direitos das pessoas com deficiência (inclui reserva de vagas em concursos))** — incluída na base.
+- **Lei nº 6.745/1985 do Estado de Santa Catarina (Estatuto dos Servidores Públicos Civis do Estado de Santa Catarina)** — incluída na base.
+- **Constituição do Estado de Santa Catarina de 1989 (CE/SC)** — incluída na base.
 - **Código de Normas da Corregedoria-Geral do Foro Extrajudicial de Santa Catarina (versão consolidada mais recente publicada pelo TJSC)** — incluída na base.
 - **Código de Normas da Corregedoria-Geral da Justiça de Santa Catarina — Foro Judicial (CNCGJ/SC, edição 2025 (Provimento CGJ n. 22/2025) com atualizações)** — incluída na base.
 - **Provimento nº 149/2023 da Corregedoria Nacional de Justiça (Código Nacional de Normas da Corregedoria Nacional de Justiça — Foro Extrajudicial (CNN/CN/CNJ-Extra))** — incluída na base.
