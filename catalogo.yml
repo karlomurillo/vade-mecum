@@ -251,14 +251,13 @@ normas:
       - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962compilado.htm
       - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962compilada.htm
       - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm
-  - id: decreto-11034-2022
+  - id: decreto-13135-2026
     esfera: federal
-    titulo: Decreto nº 11.034/2022
-    apelido: "Serviço de Atendimento ao Consumidor (SAC)"
+    titulo: Decreto nº 13.135/2026
+    apelido: "Serviço de Atendimento ao Consumidor (SAC) — substituiu o Decreto nº 11.034/2022"
     fontes:
-      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11034compilado.htm
-      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11034compilada.htm
-      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11034.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13135.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D13135.htm
   - id: lei-9656-1998
     esfera: federal
     titulo: Lei nº 9.656/1998
@@ -333,6 +332,8 @@ normas:
     titulo: Decreto-Lei nº 911/1969
     apelido: "Alienação fiduciária de bens móveis (busca e apreensão)"
     fontes:
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del0911.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/Del0911.htm
       - https://www.planalto.gov.br/ccivil_03/decreto-lei/del0911compilado.htm
       - https://www.planalto.gov.br/ccivil_03/decreto-lei/del0911compilada.htm
       - https://www.planalto.gov.br/ccivil_03/decreto-lei/del0911.htm
@@ -545,6 +546,7 @@ normas:
     titulo: Decreto nº 57.663/1966
     apelido: "Lei Uniforme de Genebra (letra de câmbio e nota promissória)"
     fontes:
+      - https://www2.camara.leg.br/legin/fed/decret/1960-1969/decreto-57663-24-janeiro-1966-398149-publicacaooriginal-1-pe.html
       - https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663compilado.htm
       - https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663compilada.htm
       - https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663.htm

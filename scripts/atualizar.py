@@ -51,7 +51,7 @@ PAUSA_ENTRE_NORMAS = 3  # segundos, para não sobrecarregar os sites oficiais
 # Aumente este número sempre que mudar a forma de converter o texto. Na
 # execução seguinte, os textos são refeitos sem que a diferença seja
 # registrada como alteração legislativa em ALTERACOES.md.
-VERSAO_CONVERSAO = 4
+VERSAO_CONVERSAO = 5
 
 # Quantas vezes baixar a mesma página procurando a versão já guardada
 # (os servidores do Planalto entregam versões diferentes da mesma norma).
@@ -69,7 +69,7 @@ BLOCOS = {
 }
 
 RE_ARTIGO = re.compile(
-    r"^\s*(?:~~)?\s*Art\.?\s*(\d[\d.]*)\s*(?:º|°|o)?\s*(-\s*[A-Z]{1,3})?",
+    r"^\s*(?:~~)?\s*(?:Art\.?|Artigo|ARTIGO)\s*(\d[\d.]*)\s*(?:º|°|o)?\s*(-\s*[A-Z]{1,3})?",
 )
 
 
@@ -153,6 +153,11 @@ def codificacao(conteudo: bytes) -> str:
     """Codificação da página. Sem declaração, não deixa a biblioteca adivinhar
     (ela erra nas páginas do Planalto): usa UTF-8 se for válido, senão
     Windows-1252, o padrão dos sites oficiais antigos."""
+    # Páginas gravadas em UTF-16 (ex.: Lei Maria da Penha no Planalto)
+    if conteudo[:2] in (b"\xff\xfe", b"\xfe\xff"):
+        return "utf-16"
+    if conteudo[:200].count(b"\x00") > 50:
+        return "utf-16-le" if conteudo[1:2] == b"\x00" else "utf-16-be"
     m = re.search(rb'charset\s*=\s*["\']?([\w-]+)', conteudo[:5000], re.IGNORECASE)
     if m:
         declarada = m.group(1).decode("ascii", "ignore").lower()
@@ -245,6 +250,8 @@ def html_para_texto(conteudo: bytes, manter_revogados: bool) -> str:
         for linha in paragrafo.split(QUEBRA):
             linha = re.sub(r"\s*" + HIFEN + r"\s*", "-", linha)
             linha = re.sub(r" {2,}", " ", linha).strip()
+            # "Art . 1º" / "Art 1º" (tipografia antiga do Planalto) → "Art. 1º"
+            linha = re.sub(r"^(~~\s*)?Art\s*\.?\s*(?=\d)", r"\1Art. ", linha)
             linha = re.sub(r"(\s*\|\s*)+$", "", linha)  # sobra de tabela
             linha = re.sub(r"~~\s*~~", "", linha).strip()  # tachado vazio
             linha = _resolver_revogados(linha)
@@ -308,6 +315,30 @@ def cabecalho(norma: dict, fonte: str, vigente: bool) -> str:
         f"> Cópia para consulta. Não substitui o texto publicado no Diário Oficial.\n\n"
         f"---\n\n"
     )
+
+
+AVISO_REVOGADA = (
+    "**NORMA REVOGADA.** A compilação oficial apresenta todo o texto tachado. "
+    "Abaixo está o último texto, sem as marcas de tachado, só para consulta "
+    "(por exemplo, para fatos, contratos ou editais anteriores à revogação). "
+    "A nota de revogação aparece no início do texto.\n\n"
+)
+
+
+def _texto_de_norma_revogada(norma: dict, conteudo: bytes, anterior: str | None) -> str | None:
+    """Norma revogada por inteiro: o texto vigente fica vazio porque tudo está
+    tachado. Se a página traz nota de revogação e o texto tachado é a norma
+    completa, devolve esse texto (sem as marcas) precedido de aviso."""
+    historico = html_para_texto(conteudo, manter_revogados=True)
+    if not re.search(r"Revogad[oa]", historico[:4000], re.IGNORECASE):
+        return None
+    texto = re.sub(r"~~", "", historico)
+    texto = "\n".join(re.sub(r" {2,}", " ", l).strip() for l in texto.splitlines()) + "\n"
+    try:
+        conferir(norma, texto, None, conteudo)
+    except ValueError:
+        return None
+    return AVISO_REVOGADA + texto
 
 
 def conferir(norma: dict, texto: str, anterior: str | None, html: bytes = b"") -> None:
@@ -463,14 +494,22 @@ def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None
             try:
                 conteudo = _limpar_original(html_local.read_bytes() if html_local else baixar(fonte))
                 corpo_vigente = html_para_texto(conteudo, manter_revogados=False)
-                conferir(norma, corpo_vigente, corpo_anterior, conteudo)
+                try:
+                    conferir(norma, corpo_vigente, corpo_anterior, conteudo)
+                    revogada = False
+                except ValueError:
+                    corpo_vigente = _texto_de_norma_revogada(norma, conteudo, corpo_anterior)
+                    if corpo_vigente is None:
+                        raise
+                    revogada = True
             except Exception as e:
                 # Página inexistente ou que não é a norma: passa à próxima fonte
                 # (falhas de rede já foram repetidas dentro de baixar()).
                 erros.append(f"{fonte}: {e}")
                 break
             c = {"fonte": fonte, "conteudo": conteudo, "vigente": corpo_vigente,
-                 "essencia": _essencia(corpo_vigente), "tachados": _tachados(conteudo)}
+                 "essencia": _essencia(corpo_vigente), "tachados": _tachados(conteudo),
+                 "revogada": revogada}
             candidatos.append(c)
             if essencia_anterior and c["essencia"] == essencia_anterior:
                 break
@@ -536,6 +575,7 @@ def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None
         "situacao": "OK",
         "erro": None,
         "versao_conversao": VERSAO_CONVERSAO,
+        "revogada": escolhido["revogada"],
         "fonte": fonte,
         "ultima_coleta_ok": agora().isoformat(timespec="seconds"),
         "artigos": sum(1 for l in corpo_vigente.splitlines() if RE_ARTIGO.match(l)),
@@ -561,6 +601,8 @@ def escrever_status(normas: list[dict], estado: dict) -> None:
             situacao = "⚠️ ERRO"
         elif r.get("aviso"):
             situacao = "OK (ver aviso)"
+        elif r.get("revogada"):
+            situacao = "REVOGADA"
         coleta = r.get("ultima_coleta_ok", "—")[:10]
         linhas.append(
             f"| {nome} | `{n['esfera']}/{n['id']}` | {situacao} | {coleta} "
