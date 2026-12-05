@@ -2,6 +2,92 @@
 
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
+## 2026-12-05
+- **Decreto-Lei nº 3.689/1941 (Código de Processo Penal)** — incluída na base.
+- **Decreto-Lei nº 2.848/1940 (Código Penal)** — incluída na base.
+- **Lei Complementar nº 150/2015 (Contrato de trabalho doméstico)** — incluída na base.
+- **Lei nº 6.019/1974 (Trabalho temporário e terceirização)** — incluída na base.
+- **Lei nº 8.212/1991 (Organização e custeio da Seguridade Social)** — incluída na base.
+- **Lei nº 8.213/1991 (Planos de Benefícios da Previdência Social)** — incluída na base.
+- **Lei nº 7.998/1990 (Seguro-desemprego)** — incluída na base.
+- **Lei nº 8.036/1990 (FGTS)** — incluída na base.
+- **Lei nº 9.029/1995 (Práticas discriminatórias na relação de trabalho)** — incluída na base.
+- **Lei nº 605/1949 (Repouso semanal remunerado)** — incluída na base.
+- **Decreto-Lei nº 5.452/1943 (Consolidação das Leis do Trabalho (CLT))** — incluída na base.
+- **Lei nº 9.430/1996 (Legislação tributária federal)** — incluída na base.
+- **Lei nº 8.397/1992 (Medida cautelar fiscal)** — incluída na base.
+- **Lei nº 13.988/2020 (Transação tributária)** — incluída na base.
+- **Lei nº 10.522/2002 (CADIN e parcelamento de débitos federais)** — incluída na base.
+- **Lei Complementar nº 116/2003 (ISS)** — incluída na base.
+- **Lei Complementar nº 87/1996 (Lei Kandir (ICMS))** — incluída na base.
+- **Lei Complementar nº 227/2026 (Comitê Gestor do IBS e processo administrativo do IBS)** — incluída na base.
+- **Lei nº 5.172/1966 (Código Tributário Nacional)** — incluída na base.
+- **Lei nº 13.460/2017 (Código de Defesa do Usuário do Serviço Público)** — incluída na base.
+- **Decreto nº 20.910/1932 (Prescrição quinquenal contra a Fazenda Pública)** — incluída na base.
+- **Lei nº 12.288/2010 (Estatuto da Igualdade Racial)** — incluída na base.
+- **Decreto nº 9.739/2019 (Concursos públicos federais)** — incluída na base.
+- **Decreto nº 9.508/2018 (Reserva de vagas para pessoas com deficiência em concursos)** — incluída na base.
+- **Decreto nº 12.536/2025 (Regulamenta a Lei nº 15.142/2025 (cotas em concursos))** — incluída na base.
+- **Lei nº 15.142/2025 (Cotas raciais em concursos públicos federais)** — incluída na base.
+- **Lei nº 14.965/2024 (Normas gerais de concursos públicos)** — incluída na base.
+- **Lei nº 8.429/1992 (Lei de Improbidade Administrativa)** — incluída na base.
+- **Lei nº 14.133/2021 (Lei de Licitações e Contratos Administrativos)** — incluída na base.
+- **Lei nº 8.112/1990 (Regime jurídico dos servidores públicos federais)** — incluída na base.
+- **Lei nº 13.966/2019 (Lei de Franquia)** — incluída na base.
+- **Lei nº 10.931/2004 (Patrimônio de afetação e cédula de crédito bancário)** — incluída na base.
+- **Lei nº 5.474/1968 (Lei da Duplicata)** — incluída na base.
+- **Lei nº 5.764/1971 (Lei das Cooperativas)** — incluída na base.
+- **Lei nº 13.874/2019 (Lei da Liberdade Econômica)** — incluída na base.
+- **Lei nº 11.101/2005 (Recuperação judicial e falência)** — incluída na base.
+- **Lei Complementar nº 123/2006 (Estatuto da Microempresa e da Empresa de Pequeno Porte)** — incluída na base.
+- **Lei nº 8.934/1994 (Registro Público de Empresas Mercantis)** — incluída na base.
+- **Lei nº 6.404/1976 (Lei das Sociedades por Ações)** — incluída na base.
+- **Lei nº 12.318/2010 (Alienação parental)** — incluída na base.
+- **Lei nº 9.278/1996 (União estável)** — incluída na base.
+- **Lei nº 6.515/1977 (Lei do Divórcio)** — incluída na base.
+- **Lei nº 8.560/1992 (Investigação de paternidade)** — incluída na base.
+- **Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente (ECA))** — incluída na base.
+- **Lei nº 11.804/2008 (Alimentos gravídicos)** — incluída na base.
+- **Lei nº 5.478/1968 (Lei de Alimentos)** — incluída na base.
+- **Lei nº 9.503/1997 (Código de Trânsito Brasileiro)** — incluída na base.
+- **Lei nº 6.858/1980 (Pagamento de valores não recebidos em vida (sem inventário))** — incluída na base.
+- **Lei nº 9.492/1997 (Protesto de títulos)** — incluída na base.
+- **Lei nº 15.040/2024 (Contrato de seguro)** — incluída na base.
+- **Lei nº 13.465/2017 (Regularização fundiária (Reurb))** — incluída na base.
+- **Lei nº 10.257/2001 (Estatuto da Cidade)** — incluída na base.
+- **Lei nº 6.766/1979 (Parcelamento do solo urbano)** — incluída na base.
+- **Lei nº 9.514/1997 (Sistema de Financiamento Imobiliário e alienação fiduciária de imóveis)** — incluída na base.
+- **Lei nº 4.591/1964 (Condomínio em edificações e incorporações imobiliárias)** — incluída na base.
+- **Lei nº 8.935/1994 (Lei dos Notários e Registradores)** — incluída na base.
+- **Lei nº 6.015/1973 (Lei de Registros Públicos)** — incluída na base.
+- **Lei nº 8.137/1990 (Crimes contra a ordem tributária, econômica e as relações de consumo)** — incluída na base.
+- **Lei nº 13.146/2015 (Estatuto da Pessoa com Deficiência)** — incluída na base.
+- **Lei nº 10.741/2003 (Estatuto da Pessoa Idosa)** — incluída na base.
+- **Lei nº 9.656/1998 (Planos de saúde)** — incluída na base.
+- **Decreto nº 7.962/2013 (Comércio eletrônico)** — incluída na base.
+- **Decreto nº 2.181/1997 (Sistema Nacional de Defesa do Consumidor e sanções administrativas)** — incluída na base.
+- **Lei nº 8.078/1990 (Código de Defesa do Consumidor)** — incluída na base.
+- **Medida Provisória nº 2.200-2/2001 (ICP-Brasil (certificado digital))** — incluída na base.
+- **Lei nº 14.063/2020 (Assinaturas eletrônicas)** — incluída na base.
+- **Lei nº 8.009/1990 (Bem de família)** — incluída na base.
+- **Lei nº 6.830/1980 (Lei de Execução Fiscal)** — incluída na base.
+- **Lei nº 11.419/2006 (Processo judicial eletrônico)** — incluída na base.
+- **Lei nº 13.140/2015 (Lei de Mediação)** — incluída na base.
+- **Lei nº 9.307/1996 (Lei de Arbitragem)** — incluída na base.
+- **Lei nº 1.060/1950 (Assistência judiciária)** — incluída na base.
+- **Lei nº 12.153/2009 (Juizados Especiais da Fazenda Pública)** — incluída na base.
+- **Lei nº 10.259/2001 (Juizados Especiais Federais)** — incluída na base.
+- **Lei nº 9.099/1995 (Juizados Especiais Cíveis e Criminais)** — incluída na base.
+- **Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)** — incluída na base.
+- **Lei nº 12.965/2014 (Marco Civil da Internet)** — incluída na base.
+- **Lei nº 13.709/2018 (Lei Geral de Proteção de Dados (LGPD))** — incluída na base.
+- **Lei nº 12.527/2011 (Lei de Acesso à Informação)** — incluída na base.
+- **Lei nº 4.717/1965 (Ação popular)** — incluída na base.
+- **Lei nº 7.347/1985 (Ação civil pública)** — incluída na base.
+- **Lei nº 12.016/2009 (Mandado de segurança)** — incluída na base.
+- **Lei nº 9.784/1999 (Processo administrativo federal)** — incluída na base.
+- **Decreto-Lei nº 4.657/1942 (Lei de Introdução às Normas do Direito Brasileiro (LINDB))** — incluída na base.
+
 ## 2026-12-04
 - **Lei nº 12.846, de 1º de agosto de 2013 (Lei Anticorrupção)** — incluída na base.
 - **Lei nº 11.196, de 21 de novembro de 2005 (Lei do Bem)** — incluída na base.
