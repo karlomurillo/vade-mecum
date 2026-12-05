@@ -14,6 +14,8 @@ Este repositório é a base de legislação do escritório do Dr. Karlo Murillo 
 - Transcreva o texto exatamente como está no arquivo, com a referência completa (artigo, parágrafo, inciso, alínea e norma).
 - Se a norma ou o dispositivo não estiver na base, diga **NÃO ENCONTREI** na base e indique onde conferir. Nunca reconstrua o texto de memória.
 - Se `STATUS.md` mostrar ERRO ou coleta antiga para a norma, avise que o texto pode estar desatualizado.
+- Situação **REVOGADA** no `STATUS.md`: a norma foi revogada por inteiro; o `texto.md` traz o último texto só para consulta (fatos, contratos ou editais anteriores). Ao citar, diga que está revogada e por qual norma (a nota de revogação está no início do texto).
+- Normas aprovadas mas ainda fora da coleta estão em `PENDENTES.md` (ex.: Lei Uniforme de Genebra). Para elas, diga **NÃO ENCONTREI** na base.
 - A base é cópia para consulta; o texto oficial é o do Diário Oficial.
 
 ## Manutenção

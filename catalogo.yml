@@ -541,18 +541,8 @@ normas:
       - https://www.planalto.gov.br/ccivil_03/leis/l5474compilado.htm
       - https://www.planalto.gov.br/ccivil_03/leis/l5474compilada.htm
       - https://www.planalto.gov.br/ccivil_03/leis/l5474.htm
-  - id: decreto-57663-1966
-    esfera: federal
-    titulo: Decreto nº 57.663/1966
-    apelido: "Lei Uniforme de Genebra (letra de câmbio e nota promissória)"
-    fontes:
-      - https://www2.camara.leg.br/legin/fed/decret/1960-1969/decreto-57663-24-janeiro-1966-398149-publicacaooriginal-1-pe.html
-      - https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663compilado.htm
-      - https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663compilada.htm
-      - https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663.htm
-      - https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/D57663compilado.htm
-      - https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/D57663compilada.htm
-      - https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/D57663.htm
+  # Decreto nº 57.663/1966 (Lei Uniforme de Genebra): fora da coleta automática.
+  # O texto da Lei Uniforme (Anexo I) só existe em PDF digitalizado. Ver PENDENTES.md.
   - id: lei-10931-2004
     esfera: federal
     titulo: Lei nº 10.931/2004

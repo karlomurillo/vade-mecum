@@ -293,11 +293,16 @@ def _resolver_revogados(linha: str) -> str:
     return f"{numero} {resto}".strip()
 
 
-def cabecalho(norma: dict, fonte: str, vigente: bool) -> str:
+def cabecalho(norma: dict, fonte: str, vigente: bool, revogada: bool = False) -> str:
     titulo = norma["titulo"]
     if norma.get("apelido"):
         titulo += f" ({norma['apelido']})"
-    if vigente:
+    if vigente and revogada:
+        explicacao = (
+            "Norma revogada: último texto da compilação oficial, sem as marcas "
+            "de tachado, só para consulta. Ver o aviso abaixo."
+        )
+    elif vigente:
         explicacao = (
             "Redação vigente: os trechos tachados na compilação oficial "
             "(revogados ou com redação anterior) foram removidos. "
@@ -562,7 +567,7 @@ def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None
             registro["ultima_alteracao"] = agora().strftime("%Y-%m-%d")
 
         corpo_historico = html_para_texto(conteudo, manter_revogados=True)
-        arq_vigente.write_text(cabecalho(norma, fonte, vigente=True) + corpo_vigente, encoding="utf-8")
+        arq_vigente.write_text(cabecalho(norma, fonte, True, escolhido["revogada"]) + corpo_vigente, encoding="utf-8")
         arq_historico.write_text(cabecalho(norma, fonte, vigente=False) + corpo_historico, encoding="utf-8")
         if not html_local:
             arq_original.write_bytes(conteudo)
@@ -570,6 +575,12 @@ def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None
         # Mesmo texto: mantém os arquivos guardados como estão (evita trocar
         # de versão de servidor todo dia por diferenças só de formatação).
         corpo_vigente = corpo_anterior
+        # Só o cabeçalho mudou (ex.: novo texto explicativo): regrava só ele.
+        fonte_guardada = registro.get("fonte") or fonte
+        novo_cab = cabecalho(norma, fonte_guardada, True, escolhido["revogada"])
+        if anterior and not anterior.startswith(novo_cab):
+            arq_vigente.write_text(novo_cab + corpo_anterior, encoding="utf-8")
+            fonte = fonte_guardada
 
     registro.update({
         "situacao": "OK",

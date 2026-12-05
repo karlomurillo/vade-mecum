@@ -15,6 +15,7 @@ Base de legislação do escritório, atualizada automaticamente todos os dias a 
 | `federal/<norma>/texto-com-revogados.md` | Texto integral, com os trechos revogados entre `~~ ~~` |
 | `federal/<norma>/original.html` | Página oficial exatamente como foi baixada |
 | [`catalogo.yml`](catalogo.yml) | Lista das normas acompanhadas e seus endereços oficiais |
+| [`PENDENTES.md`](PENDENTES.md) | Normas aprovadas que ainda não entram na coleta automática, e por quê |
 | `scripts/atualizar.py` | Programa que baixa, converte e registra as mudanças |
 
 As pastas `sc/` e `joinville/` receberão a legislação estadual e municipal.
