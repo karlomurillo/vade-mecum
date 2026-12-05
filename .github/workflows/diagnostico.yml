@@ -1,7 +1,7 @@
 name: Diagnóstico (baixar páginas para exame)
 
-# Ferramenta de manutenção: baixa os endereços informados e guarda as páginas
-# como "artifact" da execução (não grava nada no repositório).
+# Ferramenta de manutenção: baixa os endereços informados e grava as páginas
+# no ramo "diagnostico" (separado da base; é sobrescrito a cada execução).
 
 on:
   workflow_dispatch:
@@ -11,7 +11,7 @@ on:
         required: true
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   baixar:
@@ -22,18 +22,22 @@ jobs:
         env:
           URLS: ${{ github.event.inputs.urls }}
         run: |
-          mkdir paginas
+          mkdir paginas && cd paginas
           i=0
           for u in $URLS; do
             i=$((i+1))
             nome=$(printf "%02d" $i)_$(basename "$u")
             curl -sS -L -A "Mozilla/5.0 (compatible; VadeMecumEscritorio/1.0)" \
-              -D "paginas/$nome.headers" -o "paginas/$nome" -w "%{http_code} %{url_effective}\n" "$u" \
-              | tee -a paginas/00_resumo.txt || echo "falhou $u" >> paginas/00_resumo.txt
+              -D "$nome.headers" -o "$nome" -w "%{http_code} %{url_effective}\n" "$u" \
+              | tee -a 00_resumo.txt || echo "falhou $u" >> 00_resumo.txt
             sleep 2
           done
-      - uses: actions/upload-artifact@v4
-        with:
-          name: paginas
-          path: paginas/
-          retention-days: 3
+      - name: Gravar no ramo diagnostico
+        run: |
+          cd paginas
+          git init -q -b diagnostico
+          git config user.name "vade-mecum-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Diagnóstico $(date -u +%FT%TZ)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" diagnostico
