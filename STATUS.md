@@ -1,6 +1,6 @@
 # Situação da base
 
-Última execução: **05/12/2026 03:22** (horário de Brasília).
+Última execução: **05/12/2026 03:32** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
@@ -67,7 +67,6 @@
 | Lei nº 5.764/1971 — Lei das Cooperativas | `federal/lei-5764-1971` | OK | 2026-12-05 | 2026-12-05 | 119 |
 | Lei nº 7.357/1985 — Lei do Cheque | `federal/lei-7357-1985` | OK | 2026-12-05 | 2026-12-05 | 71 |
 | Lei nº 5.474/1968 — Lei da Duplicata | `federal/lei-5474-1968` | OK | 2026-12-05 | 2026-12-05 | 28 |
-| Decreto nº 57.663/1966 — Lei Uniforme de Genebra (letra de câmbio e nota promissória) | `federal/decreto-57663-1966` | ⚠️ ERRO | — | — | — |
 | Lei nº 10.931/2004 — Patrimônio de afetação e cédula de crédito bancário | `federal/lei-10931-2004` | OK | 2026-12-05 | 2026-12-05 | 85 |
 | Lei nº 13.966/2019 — Lei de Franquia | `federal/lei-13966-2019` | OK | 2026-12-05 | 2026-12-05 | 10 |
 | Lei nº 4.886/1965 — Representação comercial | `federal/lei-4886-1965` | OK | 2026-12-05 | 2026-12-05 | 49 |
@@ -103,7 +102,3 @@
 | Lei Complementar nº 150/2015 — Contrato de trabalho doméstico | `federal/lc-150-2015` | OK | 2026-12-05 | 2026-12-05 | 48 |
 | Decreto-Lei nº 2.848/1940 — Código Penal | `federal/dl-2848-1940` | OK | 2026-12-05 | 2026-12-05 | 429 |
 | Decreto-Lei nº 3.689/1941 — Código de Processo Penal | `federal/dl-3689-1941` | OK | 2026-12-05 | 2026-12-05 | 846 |
-
-## Erros da última execução
-
-- `decreto-57663-1966`: https://www2.camara.leg.br/legin/fed/decret/1960-1969/decreto-57663-24-janeiro-1966-398149-publicacaooriginal-1-pe.html: poucos artigos encontrados (0) | https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663compilado.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663compilada.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663.htm: poucos artigos encontrados (0) | https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/D57663compilado.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/D57663compilada.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/D57663.htm: HTTP 404 (página inexistente)

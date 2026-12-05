@@ -1,7 +1,7 @@
 # Lei nº 12.990/2014 (Cotas raciais em concursos (revogada; aplica-se a editais anteriores à Lei nº 15.142/2025))
 
 > Fonte oficial: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12990.htm
-> Redação vigente: os trechos tachados na compilação oficial (revogados ou com redação anterior) foram removidos. Para vê-los, abra texto-com-revogados.md.
+> Norma revogada: último texto da compilação oficial, sem as marcas de tachado, só para consulta. Ver o aviso abaixo.
 > Cópia para consulta. Não substitui o texto publicado no Diário Oficial.
 
 ---
