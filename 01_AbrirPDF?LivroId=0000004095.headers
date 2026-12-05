@@ -1,0 +1,12 @@
+HTTP/2 200 
+date: Sat, 05 Dec 2026 20:19:20 GMT
+content-type: application/pdf
+content-length: 437872
+cache-control: max-age=120
+vary: Accept-Encoding
+server: "" /
+x-azion-request-id: 2e355989885b2a1c3f4e22930a5f547f
+x-azion-edge-location: IAD
+versao: 2.0
+expires: Sat, 05 Dec 2026 20:21:20 GMT
+

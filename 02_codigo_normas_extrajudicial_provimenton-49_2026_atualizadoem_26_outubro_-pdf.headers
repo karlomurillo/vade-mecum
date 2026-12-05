@@ -1,0 +1,21 @@
+HTTP/1.1 200 
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=6E9D337686E161A9F8919D088EC27C4C; Path=/; HttpOnly; Secure
+Last-Modified: Tue, 27 Oct 2026 18:23:14 GMT
+Cache-Control: must-revalidate, max-age=600
+Content-Disposition: inline; filename="Codigo_Normas_Extrajudicial_Provimenton.49_2026_atualizadoem_26_outubro_.pdf"
+Content-Type: application/pdf
+Content-Length: 3322256
+Date: Sat, 05 Dec 2026 20:19:23 GMT
+Set-Cookie: cookie_tjsc=!HUU88r9fxcDmy7refTEuloKUTa/xtmr3xeFMinXBlSXHsRyTALB34oayZxcWvCAGGWJtag4V5Pe/6HeHCE1QnaqvjoL9Ae+CIZo7pZnGew5PWH4icoT/aFoGsGL3bmgspG7jjYz9WtxUmXZkPdeJCTo/aRkH4dA=; path=/; Httponly; Secure
+TJSC-Client-IP: 20.84.69.243
+Content-Security-Policy: default-src 'none'; object-src 'none'; base-uri 'none'; frame-ancestors 'self'; manifest-src 'self' https:; form-action 'self' https://*.tjsc.jus.br; font-src 'self' data: https:; img-src 'self' data: https:; media-src 'self' blob: https:; connect-src 'self' blob: https:; child-src 'self' blob: https:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https:; style-src 'self' 'unsafe-inline' https:;
+Permissions-Policy: accelerometer=*, fullscreen=*, gyroscope=*, picture-in-picture=*, gamepad=*, autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), geolocation=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), publickey-credentials-get=(), screen-wake-lock=(), sync-xhr=(), usb=(), xr-spatial-tracking=(), clipboard-read=(), clipboard-write=(), hid=(), idle-detection=(), serial=(), ch-save-data=(), ch-width=(), ch-viewport-width=(), ch-dpr=()
+Referrer-Policy: strict-origin-when-cross-origin
+TJSC-Web-Server: 200.9.164.189
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Set-Cookie: f5avraaaaaaaaaaaaaaaa_session_=ENCEGEKABHOBDOJAOCFOPAOEMAPICONDMAONHICGANABEBFPKBLJAAIADONDGBGAIIODADOMABCENNFJGEJADBBHIHBGCKNDIBPOFCDMPAFCIMNFNMABGPIFABDELABK; HttpOnly; secure;
+Set-Cookie: TS0150329f=01b0598361363ce46489d75925756604ce0b6b69e5e8980de723bede36809f47c0b6fb0e66c0df0063a2df657ab6b4fe7bd6e171a75838fc955606b215d27000a090c5e7c3bb64cbfa6d992685c7985edeb51b5917b550013c372612d5c100f66bab6cdb10; Path=/; Domain=.www.tjsc.jus.br; Secure; HttpOnly
+Vary: Accept-Encoding
+
