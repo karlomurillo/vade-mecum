@@ -1,6 +1,6 @@
 # Situação da base
 
-Última execução: **05/12/2026 18:53** (horário de Brasília).
+Última execução: **05/12/2026 19:35** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
@@ -67,6 +67,7 @@
 | Lei nº 5.764/1971 — Lei das Cooperativas | `federal/lei-5764-1971` | OK | 2026-12-05 | 2026-12-05 | 119 |
 | Lei nº 7.357/1985 — Lei do Cheque | `federal/lei-7357-1985` | OK | 2026-12-05 | 2026-12-05 | 71 |
 | Lei nº 5.474/1968 — Lei da Duplicata | `federal/lei-5474-1968` | OK | 2026-12-05 | 2026-12-05 | 28 |
+| Decreto nº 57.663/1966 — Lei Uniforme de Genebra — letras de câmbio e notas promissórias (Anexos I e II transcritos e conferidos do D.O.U.) | `federal/decreto-57663-1966` | OK (transcrição conferida) | 2026-12-05 | 2026-12-05 | 101 |
 | Lei nº 10.931/2004 — Patrimônio de afetação e cédula de crédito bancário | `federal/lei-10931-2004` | OK | 2026-12-05 | 2026-12-05 | 85 |
 | Lei nº 13.966/2019 — Lei de Franquia | `federal/lei-13966-2019` | OK | 2026-12-05 | 2026-12-05 | 10 |
 | Lei nº 4.886/1965 — Representação comercial | `federal/lei-4886-1965` | OK | 2026-12-05 | 2026-12-05 | 49 |

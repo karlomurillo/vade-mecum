@@ -3,6 +3,7 @@
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
 ## 2026-12-05
+- **Decreto nº 57.663/1966 (Lei Uniforme de Genebra — letras de câmbio e notas promissórias (Anexos I e II transcritos e conferidos do D.O.U.))** — incluída na base (transcrição conferida do Diário Oficial).
 - **Lei Complementar nº 336/2011 do Município de Joinville (Estudo Prévio de Impacto de Vizinhança (EIV))** — incluída na base.
 - **Lei Complementar nº 470/2017 do Município de Joinville (Lei de Ordenamento Territorial (LOT) — texto da lei, sem os anexos)** — incluída na base.
 - **Lei Complementar nº 620/2022 do Município de Joinville (Plano Diretor de Desenvolvimento Sustentável (PDDS))** — incluída na base.
