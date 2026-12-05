@@ -5,12 +5,11 @@ Este repositório é a base de legislação do escritório do Dr. Karlo Murillo 
 ## Como consultar
 
 - Comece por `STATUS.md`: diz quais normas existem, em que pasta e se a última coleta deu certo.
-- Texto vigente: `<esfera>/<id>/texto.md`. Procure com `grep -n` (ex.: `grep -n "^Art\. 51" federal/lei-8245-1991/texto.md`) e leia o trecho inteiro com o Read, incluindo parágrafos, incisos e alíneas até o artigo seguinte.
+- Texto vigente: `<esfera>/<id>/texto.md`. Procure o artigo com `grep -nE "^Art\. 51([^0-9]|$)" federal/lei-8245-1991/texto.md` (o padrão serve para "51º", "51.", "51-A", "1.º" e, com ponto de milhar, `"^Art\. 1\.051([^0-9]|$)"`) e leia o trecho inteiro com o Read, incluindo parágrafos, incisos e alíneas até o artigo seguinte.
 - Redação revogada ou anterior: `texto-com-revogados.md` (trechos tachados entre `~~ ~~`) e o histórico do Git (`git log -p -- <arquivo>`; o clone é raso, então busque mais histórico com `git fetch --depth=N` quando precisar de datas antigas).
 - Busca temática em todas as normas: `grep -rn -i "garantia" --include=texto.md .`
 - Pastas: `federal/` (Planalto), `oab/` (Regulamento Geral e Código de Ética), `cnj/` (Provimento 149/2023 — Código Nacional de Normas do Foro Extrajudicial), `sc/` (Códigos de Normas do TJSC, judicial e extrajudicial).
 - Normas vindas de **PDF** (OAB e TJSC): não há `texto-com-revogados.md`. Na OAB, `[n]` no texto remete às "Notas da edição oficial" no fim do arquivo (resolução que alterou, incluiu ou revogou). No TJSC, as alterações aparecem no próprio texto, como "(redação alterada por meio do Provimento n. …)". A divisão em parágrafos é reconstruída do PDF: confira a página do `original.pdf` quando a formatação importar.
-- No CNJ, os artigos são escritos "Art. 1.º"; procure com `grep -n "^Art\. 440\.\?º"`.
 
 ## Regras ao citar
 
@@ -23,6 +22,6 @@ Este repositório é a base de legislação do escritório do Dr. Karlo Murillo 
 
 ## Manutenção
 
-- Normas novas entram pelo `catalogo.yml`; a coleta roda sozinha no GitHub Actions (diária, 06:17 de Brasília, e a cada mudança no catálogo ou nos scripts).
+- Normas novas entram pelo `catalogo.yml`; a coleta roda sozinha no GitHub Actions (duas vezes ao dia, 06:17 e 17:43 de Brasília, e a cada mudança no catálogo ou nos scripts).
 - O ambiente do Claude não acessa os sites oficiais; quem baixa é o GitHub Actions. Para testar a conversão localmente: `python scripts/atualizar.py --arquivo pagina.html --id <id>`.
 - Nunca coloque dados de clientes neste repositório: ele é público.
