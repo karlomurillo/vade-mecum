@@ -20,13 +20,13 @@ CAPÍTULO I
 
 Da Fatura e da Duplicata
 
-Art . 1º Em todo o contrato de compra e venda mercantil entre partes domiciliadas no território brasileiro, com prazo não inferior a 30 (trinta) dias, contado da data da entrega ou despacho das mercadorias, o vendedor extrairá a respectiva fatura para apresentação ao comprador.
+Art. 1º Em todo o contrato de compra e venda mercantil entre partes domiciliadas no território brasileiro, com prazo não inferior a 30 (trinta) dias, contado da data da entrega ou despacho das mercadorias, o vendedor extrairá a respectiva fatura para apresentação ao comprador.
 
 § 1º A fatura discriminará as mercadorias vendidas ou, quando convier ao vendedor, indicará sòmente os números e valores das notas parciais expedidas por ocasião das vendas, despachos ou entregas das mercadorias.
 
 § 2º (Revogado pelo Decreto-Lei nº 436, de 27.1.1969)
 
-Art . 2º No ato da emissão da fatura, dela poderá ser extraída uma duplicata para circulação como efeito comercial, não sendo admitida qualquer outra espécie de título de crédito para documentar o saque do vendedor pela importância faturada ao comprador.
+Art. 2º No ato da emissão da fatura, dela poderá ser extraída uma duplicata para circulação como efeito comercial, não sendo admitida qualquer outra espécie de título de crédito para documentar o saque do vendedor pela importância faturada ao comprador.
 
 § 1º A duplicata conterá:
 
@@ -52,15 +52,15 @@ IX - a assinatura do emitente.
 
 § 3º Nos casos de venda para pagamento em parcelas, poderá ser emitida duplicata única, em que se discriminarão tôdas as prestações e seus vencimentos, ou série de duplicatas, uma para cada prestação distinguindo-se a numeração a que se refere o item I do § 1º dêste artigo, pelo acréscimo de letra do alfabeto, em seqüência.
 
-Art . 3º A duplicata indicará sempre o valor total da fatura, ainda que o comprador tenha direito a qualquer rebate, mencionando o vendedor o valor líquido que o comprador deverá reconhecer como obrigação de pagar.
+Art. 3º A duplicata indicará sempre o valor total da fatura, ainda que o comprador tenha direito a qualquer rebate, mencionando o vendedor o valor líquido que o comprador deverá reconhecer como obrigação de pagar.
 
 § 1º Não se incluirão no valor total da duplicata os abatimentos de preços das mercadorias feitas pelo vendedor até o ato do faturamento, desde que constem da fatura.
 
 § 2º A venda mercantil para pagamento contra a entrega da mercadoria ou do conhecimento de transporte, sejam ou não da mesma praça vendedor e comprador, ou para pagamento em prazo inferior a 30 (trinta) dias, contado da entrega ou despacho das mercadorias, poderá representar-se, também, por duplicata, em que se declarará que o pagamento será feito nessas condições.
 
-Art . 4º Nas vendas realizadas por consignatários ou comissários e faturas em nome e por conta do consignante ou comitente, caberá àqueles cumprir os dispositivos desta Lei.
+Art. 4º Nas vendas realizadas por consignatários ou comissários e faturas em nome e por conta do consignante ou comitente, caberá àqueles cumprir os dispositivos desta Lei.
 
-Art . 5º Quando a mercadoria fôr vendida por conta do consignatário, êste é obrigado, na ocasião de expedir a fatura e a duplicata, a comunicar a venda ao consignante.
+Art. 5º Quando a mercadoria fôr vendida por conta do consignatário, êste é obrigado, na ocasião de expedir a fatura e a duplicata, a comunicar a venda ao consignante.
 
 § 1º Por sua vez, o consignante expedirá fatura e duplicata correspondente à mesma venda, a fim de ser esta assinada pelo consignatário, mencionando-se o prazo estipulado para a liquidação do saldo da conta.
 
@@ -70,19 +70,19 @@ CAPÍTULO II
 
 Da Remessa e da Devolução da Duplicata
 
-Art . 6º A remessa de duplicata poderá ser feita diretamente pelo vendedor ou por seus representantes, por intermédio de instituições financeiras, procuradores ou, correspondentes que se incumbam de apresentá-la ao comprador na praça ou no lugar de seu estabelecimento, podendo os intermediários devolvê-la, depois de assinada, ou conservá-la em seu poder até o momento do resgate, segundo as instruções de quem lhes cometeu o encargo.
+Art. 6º A remessa de duplicata poderá ser feita diretamente pelo vendedor ou por seus representantes, por intermédio de instituições financeiras, procuradores ou, correspondentes que se incumbam de apresentá-la ao comprador na praça ou no lugar de seu estabelecimento, podendo os intermediários devolvê-la, depois de assinada, ou conservá-la em seu poder até o momento do resgate, segundo as instruções de quem lhes cometeu o encargo.
 
 § 1º O prazo para remessa da duplicata será de 30 (trinta) dias, contado da data de sua emissão.
 
 § 2º Se a remessa fôr feita por intermédio de representantes instituições financeiras, procuradores ou correspondentes êstes deverão apresentar o título, ao comprador dentro de 10 (dez) dias, contados da data de seu recebimento na praça de pagamento.
 
-Art . 7º A duplicata, quando não fôr à vista, deverá ser devolvida pelo comprador ao apresentante dentro do prazo de 10 (dez) dias, contado da data de sua apresentação, devidamente assinada ou acompanhada de declaração, por escrito, contendo as razões da falta do aceite.
+Art. 7º A duplicata, quando não fôr à vista, deverá ser devolvida pelo comprador ao apresentante dentro do prazo de 10 (dez) dias, contado da data de sua apresentação, devidamente assinada ou acompanhada de declaração, por escrito, contendo as razões da falta do aceite.
 
 § 1º Havendo expressa concordância da instituição financeira cobradora, o sacado poderá reter a duplicata em seu poder até a data do vencimento, desde que comunique, por escrito, à apresentante o aceite e a retenção.
 
 § 2º - A comunicação de que trata o parágrafo anterior substituirá, quando necessário, no ato do protesto ou na execução judicial, a duplicata a que se refere. (Redação dada pela Lei nº 6.458, de 1º.11.1977)
 
-Art . 8º O comprador só poderá deixar de aceitar a duplicata por motivo de:
+Art. 8º O comprador só poderá deixar de aceitar a duplicata por motivo de:
 
 I - avaria ou não recebimento das mercadorias, quando não expedidas ou não entregues por sua conta e risco;
 
@@ -94,19 +94,19 @@ CAPÍTULO III
 
 Do Pagamento das Duplicatas
 
-Art . 9º É lícito ao comprador resgatar a duplicata antes de aceitá-la ou antes da data do vencimento.
+Art. 9º É lícito ao comprador resgatar a duplicata antes de aceitá-la ou antes da data do vencimento.
 
 § 1º A prova do pagamento é o recibo, passado pelo legítimo portador ou por seu representante com podêres especiais, no verso do próprio título ou em documento, em separado, com referência expressa à duplicata.
 
 § 2º Constituirá, igualmente, prova de pagamento, total ou parcial, da duplicata, a liquidação de cheque, a favor do estabelecimento endossatário, no qual conste, no verso, que seu valor se destina a amortização ou liquidação da duplicata nêle caracterizada.
 
-Art . 10. No pagamento da duplicata poderão ser deduzidos quaisquer créditos a favor do devedor resultantes de devolução de mercadorias, diferenças de preço, enganos, verificados, pagamentos por conta e outros motivos assemelhados, desde que devidamente autorizados.
+Art. 10. No pagamento da duplicata poderão ser deduzidos quaisquer créditos a favor do devedor resultantes de devolução de mercadorias, diferenças de preço, enganos, verificados, pagamentos por conta e outros motivos assemelhados, desde que devidamente autorizados.
 
-Art . 11. A duplicata admite reforma ou prorrogação do prazo de vencimento, mediante declaração em separado ou nela escrita, assinada pelo vendedor ou endossatário, ou por representante com podêres especiais.
+Art. 11. A duplicata admite reforma ou prorrogação do prazo de vencimento, mediante declaração em separado ou nela escrita, assinada pelo vendedor ou endossatário, ou por representante com podêres especiais.
 
 Parágrafo único. A reforma ou prorrogação de que trata êste artigo, para manter a coobrigação dos demais intervenientes por endôsso ou aval, requer a anuência expressa dêstes.
 
-Art . 12. O pagamento da duplicata poderá ser assegurado por aval, sendo o avalista equiparado àquele cujo nome indicar; na falta da indicação, àquele abaixo de cuja firma lançar a sua; fora dêsses casos, ao comprador.
+Art. 12. O pagamento da duplicata poderá ser assegurado por aval, sendo o avalista equiparado àquele cujo nome indicar; na falta da indicação, àquele abaixo de cuja firma lançar a sua; fora dêsses casos, ao comprador.
 
 Parágrafo único. O aval dado posteriormente ao vencimento do título produzirá os mesmos efeitos que o prestado anteriormente àquela ocorrência.
 
@@ -131,7 +131,7 @@ CAPíTULO V
 
 DO PROCESSO PARA COBRANÇA DA DUPLICATA
 
-Art 15 - A cobrança judicial de duplicata ou triplicata será efetuada de conformidade com o processo aplicável aos títulos executivos extrajudiciais, de que cogita o Livro II do Código de Processo Civil ,quando se tratar: (Redação dada pela Lei nº 6.458, de 1º.11.1977)
+Art. 15 - A cobrança judicial de duplicata ou triplicata será efetuada de conformidade com o processo aplicável aos títulos executivos extrajudiciais, de que cogita o Livro II do Código de Processo Civil ,quando se tratar: (Redação dada pela Lei nº 6.458, de 1º.11.1977)
 
 l - de duplicata ou triplicata aceita, protestada ou não; (Redação dada pela Lei nº 6.458, de 1º.11.1977)
 
@@ -149,11 +149,11 @@ c) o sacado não tenha, comprovadamente, recusado o aceite, no prazo, nas condi�
 
 § 3º A comprovação por meio eletrônico de que trata a alínea b do inciso II do caput deste artigo poderá ser disciplinada em ato do Poder Executivo federal. (Incluído pela Lei nº 14.301, de 2022)
 
-Art 16 - Aplica-se o procedimento ordinário previsto no Código de Processo Civil à ação do credor contra o devedor, por duplicata ou triplicata que não preencha os requisitos do art. 15, incisos l e II, e §§ 1º e 2º, bem como à ação para ilidir as razões invocadas pelo devedor para o não aceite do título, nos casos previstos no art. 8º. (Redação dada pela Lei nº 6.458, de 1º.11.1977)
+Art. 16 - Aplica-se o procedimento ordinário previsto no Código de Processo Civil à ação do credor contra o devedor, por duplicata ou triplicata que não preencha os requisitos do art. 15, incisos l e II, e §§ 1º e 2º, bem como à ação para ilidir as razões invocadas pelo devedor para o não aceite do título, nos casos previstos no art. 8º. (Redação dada pela Lei nº 6.458, de 1º.11.1977)
 
-Art 17 - O foro competente para a cobrança judicial da duplicata ou da triplicata é o da praça de pagamento constante do título, ou outra de domicílio do comprador e, no caso de ação regressiva, a dos sacadores, dos endossantes e respectivos avalistas. (Redação dada pela Lei nº 6.458, de 1º.11.1977)
+Art. 17 - O foro competente para a cobrança judicial da duplicata ou da triplicata é o da praça de pagamento constante do título, ou outra de domicílio do comprador e, no caso de ação regressiva, a dos sacadores, dos endossantes e respectivos avalistas. (Redação dada pela Lei nº 6.458, de 1º.11.1977)
 
-Art 18 - A pretensão à execução da duplicata prescreve: (Redação dada pela Lei nº 6.458, de 1º.11.1977)
+Art. 18 - A pretensão à execução da duplicata prescreve: (Redação dada pela Lei nº 6.458, de 1º.11.1977)
 
 l - contra o sacado e respectivos avalistas, em 3(três) anos, contados da data do vencimento do título; (Redação dada pela Lei nº 6.458, de 1º.11.1977)
 
@@ -169,7 +169,7 @@ CAPÍTULO VI
 
 Da Escrita Especial
 
-Art . 19. A adoção do regime de vendas de que trata o art. 2º desta Lei obriga o vendedor a ter e a escriturar o Livro de Registro de Duplicatas.
+Art. 19. A adoção do regime de vendas de que trata o art. 2º desta Lei obriga o vendedor a ter e a escriturar o Livro de Registro de Duplicatas.
 
 § 1º No Registro de Duplicatas serão escrituradas, cronològicamente, tôdas as duplicatas emitidas, com o número de ordem, data e valor das faturas originárias e data de sua expedição; nome e domicílio do comprador; anotações das reformas; prorrogações e outras circunstâncias necessárias.
 
@@ -193,7 +193,7 @@ II - o Transportador Autônomo de Cargas (TAC), de que trata o inciso I do caput
 
 § 3º Aplicam-se à fatura e à duplicata ou triplicata de prestação de serviços, com as adaptações cabíveis, as disposições referentes à fatura e à duplicata ou triplicata de venda mercantil, constituindo documento hábil, para transcrição do instrumento de protesto, qualquer documento que comprove a efetiva prestação, dos serviços e o vínculo contratual que a autorizou. (Incluído pelo Decreto-Lei nº 436, de 27.1.1969)
 
-Art . 21. O sacado poderá deixar de aceitar a duplicata de prestação de serviços por motivo de:
+Art. 21. O sacado poderá deixar de aceitar a duplicata de prestação de serviços por motivo de:
 
 I - não correspondência com os serviços efetivamente contratados;
 
@@ -201,7 +201,7 @@ II - vícios ou defeitos na qualidade dos serviços prestados, devidamente compr
 
 III - divergência nos prazos ou nos preços ajustados.
 
-Art . 22. Equiparam-se às entidades constantes do art. 20, para os efeitos da presente Lei, ressalvado o disposto no Capítulo VI, os profissionais liberais e os que prestam serviço de natureza eventual desde que o valor do serviço ultrapasse a NCr$100,00 (cem cruzeiros novos).
+Art. 22. Equiparam-se às entidades constantes do art. 20, para os efeitos da presente Lei, ressalvado o disposto no Capítulo VI, os profissionais liberais e os que prestam serviço de natureza eventual desde que o valor do serviço ultrapasse a NCr$100,00 (cem cruzeiros novos).
 
 § 1º Nos casos dêste artigo, o credor enviará ao devedor fatura ou conta que mencione a natureza e valor dos serviços prestados, data e local do pagamento e o vínculo contratual que deu origem aos serviços executados.
 
@@ -215,13 +215,13 @@ CAPÍTULO VIII
 
 Das Disposições Gerais
 
-Art . 23. A perda ou extravio da duplicata obrigará o vendedor a extrair triplicata, que terá os mesmos efeitos e requisitos e obedecerá às mesmas formalidades daquela.
+Art. 23. A perda ou extravio da duplicata obrigará o vendedor a extrair triplicata, que terá os mesmos efeitos e requisitos e obedecerá às mesmas formalidades daquela.
 
-Art . 24. Da duplicata poderão constar outras indicações, desde que não alterem sua feição característica.
+Art. 24. Da duplicata poderão constar outras indicações, desde que não alterem sua feição característica.
 
-Art . 25. Aplicam-se à duplicata e à triplicata, no que couber, os dispositivos da legislação sôbre emissão, circulação e pagamento das Letras de Câmbio.
+Art. 25. Aplicam-se à duplicata e à triplicata, no que couber, os dispositivos da legislação sôbre emissão, circulação e pagamento das Letras de Câmbio.
 
-Art . 26. O art. 172 do Código Penal (Decreto-lei número 2.848, de 7 de dezembro de 1940) passa a vigorar com a seguinte redação:
+Art. 26. O art. 172 do Código Penal (Decreto-lei número 2.848, de 7 de dezembro de 1940) passa a vigorar com a seguinte redação:
 
 "Art. 172. Expedir ou aceitar duplicata que não corresponda, juntamente com a fatura respectiva, a uma venda efetiva de bens ou a uma real prestação de serviço.
 
@@ -229,9 +229,9 @@ Pena - Detenção de um a cinco anos, e multa equivalente a 20% sôbre o valor d
 
 Parágrafo único. Nas mesmas penas incorrerá aquêle que falsificar ou adulterar a escrituração do Livro de Registro de Duplicatas".
 
-Art . 27. O Conselho Monetário Nacional, por proposta do Ministério da Indústria e do Comércio, baixará, dentro de 120 (cento e vinte) dias da data da publicação desta lei, normas para padronização formal dos títulos e documentos nela referidos fixando prazo para sua adoção obrigatória.
+Art. 27. O Conselho Monetário Nacional, por proposta do Ministério da Indústria e do Comércio, baixará, dentro de 120 (cento e vinte) dias da data da publicação desta lei, normas para padronização formal dos títulos e documentos nela referidos fixando prazo para sua adoção obrigatória.
 
-Art . 28. Esta Lei entrará em vigor 30 (trinta) dias após a data de sua publicação, revogando-se a Lei número 187, de 15 de janeiro de 1936, a Lei número 4.068, de 9 de junho de 1962, os Decretos-Leis números 265, de 28 de fevereiro de 1967, 320, de 29 de março de 1967, 331, de 21 de setembro de 1967, e 345, de 28 de dezembro de 1967, na parte referente às duplicatas e tôdas as demais disposições em contrário.
+Art. 28. Esta Lei entrará em vigor 30 (trinta) dias após a data de sua publicação, revogando-se a Lei número 187, de 15 de janeiro de 1936, a Lei número 4.068, de 9 de junho de 1962, os Decretos-Leis números 265, de 28 de fevereiro de 1967, 320, de 29 de março de 1967, 331, de 21 de setembro de 1967, e 345, de 28 de dezembro de 1967, na parte referente às duplicatas e tôdas as demais disposições em contrário.
 
 Brasília, 18 de julho de 1968; 147º da Independência e 80º da República.
 

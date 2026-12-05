@@ -888,7 +888,7 @@ II - de transporte rodoviário de cargas. (Incluído pela Lei nº 13.103, de 201
 
 § 8º (VETADO). (Incluído Lei nº 12.619, de 2012) (Vigência)
 
-Art 67-B. (VETADO). (Incluído Lei nº 12.619, de 2012) (Vigência)
+Art. 67-B. (VETADO). (Incluído Lei nº 12.619, de 2012) (Vigência)
 
 Art. 67-C. É vedado ao motorista profissional dirigir por mais de 5 (cinco) horas e meia ininterruptas veículos de transporte rodoviário coletivo de passageiros ou de transporte rodoviário de cargas. (Redação dada pela Lei nº 13.103, de 2015) (Vigência)
 

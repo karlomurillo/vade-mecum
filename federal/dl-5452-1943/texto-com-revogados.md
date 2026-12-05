@@ -1179,7 +1179,7 @@ SEÇÃO XI
 DAS MÁQUINAS E EQUIPAMENTOS
 (Redação dada pela Lei nº 6.514, de 22.12.1977)
 
-Art.184 - As máquinas e os equipamentos deverão ser dotados de dispositivos de partida e parada e outros que se fizerem necessários para a prevenção de acidentes do trabalho, especialmente quanto ao risco de acionamento acidental. (Redação dada pela Lei nº 6.514, de 22.12.1977)
+Art. 184 - As máquinas e os equipamentos deverão ser dotados de dispositivos de partida e parada e outros que se fizerem necessários para a prevenção de acidentes do trabalho, especialmente quanto ao risco de acionamento acidental. (Redação dada pela Lei nº 6.514, de 22.12.1977)
 
 Parágrafo único - É proibida a fabricação, a importação, a venda, a locação e o uso de máquinas e equipamentos que não atendam ao disposto neste artigo. (Incluído pela Lei nº 6.514, de 22.12.1977)
 
@@ -1191,7 +1191,7 @@ SEÇÃO XII
 
 DAS CALDEIRAS, FORNOS E RECIPIENTES SOB PRESSÃO
 
-Art.187 - As caldeiras, equipamentos e recipientes em geral que operam sob pressão deverão dispor de válvula e outros dispositivos de segurança, que evitem seja ultrapassada a pressão interna de trabalho compatível com a sua resistência. (Redação dada pela Lei nº 6.514, de 22.12.1977)
+Art. 187 - As caldeiras, equipamentos e recipientes em geral que operam sob pressão deverão dispor de válvula e outros dispositivos de segurança, que evitem seja ultrapassada a pressão interna de trabalho compatível com a sua resistência. (Redação dada pela Lei nº 6.514, de 22.12.1977)
 
 Parágrafo único - O Ministério do Trabalho expedirá normas complementares quanto à segurança das caldeiras, fornos e recipientes sob pressão, especialmente quanto ao revestimento interno, à localização, à ventilação dos locais e outros meios de eliminação de gases ou vapores prejudiciais à saúde, e demais instalações ou equipamentos necessários à execução segura das tarefas de cada empregado. (Redação dada pela Lei nº 6.514, de 22.12.1977)
 
@@ -1242,7 +1242,7 @@ III – colisões, atropelamentos ou outras espécies de acidentes ou violência
 
 § 5º O disposto no inciso I do caput deste artigo não se aplica às quantidades de inflamáveis contidas nos tanques de combustíveis originais de fábrica e suplementares, para consumo próprio de veículos de carga e de transporte coletivo de passageiros, de máquinas e de equipamentos, certificados pelo órgão competente, e nos equipamentos de refrigeração de carga. (Incluído pela Lei nº 14.766, de 2023)
 
-Art.194 - O direito do empregado ao adicional de insalubridade ou de periculosidade cessará com a eliminação do risco à sua saúde ou integridade física, nos termos desta Seção e das normas expedidas pelo Ministério do Trabalho. (Redação dada pela Lei nº 6.514, de 22.12.1977)
+Art. 194 - O direito do empregado ao adicional de insalubridade ou de periculosidade cessará com a eliminação do risco à sua saúde ou integridade física, nos termos desta Seção e das normas expedidas pelo Ministério do Trabalho. (Redação dada pela Lei nº 6.514, de 22.12.1977)
 
 Art. . 195 - A caracterização e a classificação da insalubridade e da periculosidade, segundo as normas do Ministério do Trabalho, far-se-ão através de perícia a cargo de Médico do Trabalho ou Engenheiro do Trabalho, registrados no Ministério do Trabalho. (Redação dada pela Lei nº 6.514, de 22.12.1977)
 
@@ -1252,7 +1252,7 @@ Art. . 195 - A caracterização e a classificação da insalubridade e da pericu
 
 § 3º - O disposto nos parágrafos anteriores não prejudica a ação fiscalizadora do Ministério do Trabalho, nem a realização ex officio da perícia. (Redação dada pela Lei nº 6.514, de 22.12.1977)
 
-Art.196 - Os efeitos pecuniários decorrentes do trabalho em condições de insalubridade ou periculosidade serão devidos a contar da data da inclusão da respectiva atividade nos quadros aprovados pelo Ministro do Trabalho, respeitadas as normas do artigo 11. (Redação dada pela Lei nº 6.514, de 22.12.1977)
+Art. 196 - Os efeitos pecuniários decorrentes do trabalho em condições de insalubridade ou periculosidade serão devidos a contar da data da inclusão da respectiva atividade nos quadros aprovados pelo Ministro do Trabalho, respeitadas as normas do artigo 11. (Redação dada pela Lei nº 6.514, de 22.12.1977)
 
 Art. . 197 - Os materiais e substâncias empregados, manipulados ou transportados nos locais de trabalho, quando perigosos ou nocivos à saúde, devem conter, no rótulo, sua composição, recomendações de socorro imediato e o símbolo de perigo correspondente, segundo a padronização internacional. (Redação dada pela Lei nº 6.514, de 22.12.1977)
 
@@ -1266,7 +1266,7 @@ Art. . 198 - É de 60 kg (sessenta quilogramas) o peso máximo que um empregado 
 
 Parágrafo único - Não está compreendida na proibição deste artigo a remoção de material feita por impulsão ou tração de vagonetes sobre trilhos, carros de mão ou quaisquer outros aparelhos mecânicos, podendo o Ministério do Trabalho, em tais casos, fixar limites diversos, que evitem sejam exigidos do empregado serviços superiores às suas forças. (Redação dada pela Lei nº 6.514, de 22.12.1977)
 
-Art.199 - Será obrigatória a colocação de assentos que assegurem postura correta ao trabalhador, capazes de evitar posições incômodas ou forçadas, sempre que a execução da tarefa exija que trabalhe sentado. (Redação dada pela Lei nº 6.514, de 22.12.1977)
+Art. 199 - Será obrigatória a colocação de assentos que assegurem postura correta ao trabalhador, capazes de evitar posições incômodas ou forçadas, sempre que a execução da tarefa exija que trabalhe sentado. (Redação dada pela Lei nº 6.514, de 22.12.1977)
 
 Parágrafo único - Quando o trabalho deva ser executado de pé, os empregados terão à sua disposição assentos para serem utilizados nas pausas que o serviço permitir. (Redação dada pela Lei nº 6.514, de 22.12.1977)
 
@@ -3771,9 +3771,9 @@ f) multa de 1/30 (um trinta avos) do salário mínimo regional, aplicável ao as
 
 § 2º - Poderá o Ministro do Trabalho e Previdência Social determinar o afastamento preventivo de cargo ou representação sindicais de seus exercentes, com fundamento em elementos constantes de denúncia formalizada que constituam indício veemente ou início de prova bastante do fato e da autoria denunciados. (Incluído pelo Decreto-lei nº 925, de 10.10.1969)
 
-Art 554. Destituida a administração na hipótese da alínea c do artigo anterior, o ministro do Trabalho, Indústria e Comércio nomeará um delegado para dirigir a associação e proceder, dentro do prazo de 90 dias, em assembléia geral por ele convocada e presidida; à eleição dos novos diretores e membros do Conselho Fiscal.
+Art. 554. Destituida a administração na hipótese da alínea c do artigo anterior, o ministro do Trabalho, Indústria e Comércio nomeará um delegado para dirigir a associação e proceder, dentro do prazo de 90 dias, em assembléia geral por ele convocada e presidida; à eleição dos novos diretores e membros do Conselho Fiscal.
 
-Art 555. A pena de cassação da carta de reconhecimento será imposta à entidade sindical:
+Art. 555. A pena de cassação da carta de reconhecimento será imposta à entidade sindical:
 
 a) que deixar de satisfazer as condições de constituição e funcionamento estabelecidas nesta Lei;
 
@@ -3839,9 +3839,9 @@ Art. 570. Os sindicatos constituir-se-ão, normalmente, por categorias econômic
 
 Parágrafo único - Quando os exercentes de quaisquer atividades ou profissões se constituírem, seja pelo número reduzido, seja pela natureza mesma dessas atividades ou profissões, seja pelas afinidades existentes entre elas, em condições tais que não se possam sindicalizar eficientemente pelo critério de especificidade de categoria, é-lhes permitido sindicalizar-se pelo critério de categorias similares ou conexas, entendendo-se como tais as que se acham compreendidas nos limites de cada grupo constante do Quadro de Atividades e Profissões.
 
-Art 571. Qualquer das atividades ou profissões concentradas na forma do parágrafo único do artigo anterior poderá dissociar-se do sindicato principal, formando um sindicato específico, desde que o novo sindicato, a juizo da Comissão do Enquadramento Sindical, ofereça possibilidade de vida associativa regular e de ação sindical eficiente.
+Art. 571. Qualquer das atividades ou profissões concentradas na forma do parágrafo único do artigo anterior poderá dissociar-se do sindicato principal, formando um sindicato específico, desde que o novo sindicato, a juizo da Comissão do Enquadramento Sindical, ofereça possibilidade de vida associativa regular e de ação sindical eficiente.
 
-Art 572. Os sindicatos que se constituirem por categorias similares ou conexas, nos termos do parágrafo único do art. 570, adotarão denominação em que fiquem, tanto como possivel, explicitamente mencionadas as atividades ou profissões concentradas, de conformidade com o quadro das atividades e profissões, ou se se tratar de subdivisões, de acordo com o que determinar a Comissão do Enquadramento Sindical.
+Art. 572. Os sindicatos que se constituirem por categorias similares ou conexas, nos termos do parágrafo único do art. 570, adotarão denominação em que fiquem, tanto como possivel, explicitamente mencionadas as atividades ou profissões concentradas, de conformidade com o quadro das atividades e profissões, ou se se tratar de subdivisões, de acordo com o que determinar a Comissão do Enquadramento Sindical.
 
 Parágrafo único - Ocorrendo a hipótese do artigo anterior, o Sindicato principal terá a denominação alterada, eliminando-se-lhe a designação relativa à atividade ou profissão dissociada.
 
@@ -3853,7 +3853,7 @@ Art. 574 - Dentro da mesma base territorial, as empresas industriais do tipo art
 
 Parágrafo único. Compete à Comissão de Enquadramento Sindical definir, de modo genérico, com a aprovação do ministro do Trabalho, Indústria e Comércio, a dimensão e os demais característicos das empresas industriais de tipo artesanal.
 
-Art 575. O quadro de atividades e profissões será revisto de dois em dois anos, por proposta da Comissão do Enquadramento Sindical, para o fim de ajustá-lo às condições da estrutura econômica e profissional do país.
+Art. 575. O quadro de atividades e profissões será revisto de dois em dois anos, por proposta da Comissão do Enquadramento Sindical, para o fim de ajustá-lo às condições da estrutura econômica e profissional do país.
 
 § 1º - Antes de proceder à revisão do Quadro, a Comissão deverá solicitar sugestões às entidades sindicais e às associações profissionais.
 
@@ -6731,7 +6731,7 @@ IV - transcrever na peça recursal, no caso de suscitar preliminar de nulidade d
 
 § 14. O relator do recurso de revista poderá denegar-lhe seguimento, em decisão monocrática, nas hipóteses de intempestividade, deserção, irregularidade de representação ou de ausência de qualquer outro pressuposto extrínseco ou intrínseco de admissibilidade. (Incluído pela Lei nº 13.467, de 2017)
 
-Art.896-A - O Tribunal Superior do Trabalho, no recurso de revista, examinará previamente se a causa oferece transcendência com relação aos reflexos gerais de natureza econômica, política, social ou jurídica. (Incluído pela Medida Provisória nº 2.226, de 4.9.2001)
+Art. 896-A - O Tribunal Superior do Trabalho, no recurso de revista, examinará previamente se a causa oferece transcendência com relação aos reflexos gerais de natureza econômica, política, social ou jurídica. (Incluído pela Medida Provisória nº 2.226, de 4.9.2001)
 
 § 1º São indicadores de transcendência, entre outros: (Incluído pela Lei nº 13.467, de 2017)
 

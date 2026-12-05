@@ -1,6 +1,6 @@
 # Situação da base
 
-Última execução: **05/12/2026 03:01** (horário de Brasília).
+Última execução: **05/12/2026 03:22** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
@@ -34,7 +34,7 @@
 | Lei nº 8.078/1990 — Código de Defesa do Consumidor | `federal/lei-8078-1990` | OK | 2026-12-05 | 2026-12-05 | 130 |
 | Decreto nº 2.181/1997 — Sistema Nacional de Defesa do Consumidor e sanções administrativas | `federal/decreto-2181-1997` | OK | 2026-12-05 | 2026-12-05 | 80 |
 | Decreto nº 7.962/2013 — Comércio eletrônico | `federal/decreto-7962-2013` | OK | 2026-12-05 | 2026-12-05 | 9 |
-| Decreto nº 11.034/2022 — Serviço de Atendimento ao Consumidor (SAC) | `federal/decreto-11034-2022` | ⚠️ ERRO | — | — | — |
+| Decreto nº 13.135/2026 — Serviço de Atendimento ao Consumidor (SAC) — substituiu o Decreto nº 11.034/2022 | `federal/decreto-13135-2026` | OK | 2026-12-05 | 2026-12-05 | 25 |
 | Lei nº 9.656/1998 — Planos de saúde | `federal/lei-9656-1998` | OK | 2026-12-05 | 2026-12-05 | 58 |
 | Lei nº 10.741/2003 — Estatuto da Pessoa Idosa | `federal/lei-10741-2003` | OK | 2026-12-05 | 2026-12-05 | 118 |
 | Lei nº 13.146/2015 — Estatuto da Pessoa com Deficiência | `federal/lei-13146-2015` | OK | 2026-12-05 | 2026-12-05 | 131 |
@@ -43,10 +43,10 @@
 | Lei nº 8.935/1994 — Lei dos Notários e Registradores | `federal/lei-8935-1994` | OK | 2026-12-05 | 2026-12-05 | 58 |
 | Lei nº 4.591/1964 — Condomínio em edificações e incorporações imobiliárias | `federal/lei-4591-1964` | OK | 2026-12-05 | 2026-12-05 | 86 |
 | Lei nº 9.514/1997 — Sistema de Financiamento Imobiliário e alienação fiduciária de imóveis | `federal/lei-9514-1997` | OK | 2026-12-05 | 2026-12-05 | 53 |
-| Decreto-Lei nº 911/1969 — Alienação fiduciária de bens móveis (busca e apreensão) | `federal/dl-911-1969` | ⚠️ ERRO | — | — | — |
+| Decreto-Lei nº 911/1969 — Alienação fiduciária de bens móveis (busca e apreensão) | `federal/dl-911-1969` | OK | 2026-12-05 | 2026-12-05 | 16 |
 | Lei nº 6.766/1979 — Parcelamento do solo urbano | `federal/lei-6766-1979` | OK | 2026-12-05 | 2026-12-05 | 66 |
 | Lei nº 10.257/2001 — Estatuto da Cidade | `federal/lei-10257-2001` | OK | 2026-12-05 | 2026-12-05 | 61 |
-| Lei nº 13.465/2017 — Regularização fundiária (Reurb) | `federal/lei-13465-2017` | OK | 2026-12-05 | 2026-12-05 | 109 |
+| Lei nº 13.465/2017 — Regularização fundiária (Reurb) | `federal/lei-13465-2017` | OK | 2026-12-05 | 2026-12-05 | 112 |
 | Lei nº 15.040/2024 — Contrato de seguro | `federal/lei-15040-2024` | OK | 2026-12-05 | 2026-12-05 | 134 |
 | Lei nº 9.492/1997 — Protesto de títulos | `federal/lei-9492-1997` | OK | 2026-12-05 | 2026-12-05 | 46 |
 | Lei nº 6.858/1980 — Pagamento de valores não recebidos em vida (sem inventário) | `federal/lei-6858-1980` | OK | 2026-12-05 | 2026-12-05 | 4 |
@@ -57,7 +57,7 @@
 | Lei nº 8.560/1992 — Investigação de paternidade | `federal/lei-8560-1992` | OK | 2026-12-05 | 2026-12-05 | 11 |
 | Lei nº 6.515/1977 — Lei do Divórcio | `federal/lei-6515-1977` | OK | 2026-12-05 | 2026-12-05 | 55 |
 | Lei nº 9.278/1996 — União estável | `federal/lei-9278-1996` | OK | 2026-12-05 | 2026-12-05 | 11 |
-| Lei nº 11.340/2006 — Lei Maria da Penha | `federal/lei-11340-2006` | ⚠️ ERRO | — | — | — |
+| Lei nº 11.340/2006 — Lei Maria da Penha | `federal/lei-11340-2006` | OK | 2026-12-05 | 2026-12-05 | 57 |
 | Lei nº 12.318/2010 — Alienação parental | `federal/lei-12318-2010` | OK | 2026-12-05 | 2026-12-05 | 12 |
 | Lei nº 6.404/1976 — Lei das Sociedades por Ações | `federal/lei-6404-1976` | OK | 2026-12-05 | 2026-12-05 | 312 |
 | Lei nº 8.934/1994 — Registro Público de Empresas Mercantis | `federal/lei-8934-1994` | OK | 2026-12-05 | 2026-12-05 | 71 |
@@ -65,20 +65,20 @@
 | Lei nº 11.101/2005 — Recuperação judicial e falência | `federal/lei-11101-2005` | OK | 2026-12-05 | 2026-12-05 | 261 |
 | Lei nº 13.874/2019 — Lei da Liberdade Econômica | `federal/lei-13874-2019` | OK | 2026-12-05 | 2026-12-05 | 21 |
 | Lei nº 5.764/1971 — Lei das Cooperativas | `federal/lei-5764-1971` | OK | 2026-12-05 | 2026-12-05 | 119 |
-| Lei nº 7.357/1985 — Lei do Cheque | `federal/lei-7357-1985` | ⚠️ ERRO | — | — | — |
-| Lei nº 5.474/1968 — Lei da Duplicata | `federal/lei-5474-1968` | OK | 2026-12-05 | 2026-12-05 | 7 |
+| Lei nº 7.357/1985 — Lei do Cheque | `federal/lei-7357-1985` | OK | 2026-12-05 | 2026-12-05 | 71 |
+| Lei nº 5.474/1968 — Lei da Duplicata | `federal/lei-5474-1968` | OK | 2026-12-05 | 2026-12-05 | 28 |
 | Decreto nº 57.663/1966 — Lei Uniforme de Genebra (letra de câmbio e nota promissória) | `federal/decreto-57663-1966` | ⚠️ ERRO | — | — | — |
 | Lei nº 10.931/2004 — Patrimônio de afetação e cédula de crédito bancário | `federal/lei-10931-2004` | OK | 2026-12-05 | 2026-12-05 | 85 |
 | Lei nº 13.966/2019 — Lei de Franquia | `federal/lei-13966-2019` | OK | 2026-12-05 | 2026-12-05 | 10 |
-| Lei nº 4.886/1965 — Representação comercial | `federal/lei-4886-1965` | ⚠️ ERRO | — | — | — |
-| Lei nº 6.729/1979 — Lei Ferrari (concessão comercial de veículos) | `federal/lei-6729-1979` | ⚠️ ERRO | — | — | — |
+| Lei nº 4.886/1965 — Representação comercial | `federal/lei-4886-1965` | OK | 2026-12-05 | 2026-12-05 | 49 |
+| Lei nº 6.729/1979 — Lei Ferrari (concessão comercial de veículos) | `federal/lei-6729-1979` | OK | 2026-12-05 | 2026-12-05 | 32 |
 | Lei nº 8.112/1990 — Regime jurídico dos servidores públicos federais | `federal/lei-8112-1990` | OK | 2026-12-05 | 2026-12-05 | 265 |
 | Lei nº 14.133/2021 — Lei de Licitações e Contratos Administrativos | `federal/lei-14133-2021` | OK | 2026-12-05 | 2026-12-05 | 208 |
 | Lei nº 8.429/1992 — Lei de Improbidade Administrativa | `federal/lei-8429-1992` | OK | 2026-12-05 | 2026-12-05 | 35 |
 | Lei nº 14.965/2024 — Normas gerais de concursos públicos | `federal/lei-14965-2024` | OK | 2026-12-05 | 2026-12-05 | 13 |
 | Lei nº 15.142/2025 — Cotas raciais em concursos públicos federais | `federal/lei-15142-2025` | OK | 2026-12-05 | 2026-12-05 | 14 |
 | Decreto nº 12.536/2025 — Regulamenta a Lei nº 15.142/2025 (cotas em concursos) | `federal/decreto-12536-2025` | OK | 2026-12-05 | 2026-12-05 | 26 |
-| Lei nº 12.990/2014 — Cotas raciais em concursos (revogada; aplica-se a editais anteriores à Lei nº 15.142/2025) | `federal/lei-12990-2014` | ⚠️ ERRO | — | — | — |
+| Lei nº 12.990/2014 — Cotas raciais em concursos (revogada; aplica-se a editais anteriores à Lei nº 15.142/2025) | `federal/lei-12990-2014` | REVOGADA | 2026-12-05 | 2026-12-05 | 6 |
 | Decreto nº 9.508/2018 — Reserva de vagas para pessoas com deficiência em concursos | `federal/decreto-9508-2018` | OK | 2026-12-05 | 2026-12-05 | 12 |
 | Decreto nº 9.739/2019 — Concursos públicos federais | `federal/decreto-9739-2019` | OK | 2026-12-05 | 2026-12-05 | 49 |
 | Lei nº 12.288/2010 — Estatuto da Igualdade Racial | `federal/lei-12288-2010` | OK | 2026-12-05 | 2026-12-05 | 65 |
@@ -106,11 +106,4 @@
 
 ## Erros da última execução
 
-- `decreto-11034-2022`: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11034compilado.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11034compilada.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11034.htm: texto curto demais (206 caracteres)
-- `dl-911-1969`: https://www.planalto.gov.br/ccivil_03/decreto-lei/del0911compilado.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto-lei/del0911compilada.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto-lei/del0911.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto-lei/del911compilado.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto-lei/del911compilada.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto-lei/del911.htm: HTTP 404 (página inexistente)
-- `lei-11340-2006`: https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340compilado.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340compilada.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm: poucos artigos encontrados (0)
-- `lei-7357-1985`: https://www.planalto.gov.br/ccivil_03/leis/l7357compilado.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/leis/l7357compilada.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/leis/l7357.htm: poucos artigos encontrados (0)
-- `decreto-57663-1966`: https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663compilado.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663compilada.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663.htm: poucos artigos encontrados (0) | https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/D57663compilado.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/D57663compilada.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/D57663.htm: HTTP 404 (página inexistente)
-- `lei-4886-1965`: https://www.planalto.gov.br/ccivil_03/leis/l4886compilado.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/leis/l4886compilada.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/leis/l4886.htm: conversão incompleta: 12 artigos no texto para 49 âncoras de artigo na página
-- `lei-6729-1979`: https://www.planalto.gov.br/ccivil_03/leis/l6729compilado.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/leis/l6729compilada.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/leis/l6729.htm: conversão incompleta: 7 artigos no texto para 33 âncoras de artigo na página
-- `lei-12990-2014`: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12990compilado.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12990compilada.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12990.htm: texto curto demais (182 caracteres)
+- `decreto-57663-1966`: https://www2.camara.leg.br/legin/fed/decret/1960-1969/decreto-57663-24-janeiro-1966-398149-publicacaooriginal-1-pe.html: poucos artigos encontrados (0) | https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663compilado.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663compilada.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663.htm: poucos artigos encontrados (0) | https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/D57663compilado.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/D57663compilada.htm: HTTP 404 (página inexistente) | https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/D57663.htm: HTTP 404 (página inexistente)

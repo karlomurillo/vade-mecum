@@ -3,6 +3,13 @@
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
 ## 2026-12-05
+- **Lei nº 12.990/2014 (Cotas raciais em concursos (revogada; aplica-se a editais anteriores à Lei nº 15.142/2025))** — incluída na base.
+- **Lei nº 6.729/1979 (Lei Ferrari (concessão comercial de veículos))** — incluída na base.
+- **Lei nº 4.886/1965 (Representação comercial)** — incluída na base.
+- **Lei nº 7.357/1985 (Lei do Cheque)** — incluída na base.
+- **Lei nº 11.340/2006 (Lei Maria da Penha)** — incluída na base.
+- **Decreto-Lei nº 911/1969 (Alienação fiduciária de bens móveis (busca e apreensão))** — incluída na base.
+- **Decreto nº 13.135/2026 (Serviço de Atendimento ao Consumidor (SAC) — substituiu o Decreto nº 11.034/2022)** — incluída na base.
 - **Decreto-Lei nº 3.689/1941 (Código de Processo Penal)** — incluída na base.
 - **Decreto-Lei nº 2.848/1940 (Código Penal)** — incluída na base.
 - **Lei Complementar nº 150/2015 (Contrato de trabalho doméstico)** — incluída na base.

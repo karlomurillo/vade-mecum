@@ -530,7 +530,7 @@ Art. 38. Verificado que o loteamento ou desmembramento não se acha registrado o
 
 § 5º No caso de o loteador deixar de atender à notificação até o vencimento do prazo contratual, ou quando o loteamento ou desmembramento for regularizado pela Prefeitura Municipal, ou pelo Distrito Federal quando for o caso, nos termos do art. 40 desta Lei, o loteador não poderá, a qualquer titulo, exigir o recebimento das prestações depositadas.
 
-Art.39. Será nula de pleno direito a cláusula de rescisão de contrato por inadimplemento do adquirente, quando o loteamento não estiver regularmente inscrito.
+Art. 39. Será nula de pleno direito a cláusula de rescisão de contrato por inadimplemento do adquirente, quando o loteamento não estiver regularmente inscrito.
 
 Art. 40. A Prefeitura Municipal, ou o Distrito Federal quando for o caso, se desatendida pelo loteador a notificação, poderá regularizar loteamento ou desmembramento não autorizado ou executado sem observância das determinações do ato administrativo de licença, para evitar lesão aos seus padrões de desenvolvimento urbano e na defesa dos direitos dos adquirentes de lotes.
 

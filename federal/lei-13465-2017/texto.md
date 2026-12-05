@@ -2018,7 +2018,7 @@ c) sejam observadas as demais regras e condições estabelecidas para uso do FGT
 
 ...........................................................................” (NR)
 
-Art . 95. O Decreto-Lei nº 1.876, de 15 de julho de 1981 , passa a vigorar com as seguintes alterações:
+Art. 95. O Decreto-Lei nº 1.876, de 15 de julho de 1981 , passa a vigorar com as seguintes alterações:
 
 “Art. 1º .................................................................
 
@@ -2038,7 +2038,7 @@ II - que não detenha posse ou propriedade de bens ou direitos em montante super
 
 ...........................................................................” (NR)
 
-Art . 96. O Decreto-Lei nº 9.760, de 5 de setembro de 1946 , passa a vigorar com as seguintes alterações:
+Art. 96. O Decreto-Lei nº 9.760, de 5 de setembro de 1946 , passa a vigorar com as seguintes alterações:
 
 “ Art. 12-C. Fica a Secretaria do Patrimônio da União (SPU) autorizada a concluir até 31 de dezembro de 2025 a identificação dos terrenos marginais de rio federal navegável, dos terrenos de marinha e seus acrescidos, de que tratam os arts. 2º, 3º e 4º deste Decreto-Lei.
 
@@ -2062,7 +2062,7 @@ Parágrafo único. A conclusão de que trata este artigo refere-se ao disposto n
 
 § 4º A dispensa de que trata o § 3º deste artigo aplica-se, também, aos processos de transferência protocolados na Secretaria do Patrimônio da União (SPU) até 22 de dezembro de 2016.” (NR)
 
-Art . 97. O art. 11 da Lei n º 13.139, de 26 de junho de 2015 , passa a vigorar com a seguinte redação:
+Art. 97. O art. 11 da Lei n º 13.139, de 26 de junho de 2015 , passa a vigorar com a seguinte redação:
 
 “ Art. 11. Será concedido desconto de 50% (cinquenta por cento) na incidência de multa de mora para os débitos patrimoniais não inscritos em dívida ativa da União e vencidos até 31 de dezembro de 2016, desde que os débitos do interessado perante a Secretaria do Patrimônio da União (SPU) venham a ser pagos integralmente e em parcela única até o dia 31 de dezembro de 2017.” (NR)
 

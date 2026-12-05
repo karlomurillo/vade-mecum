@@ -77,7 +77,7 @@ Art. 7º O não comparecimento do autor determina o arquivamento do pedido, e a 
 
 Art. 8º Autor e Réu comparecerão à audiência acompanhados de suas testemunhas, 3 (três no máximo, apresentando, nessa ocasião, as demais provas.
 
-~~Art 9º Aberta a audiência, lida a petição, ou o têrmo, e a contestação, se houver, ou dispensada a leitura o Juiz ouvirá as partes litigantes e o representante do Ministério Público, propondo conciliação. ~~
+~~Art. 9º Aberta a audiência, lida a petição, ou o têrmo, e a contestação, se houver, ou dispensada a leitura o Juiz ouvirá as partes litigantes e o representante do Ministério Público, propondo conciliação. ~~
 
 Art. 9º Aberta a audiência, lida a petição ou o termo, e a resposta, se houver, ou dispensada a leitura, o juiz ouvirá as partes litigantes e o representante do Ministério Público, propondo conciliação.
 
@@ -103,7 +103,7 @@ Art. 13 O disposto nesta lei aplica-se igualmente, no que couber, às ações or
 
 § 3º. Os alimentos provisórios serão devidos até a decisão final, inclusive o julgamento do recurso extraordinário.
 
-~~ Art 14. Da decisão final do Juiz, inclusive nos autos em apartado, caberá agravo de petição. ~~
+~~ Art. 14. Da decisão final do Juiz, inclusive nos autos em apartado, caberá agravo de petição. ~~
 
 Art. 14. Da sentença caberá apelação no efeito devolutivo.
 
@@ -111,13 +111,13 @@ Art. 14. Da sentença caberá apelação no efeito devolutivo.
 
 Art. 15. A decisão judicial sobre alimentos não transita em julgado e pode a qualquer tempo ser revista, em face da modificação da situação financeira dos interessados.
 
-~~ Art 16. Na execução da sentença ou do acôrdo nas ações de alimento será observado o disposto no artigo 919 e seu parágrafo único do Código de Processo Civil. ~~
+~~ Art. 16. Na execução da sentença ou do acôrdo nas ações de alimento será observado o disposto no artigo 919 e seu parágrafo único do Código de Processo Civil. ~~
 
 ~~ Art. 16. Na execução da sentença ou do acordo nas ações de alimentos será observado o disposto no artigo 734 e seu parágrafo único do Código de Processo Civil. (Redação dada pela Lei nº 6.014, de 27/12/73) ~~ (Revogado pela Lei n º 13.105, de 2015) (Vigência)
 
 ~~ Art. 17. Quando não for possível a efetivação executiva da sentença ou do acordo mediante desconto em folha, poderão ser as prestações cobradas de alugueres de prédios ou de quaisquer outros rendimentos do devedor, que serão recebidos diretamente pelo alimentando ou por depositário nomeado pelo juiz~~. (Revogado pela Lei n º 13.105, de 2015) (Vigência)
 
-~~Art 18. Se, mesmo assim, não fôr possível a satisfação do débito alimentício, o Juiz aplicará o disposto no artigo 920 do Código de Processo Civil. ~~
+~~Art. 18. Se, mesmo assim, não fôr possível a satisfação do débito alimentício, o Juiz aplicará o disposto no artigo 920 do Código de Processo Civil. ~~
 
 ~~ Art. 18. Se, ainda assim, não for possível a satisfação do débito, poderá o credor requerer a execução da sentença na forma dos artigos 732, 733 e 735 do Código de Processo Civil. (Redação dada pela Lei nº 6.014, de 27/12/73)~~ (Revogado pela Lei n º 13.105, de 2015) (Vigência)
 

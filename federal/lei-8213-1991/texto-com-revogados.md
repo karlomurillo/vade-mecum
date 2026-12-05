@@ -1579,7 +1579,7 @@ Do Salário-Maternidade
 
 ~~Art. 71. O salário-maternidade é devido à segurada empregada, à trabalhadora avulsa e à empregada doméstica, durante 28 (vinte e oito) dias antes e 92 (noventa e dois) dias depois do parto, observadas as situações e condições previstas na legislação no que concerne à proteção à maternidade.~~
 
-~~ Art . 71. O salário-maternidade é devido à segurada empregada, à trabalhadora avulsa, à empregada doméstica e à segurada especial, observado o disposto no parágrafo único do art. 39 desta lei, durante 120 (cento e vinte) dias, com início no período entre 28 (vinte e oito) dias antes do parto e a data de ocorrência deste, observadas as situações e condições previstas na legislação no que concerne à proteção à maternidade. (Redação dada pela Lei nº 8.861, de 1994)~~
+~~ Art. 71. O salário-maternidade é devido à segurada empregada, à trabalhadora avulsa, à empregada doméstica e à segurada especial, observado o disposto no parágrafo único do art. 39 desta lei, durante 120 (cento e vinte) dias, com início no período entre 28 (vinte e oito) dias antes do parto e a data de ocorrência deste, observadas as situações e condições previstas na legislação no que concerne à proteção à maternidade. (Redação dada pela Lei nº 8.861, de 1994)~~
 
 ~~Art. 71. O salário-maternidade é devido à segurada da Previdência Social, durante cento e vinte dias, com início no período entre vinte e oito dias antes do parto e a data de ocorrência deste, observadas as situações e condições previstas na legislação no que concerne à proteção à maternidade, sendo pago diretamente pela Previdência Social. (Redação dada pela Lei nº 9.876, de 26.11.99)~~
 
