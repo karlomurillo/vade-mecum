@@ -18,6 +18,10 @@ Este repositório é a base de legislação do escritório do Dr. Karlo Murillo 
 - Se `STATUS.md` mostrar ERRO ou coleta antiga para a norma, avise que o texto pode estar desatualizado.
 - Situação **REVOGADA** no `STATUS.md`: a norma foi revogada por inteiro; o `texto.md` traz o último texto só para consulta (fatos, contratos ou editais anteriores). Ao citar, diga que está revogada e por qual norma (a nota de revogação está no início do texto).
 - Normas aprovadas mas ainda fora da coleta estão em `PENDENTES.md` (ex.: Lei Uniforme de Genebra). Para elas, diga **NÃO ENCONTREI** na base.
+
+## Ampliação sob demanda (decisão de 05/12/2026)
+
+A base é uma seleção, não toda a legislação. Ela cresce conforme os casos: quando um trabalho precisar de norma que não está no `STATUS.md`, diga **NÃO ENCONTREI** na base e ofereça incluí-la. Com a concordância do Dr. Karlo, acrescente o bloco no `catalogo.yml` (endereço oficial do Planalto ou do órgão), envie, acompanhe a coleta no GitHub Actions (`gh run watch`) e só então cite o texto, já a partir da base.
 - A base é cópia para consulta; o texto oficial é o da publicação oficial (Diário Oficial, DEOAB, DJe).
 
 ## Manutenção
