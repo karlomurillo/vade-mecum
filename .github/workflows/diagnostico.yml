@@ -1,0 +1,39 @@
+name: Diagnóstico (baixar páginas para exame)
+
+# Ferramenta de manutenção: baixa os endereços informados e guarda as páginas
+# como "artifact" da execução (não grava nada no repositório).
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "endereços separados por espaço"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Baixar
+        env:
+          URLS: ${{ github.event.inputs.urls }}
+        run: |
+          mkdir paginas
+          i=0
+          for u in $URLS; do
+            i=$((i+1))
+            nome=$(printf "%02d" $i)_$(basename "$u")
+            curl -sS -L -A "Mozilla/5.0 (compatible; VadeMecumEscritorio/1.0)" \
+              -D "paginas/$nome.headers" -o "paginas/$nome" -w "%{http_code} %{url_effective}\n" "$u" \
+              | tee -a paginas/00_resumo.txt || echo "falhou $u" >> paginas/00_resumo.txt
+            sleep 2
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paginas
+          path: paginas/
+          retention-days: 3
