@@ -1,6 +1,6 @@
 # VADE MECUM BRASIL
 
-Base de legislação do escritório, atualizada automaticamente todos os dias a partir das compilações oficiais (Planalto, Senado, Câmara), para consulta e conferência de texto literal.
+Base de legislação do escritório, atualizada automaticamente todos os dias a partir das compilações oficiais (Planalto, CNJ, OAB, TJSC), para consulta e conferência de texto literal.
 
 > As leis não são protegidas por direito autoral (Lei nº 9.610/1998, art. 8º, IV).
 > Esta base é cópia para consulta: o texto oficial continua sendo o publicado no Diário Oficial.
@@ -18,7 +18,7 @@ Base de legislação do escritório, atualizada automaticamente todos os dias a 
 | [`PENDENTES.md`](PENDENTES.md) | Normas aprovadas que ainda não entram na coleta automática, e por quê |
 | `scripts/atualizar.py` | Programa que baixa, converte e registra as mudanças |
 
-As pastas `sc/` e `joinville/` receberão a legislação estadual e municipal.
+Outras pastas: `oab/` (Regulamento Geral e Código de Ética, PDF consolidado do Conselho Federal), `cnj/` (Provimento 149/2023 — Código Nacional de Normas do Foro Extrajudicial), `sc/` (Códigos de Normas do TJSC; receberá também a legislação estadual) e, no futuro, `joinville/`. Nas normas vindas de PDF há `original.pdf` no lugar de `original.html` e não há `texto-com-revogados.md`.
 
 ## Redação anterior
 

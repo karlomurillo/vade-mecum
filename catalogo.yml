@@ -883,3 +883,47 @@ normas:
       - https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm
       - https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilada.htm
       - https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm
+
+  # ================================================================ fora do Planalto
+  # Fontes oficiais dos próprios órgãos. Os PDFs consolidados são convertidos
+  # por scripts/pdf_texto.py; as notas de rodapé vão para o fim do texto.
+
+  # ---------------------------------------------------------------- OAB
+  - id: regulamento-geral-eaoab
+    esfera: oab
+    titulo: Regulamento Geral do Estatuto da Advocacia e da OAB
+    apelido: "Conselho Federal da OAB — texto consolidado"
+    fontes:
+      - https://www.oab.org.br/publicacoes/AbrirPDF?LivroId=0000004095
+
+  - id: codigo-etica-disciplina-oab
+    esfera: oab
+    titulo: Resolução nº 02/2015 do Conselho Federal da OAB
+    apelido: "Código de Ética e Disciplina da OAB — texto consolidado"
+    fontes:
+      - https://www.oab.org.br/publicacoes/AbrirPDF?LivroId=0000004085
+
+  # ---------------------------------------------------------------- CNJ
+  - id: provimento-149-2023
+    esfera: cnj
+    titulo: Provimento nº 149/2023 da Corregedoria Nacional de Justiça
+    apelido: "Código Nacional de Normas da Corregedoria Nacional de Justiça — Foro Extrajudicial (CNN/CN/CNJ-Extra)"
+    fontes:
+      - https://atos.cnj.jus.br/atos/detalhar/5243
+
+  # ---------------------------------------------------------------- TJSC
+  - id: tjsc-codigo-normas-judicial
+    esfera: sc
+    titulo: Código de Normas da Corregedoria-Geral da Justiça de Santa Catarina — Foro Judicial
+    apelido: "CNCGJ/SC, edição 2025 (Provimento CGJ n. 22/2025) com atualizações"
+    fontes:
+      - https://www.tjsc.jus.br/documents/d/corregedoria-geral-da-justica/codigo_normas_judicial_atualizado
+
+  - id: tjsc-codigo-normas-extrajudicial
+    esfera: sc
+    titulo: Código de Normas da Corregedoria-Geral do Foro Extrajudicial de Santa Catarina
+    apelido: "versão consolidada mais recente publicada pelo TJSC"
+    descobrir:
+      pagina: https://www.tjsc.jus.br/web/extrajudicial/normas-e-orientacoes
+      padrao: "/documents/d/extrajudicial/codigo_normas_extraju"
+    fontes: []

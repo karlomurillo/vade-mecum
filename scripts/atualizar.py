@@ -293,11 +293,17 @@ def _resolver_revogados(linha: str) -> str:
     return f"{numero} {resto}".strip()
 
 
-def cabecalho(norma: dict, fonte: str, vigente: bool, revogada: bool = False) -> str:
+def cabecalho(norma: dict, fonte: str, vigente: bool, revogada: bool = False, pdf: bool = False) -> str:
     titulo = norma["titulo"]
     if norma.get("apelido"):
         titulo += f" ({norma['apelido']})"
-    if vigente and revogada:
+    if pdf:
+        explicacao = (
+            "Texto extraído do PDF consolidado oficial. As notas de rodapé da "
+            "edição oficial (alterações, inclusões, remissões) estão ao final, "
+            "em \"Notas da edição oficial\"; no texto, [n] indica a nota."
+        )
+    elif vigente and revogada:
         explicacao = (
             "Norma revogada: último texto da compilação oficial, sem as marcas "
             "de tachado, só para consulta. Ver o aviso abaixo."
@@ -317,9 +323,53 @@ def cabecalho(norma: dict, fonte: str, vigente: bool, revogada: bool = False) ->
         f"# {titulo}\n\n"
         f"> Fonte oficial: {fonte}\n"
         f"> {explicacao}\n"
-        f"> Cópia para consulta. Não substitui o texto publicado no Diário Oficial.\n\n"
+        f"> Cópia para consulta. Não substitui a publicação oficial (Diário Oficial, DEOAB, DJe).\n\n"
         f"---\n\n"
     )
+
+
+def _e_pdf(conteudo: bytes) -> bool:
+    return conteudo[:5] == b"%PDF-"
+
+
+def texto_de_pdf(conteudo: bytes) -> str:
+    """Corpo do PDF + notas de rodapé da edição oficial ao final."""
+    from pdf_texto import pdf_para_texto  # só carrega o PyMuPDF quando há PDF
+    corpo, notas = pdf_para_texto(conteudo)
+    if notas:
+        corpo += "\n## Notas da edição oficial\n\n" + "\n\n".join(notas) + "\n"
+    return corpo
+
+
+def _converter_e_conferir(norma: dict, conteudo: bytes, anterior: str | None) -> tuple[str, bool]:
+    """(texto vigente, revogada?) — levanta erro se não for a norma."""
+    if _e_pdf(conteudo):
+        texto = texto_de_pdf(conteudo)
+        conferir(norma, texto, anterior)
+        return texto, False
+    conteudo = _limpar_original(conteudo)
+    texto = html_para_texto(conteudo, manter_revogados=False)
+    try:
+        conferir(norma, texto, anterior, conteudo)
+        return texto, False
+    except ValueError:
+        revogada = _texto_de_norma_revogada(norma, conteudo, anterior)
+        if revogada is None:
+            raise
+        return revogada, True
+
+
+def descobrir_fonte(regra: dict) -> str:
+    """Abre uma página índice e devolve o primeiro link que casa com o padrão
+    (ex.: o PDF mais recente do Código de Normas extrajudicial do TJSC)."""
+    from urllib.parse import urljoin
+    pagina = regra["pagina"]
+    html = baixar(pagina).decode("utf-8", "replace")
+    for m in re.finditer(r'href="([^"]+)"', html):
+        link = m.group(1).replace("&amp;", "&")
+        if re.search(regra["padrao"], link):
+            return urljoin(pagina, link)
+    raise RuntimeError("nenhum link casou com o padrão")
 
 
 AVISO_REVOGADA = (
@@ -491,29 +541,30 @@ def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None
     # bater, fica a cópia com mais histórico (mais trechos tachados).
     erros: list[str] = []
     escolhido: dict | None = None
-    for fonte in ([str(html_local)] if html_local else norma["fontes"]):
+    fontes = [str(html_local)] if html_local else list(norma.get("fontes", []))
+    if norma.get("descobrir") and not html_local:
+        try:
+            fontes.insert(0, descobrir_fonte(norma["descobrir"]))
+        except Exception as e:
+            erros.append(f"descoberta em {norma['descobrir'].get('pagina')}: {e}")
+    for fonte in fontes:
         candidatos: list[dict] = []
         for tentativa in range(1 if html_local else TENTATIVAS_POR_FONTE):
             if tentativa:
                 time.sleep(2)
             try:
-                conteudo = _limpar_original(html_local.read_bytes() if html_local else baixar(fonte))
-                corpo_vigente = html_para_texto(conteudo, manter_revogados=False)
-                try:
-                    conferir(norma, corpo_vigente, corpo_anterior, conteudo)
-                    revogada = False
-                except ValueError:
-                    corpo_vigente = _texto_de_norma_revogada(norma, conteudo, corpo_anterior)
-                    if corpo_vigente is None:
-                        raise
-                    revogada = True
+                conteudo = html_local.read_bytes() if html_local else baixar(fonte)
+                corpo_vigente, revogada = _converter_e_conferir(norma, conteudo, corpo_anterior)
+                if not _e_pdf(conteudo):
+                    conteudo = _limpar_original(conteudo)
             except Exception as e:
                 # Página inexistente ou que não é a norma: passa à próxima fonte
                 # (falhas de rede já foram repetidas dentro de baixar()).
                 erros.append(f"{fonte}: {e}")
                 break
             c = {"fonte": fonte, "conteudo": conteudo, "vigente": corpo_vigente,
-                 "essencia": _essencia(corpo_vigente), "tachados": _tachados(conteudo),
+                 "essencia": _essencia(corpo_vigente),
+                 "tachados": 0 if _e_pdf(conteudo) else _tachados(conteudo),
                  "revogada": revogada}
             candidatos.append(c)
             if essencia_anterior and c["essencia"] == essencia_anterior:
@@ -566,18 +617,26 @@ def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None
                                 + (" e outros." if len(artigos) > 40 else "."))
             registro["ultima_alteracao"] = agora().strftime("%Y-%m-%d")
 
-        corpo_historico = html_para_texto(conteudo, manter_revogados=True)
-        arq_vigente.write_text(cabecalho(norma, fonte, True, escolhido["revogada"]) + corpo_vigente, encoding="utf-8")
-        arq_historico.write_text(cabecalho(norma, fonte, vigente=False) + corpo_historico, encoding="utf-8")
+        eh_pdf = _e_pdf(conteudo)
+        arq_vigente.write_text(cabecalho(norma, fonte, True, escolhido["revogada"], eh_pdf) + corpo_vigente,
+                               encoding="utf-8")
+        if eh_pdf:
+            # PDF não marca trechos revogados com tachado: não há texto-com-revogados
+            arq_historico.unlink(missing_ok=True)
+        else:
+            corpo_historico = html_para_texto(conteudo, manter_revogados=True)
+            arq_historico.write_text(cabecalho(norma, fonte, vigente=False) + corpo_historico, encoding="utf-8")
         if not html_local:
-            arq_original.write_bytes(conteudo)
+            (pasta / "original.html").unlink(missing_ok=True)
+            (pasta / "original.pdf").unlink(missing_ok=True)
+            (pasta / ("original.pdf" if eh_pdf else "original.html")).write_bytes(conteudo)
     else:
         # Mesmo texto: mantém os arquivos guardados como estão (evita trocar
         # de versão de servidor todo dia por diferenças só de formatação).
         corpo_vigente = corpo_anterior
         # Só o cabeçalho mudou (ex.: novo texto explicativo): regrava só ele.
         fonte_guardada = registro.get("fonte") or fonte
-        novo_cab = cabecalho(norma, fonte_guardada, True, escolhido["revogada"])
+        novo_cab = cabecalho(norma, fonte_guardada, True, escolhido["revogada"], _e_pdf(escolhido["conteudo"]))
         if anterior and not anterior.startswith(novo_cab):
             arq_vigente.write_text(novo_cab + corpo_anterior, encoding="utf-8")
             fonte = fonte_guardada

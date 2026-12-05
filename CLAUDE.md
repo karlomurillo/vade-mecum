@@ -8,6 +8,9 @@ Este repositório é a base de legislação do escritório do Dr. Karlo Murillo 
 - Texto vigente: `<esfera>/<id>/texto.md`. Procure com `grep -n` (ex.: `grep -n "^Art\. 51" federal/lei-8245-1991/texto.md`) e leia o trecho inteiro com o Read, incluindo parágrafos, incisos e alíneas até o artigo seguinte.
 - Redação revogada ou anterior: `texto-com-revogados.md` (trechos tachados entre `~~ ~~`) e o histórico do Git (`git log -p -- <arquivo>`; o clone é raso, então busque mais histórico com `git fetch --depth=N` quando precisar de datas antigas).
 - Busca temática em todas as normas: `grep -rn -i "garantia" --include=texto.md .`
+- Pastas: `federal/` (Planalto), `oab/` (Regulamento Geral e Código de Ética), `cnj/` (Provimento 149/2023 — Código Nacional de Normas do Foro Extrajudicial), `sc/` (Códigos de Normas do TJSC, judicial e extrajudicial).
+- Normas vindas de **PDF** (OAB e TJSC): não há `texto-com-revogados.md`. Na OAB, `[n]` no texto remete às "Notas da edição oficial" no fim do arquivo (resolução que alterou, incluiu ou revogou). No TJSC, as alterações aparecem no próprio texto, como "(redação alterada por meio do Provimento n. …)". A divisão em parágrafos é reconstruída do PDF: confira a página do `original.pdf` quando a formatação importar.
+- No CNJ, os artigos são escritos "Art. 1.º"; procure com `grep -n "^Art\. 440\.\?º"`.
 
 ## Regras ao citar
 
@@ -16,7 +19,7 @@ Este repositório é a base de legislação do escritório do Dr. Karlo Murillo 
 - Se `STATUS.md` mostrar ERRO ou coleta antiga para a norma, avise que o texto pode estar desatualizado.
 - Situação **REVOGADA** no `STATUS.md`: a norma foi revogada por inteiro; o `texto.md` traz o último texto só para consulta (fatos, contratos ou editais anteriores). Ao citar, diga que está revogada e por qual norma (a nota de revogação está no início do texto).
 - Normas aprovadas mas ainda fora da coleta estão em `PENDENTES.md` (ex.: Lei Uniforme de Genebra). Para elas, diga **NÃO ENCONTREI** na base.
-- A base é cópia para consulta; o texto oficial é o do Diário Oficial.
+- A base é cópia para consulta; o texto oficial é o da publicação oficial (Diário Oficial, DEOAB, DJe).
 
 ## Manutenção
 
