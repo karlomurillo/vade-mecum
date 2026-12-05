@@ -122,6 +122,8 @@ def baixar(url: str) -> bytes:
             r = sessao.get(url, timeout=90)
             if r.status_code == 200 and r.content:
                 return r.content
+            if r.status_code in (404, 410):  # endereço não existe: não insiste
+                raise RuntimeError(f"HTTP {r.status_code} (página inexistente)")
             ultimo_erro = RuntimeError(f"HTTP {r.status_code}")
         except requests.RequestException as e:
             ultimo_erro = e
@@ -463,12 +465,19 @@ def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None
                 corpo_vigente = html_para_texto(conteudo, manter_revogados=False)
                 conferir(norma, corpo_vigente, corpo_anterior, conteudo)
             except Exception as e:
-                erros.append(f"{fonte} (tentativa {tentativa + 1}): {e}")
-                continue
+                # Página inexistente ou que não é a norma: passa à próxima fonte
+                # (falhas de rede já foram repetidas dentro de baixar()).
+                erros.append(f"{fonte}: {e}")
+                break
             c = {"fonte": fonte, "conteudo": conteudo, "vigente": corpo_vigente,
                  "essencia": _essencia(corpo_vigente), "tachados": _tachados(conteudo)}
             candidatos.append(c)
             if essencia_anterior and c["essencia"] == essencia_anterior:
+                break
+            # Sem versão guardada comparável (norma nova ou programa mudou):
+            # duas cópias iguais bastam; só continua se os servidores divergirem.
+            if not essencia_anterior and len(candidatos) >= 2 and \
+                    candidatos[-1]["essencia"] == candidatos[-2]["essencia"]:
                 break
         if candidatos:
             iguais = [c for c in candidatos if c["essencia"] == essencia_anterior]

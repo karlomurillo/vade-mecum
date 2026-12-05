@@ -63,3 +63,831 @@ normas:
     apelido: Lei Anticorrupção
     fontes:
       - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm
+
+  # ---------------------------------------------------------------- Normas gerais e ações constitucionais
+  - id: dl-4657-1942
+    esfera: federal
+    titulo: Decreto-Lei nº 4.657/1942
+    apelido: "Lei de Introdução às Normas do Direito Brasileiro (LINDB)"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657.htm
+  - id: lei-9784-1999
+    esfera: federal
+    titulo: Lei nº 9.784/1999
+    apelido: "Processo administrativo federal"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l9784compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9784compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9784.htm
+  - id: lei-12016-2009
+    esfera: federal
+    titulo: Lei nº 12.016/2009
+    apelido: "Mandado de segurança"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm
+  - id: lei-7347-1985
+    esfera: federal
+    titulo: Lei nº 7.347/1985
+    apelido: "Ação civil pública"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l7347compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l7347compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l7347.htm
+  - id: lei-4717-1965
+    esfera: federal
+    titulo: Lei nº 4.717/1965
+    apelido: "Ação popular"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l4717compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l4717compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l4717.htm
+  - id: lei-12527-2011
+    esfera: federal
+    titulo: Lei nº 12.527/2011
+    apelido: "Lei de Acesso à Informação"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+  - id: lei-13709-2018
+    esfera: federal
+    titulo: Lei nº 13.709/2018
+    apelido: "Lei Geral de Proteção de Dados (LGPD)"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
+  - id: lei-12965-2014
+    esfera: federal
+    titulo: Lei nº 12.965/2014
+    apelido: "Marco Civil da Internet"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+
+  # ---------------------------------------------------------------- Processo, advocacia e documentos eletrônicos
+  - id: lei-8906-1994
+    esfera: federal
+    titulo: Lei nº 8.906/1994
+    apelido: "Estatuto da Advocacia e da OAB"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l8906compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8906compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8906.htm
+  - id: lei-9099-1995
+    esfera: federal
+    titulo: Lei nº 9.099/1995
+    apelido: "Juizados Especiais Cíveis e Criminais"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l9099compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9099compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9099.htm
+  - id: lei-10259-2001
+    esfera: federal
+    titulo: Lei nº 10.259/2001
+    apelido: "Juizados Especiais Federais"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10259compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10259compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10259.htm
+  - id: lei-12153-2009
+    esfera: federal
+    titulo: Lei nº 12.153/2009
+    apelido: "Juizados Especiais da Fazenda Pública"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12153compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12153compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12153.htm
+  - id: lei-1060-1950
+    esfera: federal
+    titulo: Lei nº 1.060/1950
+    apelido: "Assistência judiciária"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l1060compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l1060compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l1060.htm
+  - id: lei-9307-1996
+    esfera: federal
+    titulo: Lei nº 9.307/1996
+    apelido: "Lei de Arbitragem"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l9307compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9307compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9307.htm
+  - id: lei-13140-2015
+    esfera: federal
+    titulo: Lei nº 13.140/2015
+    apelido: "Lei de Mediação"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13140compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13140compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13140.htm
+  - id: lei-11419-2006
+    esfera: federal
+    titulo: Lei nº 11.419/2006
+    apelido: "Processo judicial eletrônico"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11419compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11419compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11419.htm
+  - id: lei-6830-1980
+    esfera: federal
+    titulo: Lei nº 6.830/1980
+    apelido: "Lei de Execução Fiscal"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l6830compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6830compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6830.htm
+  - id: lei-8009-1990
+    esfera: federal
+    titulo: Lei nº 8.009/1990
+    apelido: "Bem de família"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l8009compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8009compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8009.htm
+  - id: lei-14063-2020
+    esfera: federal
+    titulo: Lei nº 14.063/2020
+    apelido: "Assinaturas eletrônicas"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14063compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14063compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14063.htm
+  - id: mp-2200-2-2001
+    esfera: federal
+    titulo: Medida Provisória nº 2.200-2/2001
+    apelido: "ICP-Brasil (certificado digital)"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm
+
+  # ---------------------------------------------------------------- Consumidor
+  - id: lei-8078-1990
+    esfera: federal
+    titulo: Lei nº 8.078/1990
+    apelido: "Código de Defesa do Consumidor"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8078compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8078.htm
+  - id: decreto-2181-1997
+    esfera: federal
+    titulo: Decreto nº 2.181/1997
+    apelido: "Sistema Nacional de Defesa do Consumidor e sanções administrativas"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/decreto/d2181compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto/d2181compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto/d2181.htm
+  - id: decreto-7962-2013
+    esfera: federal
+    titulo: Decreto nº 7.962/2013
+    apelido: "Comércio eletrônico"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm
+  - id: decreto-11034-2022
+    esfera: federal
+    titulo: Decreto nº 11.034/2022
+    apelido: "Serviço de Atendimento ao Consumidor (SAC)"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11034compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11034compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11034.htm
+  - id: lei-9656-1998
+    esfera: federal
+    titulo: Lei nº 9.656/1998
+    apelido: "Planos de saúde"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l9656compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9656compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9656.htm
+  - id: lei-10741-2003
+    esfera: federal
+    titulo: Lei nº 10.741/2003
+    apelido: "Estatuto da Pessoa Idosa"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/2003/l10741compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/2003/l10741compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/2003/l10741.htm
+  - id: lei-13146-2015
+    esfera: federal
+    titulo: Lei nº 13.146/2015
+    apelido: "Estatuto da Pessoa com Deficiência"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm
+  - id: lei-8137-1990
+    esfera: federal
+    titulo: Lei nº 8.137/1990
+    apelido: "Crimes contra a ordem tributária, econômica e as relações de consumo"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l8137compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8137compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8137.htm
+
+  # ---------------------------------------------------------------- Civil, contratos, imobiliário e cartórios
+  - id: lei-6015-1973
+    esfera: federal
+    titulo: Lei nº 6.015/1973
+    apelido: "Lei de Registros Públicos"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l6015compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6015.htm
+  - id: lei-8935-1994
+    esfera: federal
+    titulo: Lei nº 8.935/1994
+    apelido: "Lei dos Notários e Registradores"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l8935compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8935compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8935.htm
+  - id: lei-4591-1964
+    esfera: federal
+    titulo: Lei nº 4.591/1964
+    apelido: "Condomínio em edificações e incorporações imobiliárias"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l4591compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l4591compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l4591.htm
+  - id: lei-9514-1997
+    esfera: federal
+    titulo: Lei nº 9.514/1997
+    apelido: "Sistema de Financiamento Imobiliário e alienação fiduciária de imóveis"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l9514compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9514compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9514.htm
+  - id: dl-911-1969
+    esfera: federal
+    titulo: Decreto-Lei nº 911/1969
+    apelido: "Alienação fiduciária de bens móveis (busca e apreensão)"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del0911compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del0911compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del0911.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del911compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del911compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del911.htm
+  - id: lei-6766-1979
+    esfera: federal
+    titulo: Lei nº 6.766/1979
+    apelido: "Parcelamento do solo urbano"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l6766compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6766compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6766.htm
+  - id: lei-10257-2001
+    esfera: federal
+    titulo: Lei nº 10.257/2001
+    apelido: "Estatuto da Cidade"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10257compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10257compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10257.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/leis_2001/L10257compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/leis_2001/L10257compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/leis_2001/L10257.htm
+  - id: lei-13465-2017
+    esfera: federal
+    titulo: Lei nº 13.465/2017
+    apelido: "Regularização fundiária (Reurb)"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13465compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13465compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13465.htm
+  - id: lei-15040-2024
+    esfera: federal
+    titulo: Lei nº 15.040/2024
+    apelido: "Contrato de seguro"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15040compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15040compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15040.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L15040compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L15040compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L15040.htm
+  - id: lei-9492-1997
+    esfera: federal
+    titulo: Lei nº 9.492/1997
+    apelido: "Protesto de títulos"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l9492compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9492compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9492.htm
+  - id: lei-6858-1980
+    esfera: federal
+    titulo: Lei nº 6.858/1980
+    apelido: "Pagamento de valores não recebidos em vida (sem inventário)"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l6858compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6858compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6858.htm
+  - id: lei-9503-1997
+    esfera: federal
+    titulo: Lei nº 9.503/1997
+    apelido: "Código de Trânsito Brasileiro"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9503compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9503.htm
+
+  # ---------------------------------------------------------------- Família e sucessões
+  - id: lei-5478-1968
+    esfera: federal
+    titulo: Lei nº 5.478/1968
+    apelido: "Lei de Alimentos"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l5478compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l5478compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l5478.htm
+  - id: lei-11804-2008
+    esfera: federal
+    titulo: Lei nº 11.804/2008
+    apelido: "Alimentos gravídicos"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11804compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11804compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11804.htm
+  - id: lei-8069-1990
+    esfera: federal
+    titulo: Lei nº 8.069/1990
+    apelido: "Estatuto da Criança e do Adolescente (ECA)"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8069compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+  - id: lei-8560-1992
+    esfera: federal
+    titulo: Lei nº 8.560/1992
+    apelido: "Investigação de paternidade"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l8560compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8560compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8560.htm
+  - id: lei-6515-1977
+    esfera: federal
+    titulo: Lei nº 6.515/1977
+    apelido: "Lei do Divórcio"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l6515compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6515compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6515.htm
+  - id: lei-9278-1996
+    esfera: federal
+    titulo: Lei nº 9.278/1996
+    apelido: "União estável"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l9278compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9278compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9278.htm
+  - id: lei-11340-2006
+    esfera: federal
+    titulo: Lei nº 11.340/2006
+    apelido: "Lei Maria da Penha"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm
+  - id: lei-12318-2010
+    esfera: federal
+    titulo: Lei nº 12.318/2010
+    apelido: "Alienação parental"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12318compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12318compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12318.htm
+
+  # ---------------------------------------------------------------- Empresarial e societário
+  - id: lei-6404-1976
+    esfera: federal
+    titulo: Lei nº 6.404/1976
+    apelido: "Lei das Sociedades por Ações"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6404compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6404compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6404.htm
+  - id: lei-8934-1994
+    esfera: federal
+    titulo: Lei nº 8.934/1994
+    apelido: "Registro Público de Empresas Mercantis"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l8934compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8934compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8934.htm
+  - id: lc-123-2006
+    esfera: federal
+    titulo: Lei Complementar nº 123/2006
+    apelido: "Estatuto da Microempresa e da Empresa de Pequeno Porte"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp123compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp123compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp123.htm
+  - id: lei-11101-2005
+    esfera: federal
+    titulo: Lei nº 11.101/2005
+    apelido: "Recuperação judicial e falência"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm
+  - id: lei-13874-2019
+    esfera: federal
+    titulo: Lei nº 13.874/2019
+    apelido: "Lei da Liberdade Econômica"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13874compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13874compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13874.htm
+  - id: lei-5764-1971
+    esfera: federal
+    titulo: Lei nº 5.764/1971
+    apelido: "Lei das Cooperativas"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l5764compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l5764compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l5764.htm
+  - id: lei-7357-1985
+    esfera: federal
+    titulo: Lei nº 7.357/1985
+    apelido: "Lei do Cheque"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l7357compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l7357compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l7357.htm
+  - id: lei-5474-1968
+    esfera: federal
+    titulo: Lei nº 5.474/1968
+    apelido: "Lei da Duplicata"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l5474compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l5474compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l5474.htm
+  - id: decreto-57663-1966
+    esfera: federal
+    titulo: Decreto nº 57.663/1966
+    apelido: "Lei Uniforme de Genebra (letra de câmbio e nota promissória)"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/D57663compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/D57663compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/D57663.htm
+  - id: lei-10931-2004
+    esfera: federal
+    titulo: Lei nº 10.931/2004
+    apelido: "Patrimônio de afetação e cédula de crédito bancário"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.931compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.931compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.931.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10931compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10931compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10931.htm
+  - id: lei-13966-2019
+    esfera: federal
+    titulo: Lei nº 13.966/2019
+    apelido: "Lei de Franquia"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13966compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13966compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13966.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13966compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13966compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13966.htm
+  - id: lei-4886-1965
+    esfera: federal
+    titulo: Lei nº 4.886/1965
+    apelido: "Representação comercial"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l4886compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l4886compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l4886.htm
+  - id: lei-6729-1979
+    esfera: federal
+    titulo: Lei nº 6.729/1979
+    apelido: "Lei Ferrari (concessão comercial de veículos)"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l6729compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6729compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6729.htm
+
+  # ---------------------------------------------------------------- Administrativo e concursos
+  - id: lei-8112-1990
+    esfera: federal
+    titulo: Lei nº 8.112/1990
+    apelido: "Regime jurídico dos servidores públicos federais"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8112compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8112compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8112.htm
+  - id: lei-14133-2021
+    esfera: federal
+    titulo: Lei nº 14.133/2021
+    apelido: "Lei de Licitações e Contratos Administrativos"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14133compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14133compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14133.htm
+  - id: lei-8429-1992
+    esfera: federal
+    titulo: Lei nº 8.429/1992
+    apelido: "Lei de Improbidade Administrativa"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l8429compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8429compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8429.htm
+  - id: lei-14965-2024
+    esfera: federal
+    titulo: Lei nº 14.965/2024
+    apelido: "Normas gerais de concursos públicos"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14965compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14965compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14965.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14965compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14965compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14965.htm
+  - id: lei-15142-2025
+    esfera: federal
+    titulo: Lei nº 15.142/2025
+    apelido: "Cotas raciais em concursos públicos federais"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15142compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15142compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15142.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15142compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15142compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15142.htm
+  - id: decreto-12536-2025
+    esfera: federal
+    titulo: Decreto nº 12.536/2025
+    apelido: "Regulamenta a Lei nº 15.142/2025 (cotas em concursos)"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12536compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12536compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12536.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12536compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12536compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12536.htm
+  - id: lei-12990-2014
+    esfera: federal
+    titulo: Lei nº 12.990/2014
+    apelido: "Cotas raciais em concursos (revogada; aplica-se a editais anteriores à Lei nº 15.142/2025)"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12990compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12990compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12990.htm
+  - id: decreto-9508-2018
+    esfera: federal
+    titulo: Decreto nº 9.508/2018
+    apelido: "Reserva de vagas para pessoas com deficiência em concursos"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9508compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9508compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9508.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9508compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9508compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9508.htm
+  - id: decreto-9739-2019
+    esfera: federal
+    titulo: Decreto nº 9.739/2019
+    apelido: "Concursos públicos federais"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9739compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9739compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9739.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/D9739compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/D9739compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/D9739.htm
+  - id: lei-12288-2010
+    esfera: federal
+    titulo: Lei nº 12.288/2010
+    apelido: "Estatuto da Igualdade Racial"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12288compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12288compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12288.htm
+  - id: decreto-20910-1932
+    esfera: federal
+    titulo: Decreto nº 20.910/1932
+    apelido: "Prescrição quinquenal contra a Fazenda Pública"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/decreto/antigos/d20910compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto/antigos/d20910compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto/antigos/d20910.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto/1930-1949/D20910compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto/1930-1949/D20910compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto/1930-1949/D20910.htm
+  - id: lei-13460-2017
+    esfera: federal
+    titulo: Lei nº 13.460/2017
+    apelido: "Código de Defesa do Usuário do Serviço Público"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm
+
+  # ---------------------------------------------------------------- Tributário
+  - id: lei-5172-1966
+    esfera: federal
+    titulo: Lei nº 5.172/1966
+    apelido: "Código Tributário Nacional"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l5172compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l5172.htm
+  - id: lc-227-2026
+    esfera: federal
+    titulo: Lei Complementar nº 227/2026
+    apelido: "Comitê Gestor do IBS e processo administrativo do IBS"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp227compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp227compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp227.htm
+  - id: lc-87-1996
+    esfera: federal
+    titulo: Lei Complementar nº 87/1996
+    apelido: "Lei Kandir (ICMS)"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp87compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp87compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp87.htm
+  - id: lc-116-2003
+    esfera: federal
+    titulo: Lei Complementar nº 116/2003
+    apelido: "ISS"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp116compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp116compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp116.htm
+  - id: lei-10522-2002
+    esfera: federal
+    titulo: Lei nº 10.522/2002
+    apelido: "CADIN e parcelamento de débitos federais"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/2002/l10522compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/2002/l10522compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/2002/l10522.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/2002/L10522compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/2002/L10522compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/2002/L10522.htm
+  - id: lei-13988-2020
+    esfera: federal
+    titulo: Lei nº 13.988/2020
+    apelido: "Transação tributária"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13988compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13988compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13988.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/L13988compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/L13988compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/L13988.htm
+  - id: lei-8397-1992
+    esfera: federal
+    titulo: Lei nº 8.397/1992
+    apelido: "Medida cautelar fiscal"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l8397compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8397compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8397.htm
+  - id: lei-9430-1996
+    esfera: federal
+    titulo: Lei nº 9.430/1996
+    apelido: "Legislação tributária federal"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l9430compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9430compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9430.htm
+
+  # ---------------------------------------------------------------- Trabalho e previdência
+  - id: dl-5452-1943
+    esfera: federal
+    titulo: Decreto-Lei nº 5.452/1943
+    apelido: "Consolidação das Leis do Trabalho (CLT)"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm
+  - id: lei-605-1949
+    esfera: federal
+    titulo: Lei nº 605/1949
+    apelido: "Repouso semanal remunerado"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l0605compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l0605compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l0605.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l605compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l605compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l605.htm
+  - id: lei-9029-1995
+    esfera: federal
+    titulo: Lei nº 9.029/1995
+    apelido: "Práticas discriminatórias na relação de trabalho"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l9029compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9029compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l9029.htm
+  - id: lei-8036-1990
+    esfera: federal
+    titulo: Lei nº 8.036/1990
+    apelido: "FGTS"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8036compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8036compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8036.htm
+  - id: lei-7998-1990
+    esfera: federal
+    titulo: Lei nº 7.998/1990
+    apelido: "Seguro-desemprego"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l7998compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l7998compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l7998.htm
+  - id: lei-8213-1991
+    esfera: federal
+    titulo: Lei nº 8.213/1991
+    apelido: "Planos de Benefícios da Previdência Social"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8213compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8213compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8213.htm
+  - id: lei-8212-1991
+    esfera: federal
+    titulo: Lei nº 8.212/1991
+    apelido: "Organização e custeio da Seguridade Social"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8212compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8212compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l8212.htm
+  - id: lei-6019-1974
+    esfera: federal
+    titulo: Lei nº 6.019/1974
+    apelido: "Trabalho temporário e terceirização"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/l6019compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6019compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/l6019.htm
+  - id: lc-150-2015
+    esfera: federal
+    titulo: Lei Complementar nº 150/2015
+    apelido: "Contrato de trabalho doméstico"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp150compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp150compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp150.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp150compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp150compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp150.htm
+
+  # ---------------------------------------------------------------- Penal
+  - id: dl-2848-1940
+    esfera: federal
+    titulo: Decreto-Lei nº 2.848/1940
+    apelido: "Código Penal"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848.htm
+  - id: dl-3689-1941
+    esfera: federal
+    titulo: Decreto-Lei nº 3.689/1941
+    apelido: "Código de Processo Penal"
+    fontes:
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilada.htm
+      - https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm
