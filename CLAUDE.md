@@ -8,8 +8,8 @@ Este repositório é a base de legislação do escritório do Dr. Karlo Murillo 
 - Texto vigente: `<esfera>/<id>/texto.md`. Procure o artigo com `grep -nE "^Art\. 51([^0-9]|$)" federal/lei-8245-1991/texto.md` (o padrão serve para "51º", "51.", "51-A", "1.º" e, com ponto de milhar, `"^Art\. 1\.051([^0-9]|$)"`) e leia o trecho inteiro com o Read, incluindo parágrafos, incisos e alíneas até o artigo seguinte.
 - Redação revogada ou anterior: `texto-com-revogados.md` (trechos tachados entre `~~ ~~`) e o histórico do Git (`git log -p -- <arquivo>`; o clone é raso, então busque mais histórico com `git fetch --depth=N` quando precisar de datas antigas).
 - Busca temática em todas as normas: `grep -rn -i "garantia" --include=texto.md .`
-- Pastas: `federal/` (Planalto), `oab/` (Regulamento Geral e Código de Ética), `cnj/` (Provimento 149/2023 — Código Nacional de Normas do Foro Extrajudicial), `sc/` (Códigos de Normas do TJSC, judicial e extrajudicial).
-- Normas vindas de **PDF** (OAB e TJSC): não há `texto-com-revogados.md`. Na OAB, `[n]` no texto remete às "Notas da edição oficial" no fim do arquivo (resolução que alterou, incluiu ou revogou). No TJSC, as alterações aparecem no próprio texto, como "(redação alterada por meio do Provimento n. …)". A divisão em parágrafos é reconstruída do PDF: confira a página do `original.pdf` quando a formatação importar.
+- Pastas: `federal/` (Planalto), `oab/` (Regulamento Geral e Código de Ética), `cnj/` (Provimento 149/2023 — Código Nacional de Normas do Foro Extrajudicial), `sc/` (Constituição e leis do Estado, pela ALESC, e Códigos de Normas do TJSC), `joinville/` (legislação urbanística consolidada pela Prefeitura: Plano Diretor, LOT, EIV).
+- Normas vindas de **PDF** (OAB, TJSC e Prefeitura de Joinville): não há `texto-com-revogados.md`. Na OAB, `[n]` no texto remete às "Notas da edição oficial" no fim do arquivo (resolução que alterou, incluiu ou revogou). No TJSC, as alterações aparecem no próprio texto, como "(redação alterada por meio do Provimento n. …)". A divisão em parágrafos é reconstruída do PDF: confira a página do `original.pdf` quando a formatação importar.
 
 ## Regras ao citar
 
@@ -17,12 +17,12 @@ Este repositório é a base de legislação do escritório do Dr. Karlo Murillo 
 - Se a norma ou o dispositivo não estiver na base, diga **NÃO ENCONTREI** na base e indique onde conferir. Nunca reconstrua o texto de memória.
 - Se `STATUS.md` mostrar ERRO ou coleta antiga para a norma, avise que o texto pode estar desatualizado.
 - Situação **REVOGADA** no `STATUS.md`: a norma foi revogada por inteiro; o `texto.md` traz o último texto só para consulta (fatos, contratos ou editais anteriores). Ao citar, diga que está revogada e por qual norma (a nota de revogação está no início do texto).
-- Normas aprovadas mas ainda fora da coleta estão em `PENDENTES.md` (ex.: Lei Uniforme de Genebra). Para elas, diga **NÃO ENCONTREI** na base.
+- Normas aprovadas mas ainda fora da coleta estão em `PENDENTES.md` (ex.: Lei Uniforme de Genebra, Lei Orgânica de Joinville). Para elas, diga **NÃO ENCONTREI** na base.
+- A base é cópia para consulta; o texto oficial é o da publicação oficial (Diário Oficial, DOE/SC, DOEM Joinville, DEOAB, DJe).
 
 ## Ampliação sob demanda (decisão de 05/12/2026)
 
 A base é uma seleção, não toda a legislação. Ela cresce conforme os casos: quando um trabalho precisar de norma que não está no `STATUS.md`, diga **NÃO ENCONTREI** na base e ofereça incluí-la. Com a concordância do Dr. Karlo, acrescente o bloco no `catalogo.yml` (endereço oficial do Planalto ou do órgão), envie, acompanhe a coleta no GitHub Actions (`gh run watch`) e só então cite o texto, já a partir da base.
-- A base é cópia para consulta; o texto oficial é o da publicação oficial (Diário Oficial, DEOAB, DJe).
 
 ## Manutenção
 

@@ -60,7 +60,7 @@ def _linhas(pagina, corpo: float):
             if not spans:
                 continue
             x0, y0, x1, y1 = linha["bbox"]
-            if not "".join(s["text"] for s in spans).strip():
+            if not re.sub("[\u200b\u200c\u200d\ufeff]", "", "".join(s["text"] for s in spans)).strip():
                 brutas.append({"vazio": True, "top": y0})
                 continue
             brutas.append({"spans": spans, "x0": x0, "x1": x1, "top": y0, "bottom": y1})
@@ -74,6 +74,10 @@ def _linhas(pagina, corpo: float):
             continue
         ultima = next((v for v in reversed(visuais) if not v.get("vazio")), None)
         if ultima and abs(ultima["top"] - l["top"]) < 2.5 and l["x0"] >= ultima["x1"] - 1:
+            # Pedaços separados por distância visível são palavras diferentes
+            # (alguns PDFs gravam cada palavra como uma "linha" própria).
+            if l["x0"] - ultima["x1"] > 1.0:
+                ultima["spans"].append(dict(l["spans"][0], text=" ", flags=0))
             ultima["spans"] += l["spans"]
             ultima["x1"] = max(ultima["x1"], l["x1"])
         else:
@@ -84,7 +88,7 @@ def _linhas(pagina, corpo: float):
         if l.get("vazio"):
             saida.append(l)
             continue
-        normais = [s for s in l["spans"] if s["text"].strip()]
+        normais = [s for s in l["spans"] if re.sub("[\u200b\ufeff]", "", s["text"]).strip()]
         tamanhos = collections.Counter()
         for s in normais:
             tamanhos[round(s["size"], 1)] += len(s["text"].strip())
@@ -92,7 +96,12 @@ def _linhas(pagina, corpo: float):
         texto = ""
         primeira_sobrescrita = False
         for s in l["spans"]:
-            t = s["text"]
+            # Espaços invisíveis (U+200B) dos PDFs da Prefeitura de Joinville:
+            # dois seguidos fazem as vezes de espaço entre palavras
+            # ("potencial​​de"); um só separa pedaços da mesma
+            # expressão ("476​/2017") e é removido.
+            t = re.sub("[​‌‍﻿]{2,}", " ", s["text"])
+            t = re.sub("[​‌‍﻿]", "", t)
             sobrescrito = t.strip() and (s["size"] < dominante * 0.72 or (s["flags"] & 1)) \
                 and re.fullmatch(r"\d{1,4}", t.strip())
             if sobrescrito:
