@@ -1007,14 +1007,14 @@ normas:
   - id: sc-lc-156-1997
     esfera: sc
     titulo: Lei Complementar nº 156/1997 do Estado de Santa Catarina
-    apelido: "Regimento de Custas e Emolumentos (custas judiciais; emolumentos de atos anteriores a 26/3/2020)"
+    apelido: "Regimento de Custas e Emolumentos — REVOGADA pela LC 755/2019; ainda rege os emolumentos de atos extrajudiciais anteriores à LC 755 (art. 101 da LC 755)"
     fontes:
       - https://leis.alesc.sc.gov.br/html/1997/156_1997_lei_complementar.html
 
   - id: sc-lc-219-2001
     esfera: sc
     titulo: Lei Complementar nº 219/2001 do Estado de Santa Catarina
-    apelido: "Tabelas de emolumentos anteriores à LC 755/2019"
+    apelido: "Tabelas de emolumentos — REVOGADA pela LC 755/2019; ainda rege os atos extrajudiciais anteriores à LC 755 (art. 101 da LC 755)"
     fontes:
       - https://leis.alesc.sc.gov.br/html/2001/219_2001_lei_complementar.html
 
@@ -1170,7 +1170,7 @@ normas:
   - id: sc-lei-6063-1982
     esfera: sc
     titulo: Lei nº 6.063/1982 do Estado de Santa Catarina
-    apelido: "Parcelamento do solo urbano"
+    apelido: "Parcelamento do solo urbano — REVOGADA pela Lei 17.492/2018 (art. 52)"
     fontes:
       - https://leis.alesc.sc.gov.br/html/1982/6063_1982_lei.html
 
