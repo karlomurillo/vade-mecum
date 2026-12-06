@@ -1,6 +1,6 @@
 # Situação da base
 
-Última execução: **06/12/2026 00:46** (horário de Brasília).
+Última execução: **06/12/2026 01:00** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
@@ -117,8 +117,8 @@
 | Lei nº 13.136/2004 do Estado de Santa Catarina — ITCMD | `sc/sc-lei-13136-2004` | OK | 2026-12-06 | 2026-12-05 | 19 |
 | Lei nº 10.297/1996 do Estado de Santa Catarina — ICMS | `sc/sc-lei-10297-1996` | OK | 2026-12-06 | 2026-12-05 | 197 |
 | Lei nº 7.543/1988 do Estado de Santa Catarina — IPVA | `sc/sc-lei-7543-1988` | OK | 2026-12-06 | 2026-12-05 | 24 |
-| Lei Complementar nº 156/1997 do Estado de Santa Catarina — Regimento de Custas e Emolumentos (custas judiciais; emolumentos de atos anteriores a 26/3/2020) | `sc/sc-lc-156-1997` | REVOGADA | 2026-12-06 | 2026-12-06 | 70 |
-| Lei Complementar nº 219/2001 do Estado de Santa Catarina — Tabelas de emolumentos anteriores à LC 755/2019 | `sc/sc-lc-219-2001` | REVOGADA | 2026-12-06 | 2026-12-06 | 12 |
+| Lei Complementar nº 156/1997 do Estado de Santa Catarina — Regimento de Custas e Emolumentos — REVOGADA pela LC 755/2019; ainda rege os emolumentos de atos extrajudiciais anteriores à LC 755 (art. 101 da LC 755) | `sc/sc-lc-156-1997` | REVOGADA | 2026-12-06 | 2026-12-06 | 70 |
+| Lei Complementar nº 219/2001 do Estado de Santa Catarina — Tabelas de emolumentos — REVOGADA pela LC 755/2019; ainda rege os atos extrajudiciais anteriores à LC 755 (art. 101 da LC 755) | `sc/sc-lc-219-2001` | REVOGADA | 2026-12-06 | 2026-12-06 | 12 |
 | Lei nº 8.067/1990 do Estado de Santa Catarina — Fundo de Reaparelhamento da Justiça (FRJ) | `sc/sc-lei-8067-1990` | OK | 2026-12-06 | 2026-12-06 | 16 |
 | Lei Complementar nº 339/2006 do Estado de Santa Catarina — Divisão e Organização Judiciárias do Estado | `sc/sc-lc-339-2006` | OK | 2026-12-06 | 2026-12-06 | 82 |
 | Lei Complementar nº 367/2006 do Estado de Santa Catarina — Estatuto da Magistratura do Estado de Santa Catarina | `sc/sc-lc-367-2006` | OK | 2026-12-06 | 2026-12-06 | 139 |
@@ -138,7 +138,7 @@
 | Lei Complementar nº 465/2009 do Estado de Santa Catarina — Tribunal Administrativo Tributário (processo administrativo tributário) | `sc/sc-lc-465-2009` | OK | 2026-12-06 | 2026-12-06 | 59 |
 | Lei nº 19.609/2025 do Estado de Santa Catarina — PROCON-SC e Fundo Estadual de Defesa do Consumidor | `sc/sc-lei-19609-2025` | OK | 2026-12-06 | 2026-12-06 | 32 |
 | Lei nº 14.675/2009 do Estado de Santa Catarina — Código Estadual do Meio Ambiente | `sc/sc-lei-14675-2009` | OK | 2026-12-06 | 2026-12-06 | 389 |
-| Lei nº 6.063/1982 do Estado de Santa Catarina — Parcelamento do solo urbano | `sc/sc-lei-6063-1982` | REVOGADA | 2026-12-06 | 2026-12-06 | 18 |
+| Lei nº 6.063/1982 do Estado de Santa Catarina — Parcelamento do solo urbano — REVOGADA pela Lei 17.492/2018 (art. 52) | `sc/sc-lei-6063-1982` | REVOGADA | 2026-12-06 | 2026-12-06 | 18 |
 | Lei nº 17.492/2018 do Estado de Santa Catarina — Responsabilidade territorial urbana, parcelamento do solo e novas modalidades urbanísticas | `sc/sc-lei-17492-2018` | OK | 2026-12-06 | 2026-12-06 | 44 |
 | Lei nº 6.320/1983 do Estado de Santa Catarina — Normas gerais de saúde (Código Sanitário estadual) | `sc/sc-lei-6320-1983` | OK | 2026-12-06 | 2026-12-06 | 76 |
 | Lei Complementar nº 620/2022 do Município de Joinville — Plano Diretor de Desenvolvimento Sustentável (PDDS) | `joinville/joinville-lc-620-2022` | OK | 2026-12-06 | 2026-12-05 | 150 |

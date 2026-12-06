@@ -1,4 +1,4 @@
-# Lei Complementar nº 219/2001 do Estado de Santa Catarina (Tabelas de emolumentos anteriores à LC 755/2019)
+# Lei Complementar nº 219/2001 do Estado de Santa Catarina (Tabelas de emolumentos — REVOGADA pela LC 755/2019; ainda rege os atos extrajudiciais anteriores à LC 755 (art. 101 da LC 755))
 
 > Fonte oficial: https://leis.alesc.sc.gov.br/html/2001/219_2001_lei_complementar.html
 > Norma revogada: último texto da compilação oficial, sem as marcas de tachado, só para consulta. Ver o aviso abaixo.

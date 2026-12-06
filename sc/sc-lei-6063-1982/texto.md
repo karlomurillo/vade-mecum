@@ -1,4 +1,4 @@
-# Lei nº 6.063/1982 do Estado de Santa Catarina (Parcelamento do solo urbano)
+# Lei nº 6.063/1982 do Estado de Santa Catarina (Parcelamento do solo urbano — REVOGADA pela Lei 17.492/2018 (art. 52))
 
 > Fonte oficial: https://leis.alesc.sc.gov.br/html/1982/6063_1982_lei.html
 > Norma revogada: último texto da compilação oficial, sem as marcas de tachado, só para consulta. Ver o aviso abaixo.

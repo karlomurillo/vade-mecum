@@ -1,4 +1,4 @@
-# Lei Complementar nº 156/1997 do Estado de Santa Catarina (Regimento de Custas e Emolumentos (custas judiciais; emolumentos de atos anteriores a 26/3/2020))
+# Lei Complementar nº 156/1997 do Estado de Santa Catarina (Regimento de Custas e Emolumentos — REVOGADA pela LC 755/2019; ainda rege os emolumentos de atos extrajudiciais anteriores à LC 755 (art. 101 da LC 755))
 
 > Fonte oficial: https://leis.alesc.sc.gov.br/html/1997/156_1997_lei_complementar.html
 > Norma revogada: último texto da compilação oficial, sem as marcas de tachado, só para consulta. Ver o aviso abaixo.
