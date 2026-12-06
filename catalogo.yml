@@ -1100,6 +1100,7 @@ normas:
       - https://leis.alesc.sc.gov.br/html/1983/6218_1983_lei.html
 
   - id: sc-lei-18781-2023
+    min_caracteres: 600   # lei de 3 artigos
     esfera: sc
     titulo: Lei nº 18.781/2023 do Estado de Santa Catarina
     apelido: "Suspensão dos prazos dos processos administrativos estaduais de 20 de dezembro a 20 de janeiro"
@@ -1108,6 +1109,7 @@ normas:
       - https://legislacao.sef.sc.gov.br/html/Leis/2023/Lei_23_18781.htm
 
   - id: sc-lei-19030-2024
+    min_caracteres: 600   # lei de 3 artigos
     esfera: sc
     titulo: Lei nº 19.030/2024 do Estado de Santa Catarina
     apelido: "Contagem em dias úteis dos prazos dos processos administrativos estaduais"

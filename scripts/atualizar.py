@@ -399,7 +399,8 @@ def _texto_de_norma_revogada(norma: dict, conteudo: bytes, anterior: str | None)
 def conferir(norma: dict, texto: str, anterior: str | None, html: bytes = b"") -> None:
     """Recusa páginas que não parecem ser a norma (erro, bloqueio, captcha)
     e conversões que perderam parte do texto."""
-    if len(texto) < 2000:
+    minimo = norma.get("min_caracteres", 2000)
+    if len(texto) < minimo:
         raise ValueError(f"texto curto demais ({len(texto)} caracteres)")
     artigos = sum(1 for l in texto.splitlines() if RE_ARTIGO.match(l))
     if artigos < 3:
