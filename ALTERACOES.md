@@ -3,6 +3,8 @@
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
 ## 2026-12-06
+- **Lei nº 19.030/2024 do Estado de Santa Catarina (Contagem em dias úteis dos prazos dos processos administrativos estaduais)** — incluída na base.
+- **Lei nº 18.781/2023 do Estado de Santa Catarina (Suspensão dos prazos dos processos administrativos estaduais de 20 de dezembro a 20 de janeiro)** — incluída na base.
 - **Lei nº 6.320/1983 do Estado de Santa Catarina (Normas gerais de saúde (Código Sanitário estadual))** — incluída na base.
 - **Lei nº 17.492/2018 do Estado de Santa Catarina (Responsabilidade territorial urbana, parcelamento do solo e novas modalidades urbanísticas)** — incluída na base.
 - **Lei nº 6.063/1982 do Estado de Santa Catarina (Parcelamento do solo urbano)** — incluída na base.

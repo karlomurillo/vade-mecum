@@ -1,18 +1,18 @@
 # Situação da base
 
-Última execução: **06/12/2026 00:20** (horário de Brasília).
+Última execução: **06/12/2026 00:46** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
-| Constituição da República Federativa do Brasil de 1988 — CF/88 | `federal/constituicao-1988` | OK | 2026-12-05 | 2026-12-04 | 428 |
-| Lei nº 10.406, de 10 de janeiro de 2002 — Código Civil | `federal/lei-10406-2002` | OK | 2026-12-05 | 2026-12-04 | 2083 |
-| Lei nº 13.105, de 16 de março de 2015 — Código de Processo Civil | `federal/lei-13105-2015` | OK | 2026-12-05 | 2026-12-04 | 1074 |
-| Lei nº 8.245, de 18 de outubro de 1991 — Lei do Inquilinato | `federal/lei-8245-1991` | OK | 2026-12-05 | 2026-12-04 | 91 |
-| Lei Complementar nº 214, de 16 de janeiro de 2025 — Regulamentação da Reforma Tributária (IBS, CBS e IS) | `federal/lc-214-2025` | OK | 2026-12-05 | 2026-12-04 | 580 |
-| Lei nº 11.196, de 21 de novembro de 2005 — Lei do Bem | `federal/lei-11196-2005` | OK | 2026-12-05 | 2026-12-04 | 153 |
-| Lei nº 12.846, de 1º de agosto de 2013 — Lei Anticorrupção | `federal/lei-12846-2013` | OK | 2026-12-05 | 2026-12-04 | 31 |
-| Decreto-Lei nº 4.657/1942 — Lei de Introdução às Normas do Direito Brasileiro (LINDB) | `federal/dl-4657-1942` | OK | 2026-12-05 | 2026-12-05 | 30 |
-| Lei nº 9.784/1999 — Processo administrativo federal | `federal/lei-9784-1999` | OK | 2026-12-05 | 2026-12-05 | 80 |
+| Constituição da República Federativa do Brasil de 1988 — CF/88 | `federal/constituicao-1988` | OK | 2026-12-06 | 2026-12-04 | 428 |
+| Lei nº 10.406, de 10 de janeiro de 2002 — Código Civil | `federal/lei-10406-2002` | OK | 2026-12-06 | 2026-12-04 | 2083 |
+| Lei nº 13.105, de 16 de março de 2015 — Código de Processo Civil | `federal/lei-13105-2015` | OK | 2026-12-06 | 2026-12-04 | 1074 |
+| Lei nº 8.245, de 18 de outubro de 1991 — Lei do Inquilinato | `federal/lei-8245-1991` | OK | 2026-12-06 | 2026-12-04 | 91 |
+| Lei Complementar nº 214, de 16 de janeiro de 2025 — Regulamentação da Reforma Tributária (IBS, CBS e IS) | `federal/lc-214-2025` | OK | 2026-12-06 | 2026-12-04 | 580 |
+| Lei nº 11.196, de 21 de novembro de 2005 — Lei do Bem | `federal/lei-11196-2005` | OK | 2026-12-06 | 2026-12-04 | 153 |
+| Lei nº 12.846, de 1º de agosto de 2013 — Lei Anticorrupção | `federal/lei-12846-2013` | OK | 2026-12-06 | 2026-12-04 | 31 |
+| Decreto-Lei nº 4.657/1942 — Lei de Introdução às Normas do Direito Brasileiro (LINDB) | `federal/dl-4657-1942` | OK | 2026-12-06 | 2026-12-05 | 30 |
+| Lei nº 9.784/1999 — Processo administrativo federal | `federal/lei-9784-1999` | OK | 2026-12-06 | 2026-12-05 | 80 |
 | Lei nº 12.016/2009 — Mandado de segurança | `federal/lei-12016-2009` | OK | 2026-12-06 | 2026-12-05 | 29 |
 | Lei nº 7.347/1985 — Ação civil pública | `federal/lei-7347-1985` | OK | 2026-12-06 | 2026-12-05 | 23 |
 | Lei nº 4.717/1965 — Ação popular | `federal/lei-4717-1965` | OK | 2026-12-06 | 2026-12-05 | 22 |
@@ -130,8 +130,8 @@
 | Lei nº 6.844/1986 do Estado de Santa Catarina — Estatuto do Magistério Público Estadual | `sc/sc-lei-6844-1986` | OK | 2026-12-06 | 2026-12-06 | 184 |
 | Lei nº 6.843/1986 do Estado de Santa Catarina — Estatuto da Polícia Civil do Estado | `sc/sc-lei-6843-1986` | OK | 2026-12-06 | 2026-12-06 | 245 |
 | Lei nº 6.218/1983 do Estado de Santa Catarina — Estatuto dos Policiais Militares do Estado | `sc/sc-lei-6218-1983` | OK | 2026-12-06 | 2026-12-06 | 159 |
-| Lei nº 18.781/2023 do Estado de Santa Catarina — Suspensão dos prazos dos processos administrativos estaduais de 20 de dezembro a 20 de janeiro | `sc/sc-lei-18781-2023` | ⚠️ ERRO | — | — | — |
-| Lei nº 19.030/2024 do Estado de Santa Catarina — Contagem em dias úteis dos prazos dos processos administrativos estaduais | `sc/sc-lei-19030-2024` | ⚠️ ERRO | — | — | — |
+| Lei nº 18.781/2023 do Estado de Santa Catarina — Suspensão dos prazos dos processos administrativos estaduais de 20 de dezembro a 20 de janeiro | `sc/sc-lei-18781-2023` | OK | 2026-12-06 | 2026-12-06 | 3 |
+| Lei nº 19.030/2024 do Estado de Santa Catarina — Contagem em dias úteis dos prazos dos processos administrativos estaduais | `sc/sc-lei-19030-2024` | OK | 2026-12-06 | 2026-12-06 | 3 |
 | Lei nº 3.938/1966 do Estado de Santa Catarina — Normas de legislação tributária estadual (inclui contencioso e dívida ativa) | `sc/sc-lei-3938-1966` | OK | 2026-12-06 | 2026-12-06 | 184 |
 | Lei nº 5.983/1981 do Estado de Santa Catarina — Infrações à legislação tributária e penalidades | `sc/sc-lei-5983-1981` | OK | 2026-12-06 | 2026-12-06 | 33 |
 | Lei nº 7.541/1988 do Estado de Santa Catarina — Taxas estaduais (inclui taxa judiciária e de serviços gerais) | `sc/sc-lei-7541-1988` | OK | 2026-12-06 | 2026-12-06 | 20 |
@@ -144,8 +144,3 @@
 | Lei Complementar nº 620/2022 do Município de Joinville — Plano Diretor de Desenvolvimento Sustentável (PDDS) | `joinville/joinville-lc-620-2022` | OK | 2026-12-06 | 2026-12-05 | 150 |
 | Lei Complementar nº 470/2017 do Município de Joinville — Lei de Ordenamento Territorial (LOT) — texto da lei, sem os anexos | `joinville/joinville-lc-470-2017` | OK | 2026-12-06 | 2026-12-05 | 113 |
 | Lei Complementar nº 336/2011 do Município de Joinville — Estudo Prévio de Impacto de Vizinhança (EIV) | `joinville/joinville-lc-336-2011` | OK | 2026-12-06 | 2026-12-05 | 12 |
-
-## Erros da última execução
-
-- `sc-lei-18781-2023`: https://leis.alesc.sc.gov.br/html/2023/18781_2023_lei.html: texto curto demais (1296 caracteres) | https://legislacao.sef.sc.gov.br/html/Leis/2023/Lei_23_18781.htm: texto curto demais (1213 caracteres)
-- `sc-lei-19030-2024`: https://leis.alesc.sc.gov.br/html/2024/19030_2024_lei.html: texto curto demais (1000 caracteres) | https://legislacao.sef.sc.gov.br/html/Leis/2024/lei_24_19030.htm: texto curto demais (912 caracteres)
