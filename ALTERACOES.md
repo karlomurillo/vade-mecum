@@ -2,6 +2,30 @@
 
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
+## 2026-12-06
+- **Lei nº 6.320/1983 do Estado de Santa Catarina (Normas gerais de saúde (Código Sanitário estadual))** — incluída na base.
+- **Lei nº 17.492/2018 do Estado de Santa Catarina (Responsabilidade territorial urbana, parcelamento do solo e novas modalidades urbanísticas)** — incluída na base.
+- **Lei nº 6.063/1982 do Estado de Santa Catarina (Parcelamento do solo urbano)** — incluída na base.
+- **Lei nº 14.675/2009 do Estado de Santa Catarina (Código Estadual do Meio Ambiente)** — incluída na base.
+- **Lei nº 19.609/2025 do Estado de Santa Catarina (PROCON-SC e Fundo Estadual de Defesa do Consumidor)** — incluída na base.
+- **Lei Complementar nº 465/2009 do Estado de Santa Catarina (Tribunal Administrativo Tributário (processo administrativo tributário))** — incluída na base.
+- **Lei nº 7.541/1988 do Estado de Santa Catarina (Taxas estaduais (inclui taxa judiciária e de serviços gerais))** — incluída na base.
+- **Lei nº 5.983/1981 do Estado de Santa Catarina (Infrações à legislação tributária e penalidades)** — incluída na base.
+- **Lei nº 3.938/1966 do Estado de Santa Catarina (Normas de legislação tributária estadual (inclui contencioso e dívida ativa))** — incluída na base.
+- **Lei nº 6.218/1983 do Estado de Santa Catarina (Estatuto dos Policiais Militares do Estado)** — incluída na base.
+- **Lei nº 6.843/1986 do Estado de Santa Catarina (Estatuto da Polícia Civil do Estado)** — incluída na base.
+- **Lei nº 6.844/1986 do Estado de Santa Catarina (Estatuto do Magistério Público Estadual)** — incluída na base.
+- **Lei Complementar nº 412/2008 do Estado de Santa Catarina (Regime Próprio de Previdência dos Servidores do Estado (RPPS/SC — IPREV))** — incluída na base.
+- **Lei Complementar nº 491/2010 do Estado de Santa Catarina (Estatuto Jurídico Disciplinar (processo administrativo disciplinar) da Administração Direta e Indireta)** — incluída na base.
+- **Lei Complementar nº 317/2005 do Estado de Santa Catarina (Lei Orgânica da Procuradoria-Geral do Estado)** — incluída na base.
+- **Lei Complementar nº 738/2019 do Estado de Santa Catarina (Lei Orgânica do Ministério Público de Santa Catarina)** — incluída na base.
+- **Lei Complementar nº 575/2012 do Estado de Santa Catarina (Defensoria Pública do Estado de Santa Catarina)** — incluída na base.
+- **Lei Complementar nº 367/2006 do Estado de Santa Catarina (Estatuto da Magistratura do Estado de Santa Catarina)** — incluída na base.
+- **Lei Complementar nº 339/2006 do Estado de Santa Catarina (Divisão e Organização Judiciárias do Estado)** — incluída na base.
+- **Lei nº 8.067/1990 do Estado de Santa Catarina (Fundo de Reaparelhamento da Justiça (FRJ))** — incluída na base.
+- **Lei Complementar nº 219/2001 do Estado de Santa Catarina (Tabelas de emolumentos anteriores à LC 755/2019)** — incluída na base.
+- **Lei Complementar nº 156/1997 do Estado de Santa Catarina (Regimento de Custas e Emolumentos (custas judiciais; emolumentos de atos anteriores a 26/3/2020))** — incluída na base.
+
 ## 2026-12-05
 - **Decreto nº 57.663/1966 (Lei Uniforme de Genebra — letras de câmbio e notas promissórias (Anexos I e II transcritos e conferidos do D.O.U.))** — incluída na base (transcrição conferida do Diário Oficial).
 - **Lei Complementar nº 336/2011 do Município de Joinville (Estudo Prévio de Impacto de Vizinhança (EIV))** — incluída na base.
