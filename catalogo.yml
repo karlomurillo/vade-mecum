@@ -1002,6 +1002,190 @@ normas:
     fontes:
       - https://leis.alesc.sc.gov.br/html/1988/7543_1988_lei.html
 
+  # --- 2ª etapa (05/12/2026): custas, cartórios e Judiciário
+
+  - id: sc-lc-156-1997
+    esfera: sc
+    titulo: Lei Complementar nº 156/1997 do Estado de Santa Catarina
+    apelido: "Regimento de Custas e Emolumentos (custas judiciais; emolumentos de atos anteriores a 26/3/2020)"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/1997/156_1997_lei_complementar.html
+
+  - id: sc-lc-219-2001
+    esfera: sc
+    titulo: Lei Complementar nº 219/2001 do Estado de Santa Catarina
+    apelido: "Tabelas de emolumentos anteriores à LC 755/2019"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/2001/219_2001_lei_complementar.html
+
+  - id: sc-lei-8067-1990
+    esfera: sc
+    titulo: Lei nº 8.067/1990 do Estado de Santa Catarina
+    apelido: "Fundo de Reaparelhamento da Justiça (FRJ)"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/1990/8067_1990_lei.html
+
+  - id: sc-lc-339-2006
+    esfera: sc
+    titulo: Lei Complementar nº 339/2006 do Estado de Santa Catarina
+    apelido: "Divisão e Organização Judiciárias do Estado"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/2006/339_2006_lei_complementar.html
+
+  - id: sc-lc-367-2006
+    esfera: sc
+    titulo: Lei Complementar nº 367/2006 do Estado de Santa Catarina
+    apelido: "Estatuto da Magistratura do Estado de Santa Catarina"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/2006/367_2006_lei_complementar.html
+
+  # --- Defensoria, Ministério Público e Procuradoria do Estado
+
+  - id: sc-lc-575-2012
+    esfera: sc
+    titulo: Lei Complementar nº 575/2012 do Estado de Santa Catarina
+    apelido: "Defensoria Pública do Estado de Santa Catarina"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/2012/575_2012_lei_complementar.html
+
+  - id: sc-lc-738-2019
+    esfera: sc
+    titulo: Lei Complementar nº 738/2019 do Estado de Santa Catarina
+    apelido: "Lei Orgânica do Ministério Público de Santa Catarina"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/2019/738_2019_lei_complementar.html
+
+  - id: sc-lc-317-2005
+    esfera: sc
+    titulo: Lei Complementar nº 317/2005 do Estado de Santa Catarina
+    apelido: "Lei Orgânica da Procuradoria-Geral do Estado"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/2005/317_2005_lei_complementar.html
+
+  # --- Administrativo e servidores
+
+  - id: sc-lc-491-2010
+    esfera: sc
+    titulo: Lei Complementar nº 491/2010 do Estado de Santa Catarina
+    apelido: "Estatuto Jurídico Disciplinar (processo administrativo disciplinar) da Administração Direta e Indireta"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/2010/491_2010_lei_complementar.html
+
+  - id: sc-lc-412-2008
+    esfera: sc
+    titulo: Lei Complementar nº 412/2008 do Estado de Santa Catarina
+    apelido: "Regime Próprio de Previdência dos Servidores do Estado (RPPS/SC — IPREV)"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/2008/412_2008_lei_complementar.html
+
+  - id: sc-lei-6844-1986
+    esfera: sc
+    titulo: Lei nº 6.844/1986 do Estado de Santa Catarina
+    apelido: "Estatuto do Magistério Público Estadual"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/1986/6844_1986_lei.html
+
+  - id: sc-lei-6843-1986
+    esfera: sc
+    titulo: Lei nº 6.843/1986 do Estado de Santa Catarina
+    apelido: "Estatuto da Polícia Civil do Estado"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/1986/6843_1986_lei.html
+
+  - id: sc-lei-6218-1983
+    esfera: sc
+    titulo: Lei nº 6.218/1983 do Estado de Santa Catarina
+    apelido: "Estatuto dos Policiais Militares do Estado"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/1983/6218_1983_lei.html
+
+  - id: sc-lei-18781-2023
+    esfera: sc
+    titulo: Lei nº 18.781/2023 do Estado de Santa Catarina
+    apelido: "Suspensão dos prazos dos processos administrativos estaduais de 20 de dezembro a 20 de janeiro"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/2023/18781_2023_lei.html
+      - https://legislacao.sef.sc.gov.br/html/Leis/2023/Lei_23_18781.htm
+
+  - id: sc-lei-19030-2024
+    esfera: sc
+    titulo: Lei nº 19.030/2024 do Estado de Santa Catarina
+    apelido: "Contagem em dias úteis dos prazos dos processos administrativos estaduais"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/2024/19030_2024_lei.html
+      - https://legislacao.sef.sc.gov.br/html/Leis/2024/lei_24_19030.htm
+
+  # --- Tributário estadual
+
+  - id: sc-lei-3938-1966
+    esfera: sc
+    titulo: Lei nº 3.938/1966 do Estado de Santa Catarina
+    apelido: "Normas de legislação tributária estadual (inclui contencioso e dívida ativa)"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/1966/3938_1966_lei.html
+      - https://legislacao.sef.sc.gov.br/html/Leis/1966/Lei_66_3938.htm
+
+  - id: sc-lei-5983-1981
+    esfera: sc
+    titulo: Lei nº 5.983/1981 do Estado de Santa Catarina
+    apelido: "Infrações à legislação tributária e penalidades"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/1981/5983_1981_lei.html
+
+  - id: sc-lei-7541-1988
+    esfera: sc
+    titulo: Lei nº 7.541/1988 do Estado de Santa Catarina
+    apelido: "Taxas estaduais (inclui taxa judiciária e de serviços gerais)"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/1988/7541_1988_lei.html
+
+  - id: sc-lc-465-2009
+    esfera: sc
+    titulo: Lei Complementar nº 465/2009 do Estado de Santa Catarina
+    apelido: "Tribunal Administrativo Tributário (processo administrativo tributário)"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/2009/465_2009_lei_complementar.html
+      - https://legislacao.sef.sc.gov.br/html/Leis/2009/Lc_09_465.htm
+
+  # --- Consumidor
+
+  - id: sc-lei-19609-2025
+    esfera: sc
+    titulo: Lei nº 19.609/2025 do Estado de Santa Catarina
+    apelido: "PROCON-SC e Fundo Estadual de Defesa do Consumidor"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/2025/19609_2025_lei.html
+
+  # --- Meio ambiente, urbanismo e saúde
+
+  - id: sc-lei-14675-2009
+    esfera: sc
+    titulo: Lei nº 14.675/2009 do Estado de Santa Catarina
+    apelido: "Código Estadual do Meio Ambiente"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/2009/14675_2009_lei.html
+
+  - id: sc-lei-6063-1982
+    esfera: sc
+    titulo: Lei nº 6.063/1982 do Estado de Santa Catarina
+    apelido: "Parcelamento do solo urbano"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/1982/6063_1982_lei.html
+
+  - id: sc-lei-17492-2018
+    esfera: sc
+    titulo: Lei nº 17.492/2018 do Estado de Santa Catarina
+    apelido: "Responsabilidade territorial urbana, parcelamento do solo e novas modalidades urbanísticas"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/2018/17492_2018_lei.html
+
+  - id: sc-lei-6320-1983
+    esfera: sc
+    titulo: Lei nº 6.320/1983 do Estado de Santa Catarina
+    apelido: "Normas gerais de saúde (Código Sanitário estadual)"
+    fontes:
+      - https://leis.alesc.sc.gov.br/html/1983/6320_1983_lei.html
+
   # ================================================================ Joinville
   # A Prefeitura mantém atualizada, em PDF consolidado, a legislação
   # urbanística; o nome do arquivo muda a cada atualização, por isso o
