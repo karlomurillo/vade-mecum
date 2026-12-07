@@ -1,6 +1,6 @@
 # Lei nº 18.781/2023 do Estado de Santa Catarina (Suspensão dos prazos dos processos administrativos estaduais de 20 de dezembro a 20 de janeiro)
 
-> Fonte oficial: https://leis.alesc.sc.gov.br/html/2023/18781_2023_lei.html
+> Fonte oficial: https://legislacao.sef.sc.gov.br/html/Leis/2023/Lei_23_18781.htm
 > Texto integral da compilação oficial. Trechos tachados (revogados ou com redação anterior) aparecem entre ~~ ~~.
 > Cópia para consulta. Não substitui a publicação oficial (Diário Oficial, DEOAB, DJe).
 
@@ -8,13 +8,7 @@
 
 LEI Nº 18.781, DE 18 DE DEZEMBRO DE 2023
 
-Procedência: Governamental
-
-Natureza: PL./0366/2023
-
-DOE: 22.167 de 19/12/2023
-
-Fonte: ALESC/GCAN.
+DOE de 19.12.23
 
 Dispõe sobre a suspensão de prazos dos processos e procedimentos administrativos no âmbito da Administração Pública Estadual.
 
