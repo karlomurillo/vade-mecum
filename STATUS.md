@@ -1,6 +1,6 @@
 # Situação da base
 
-Última execução: **08/12/2026 04:07** (horário de Brasília).
+Última execução: **08/12/2026 18:36** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
@@ -150,28 +150,28 @@
 - `sc-constituicao-1989`: https://leis.alesc.sc.gov.br/ato-normativo/legislativo/52785: poucos artigos encontrados (0)
 - `sc-lei-6745-1985`: https://leis.alesc.sc.gov.br/html/1985/6745_1985_lei.html: poucos artigos encontrados (0)
 - `sc-lei-17292-2017`: https://leis.alesc.sc.gov.br/html/2017/17292_2017_lei.html: poucos artigos encontrados (0)
-- `sc-lc-755-2019`: https://leis.alesc.sc.gov.br/html/2019/755_2019_lei_complementar.html: texto curto demais (1394 caracteres)
+- `sc-lc-755-2019`: https://leis.alesc.sc.gov.br/html/2019/755_2019_lei_complementar.html: texto curto demais (1374 caracteres)
 - `sc-lei-17654-2018`: https://leis.alesc.sc.gov.br/html/2018/17654_2018_lei.html: texto curto demais (1149 caracteres)
 - `sc-lei-5624-1979`: https://leis.alesc.sc.gov.br/html/1979/5624_1979_lei.html: texto curto demais (1178 caracteres)
-- `sc-lei-10297-1996`: https://leis.alesc.sc.gov.br/html/1996/10297_1996_lei.html: texto curto demais (1750 caracteres)
-- `sc-lei-7543-1988`: https://leis.alesc.sc.gov.br/html/1988/7543_1988_lei.html: texto curto demais (1451 caracteres)
+- `sc-lei-10297-1996`: https://leis.alesc.sc.gov.br/html/1996/10297_1996_lei.html: texto curto demais (1973 caracteres)
+- `sc-lei-7543-1988`: https://leis.alesc.sc.gov.br/html/1988/7543_1988_lei.html: texto curto demais (1474 caracteres)
 - `sc-lc-156-1997`: https://leis.alesc.sc.gov.br/html/1997/156_1997_lei_complementar.html: texto curto demais (1402 caracteres)
-- `sc-lc-219-2001`: https://leis.alesc.sc.gov.br/html/2001/219_2001_lei_complementar.html: texto curto demais (1412 caracteres)
+- `sc-lc-219-2001`: https://leis.alesc.sc.gov.br/html/2001/219_2001_lei_complementar.html: texto curto demais (1498 caracteres)
 - `sc-lei-8067-1990`: https://leis.alesc.sc.gov.br/html/1990/8067_1990_lei.html: texto curto demais (1513 caracteres)
 - `sc-lc-339-2006`: https://leis.alesc.sc.gov.br/html/2006/339_2006_lei_complementar.html: texto curto demais (1240 caracteres)
 - `sc-lc-367-2006`: https://leis.alesc.sc.gov.br/html/2006/367_2006_lei_complementar.html: texto curto demais (1166 caracteres)
-- `sc-lc-575-2012`: https://leis.alesc.sc.gov.br/html/2012/575_2012_lei_complementar.html: texto curto demais (1441 caracteres)
+- `sc-lc-575-2012`: https://leis.alesc.sc.gov.br/html/2012/575_2012_lei_complementar.html: texto curto demais (1465 caracteres)
 - `sc-lc-738-2019`: https://leis.alesc.sc.gov.br/html/2019/738_2019_lei_complementar.html: poucos artigos encontrados (0)
-- `sc-lc-317-2005`: https://leis.alesc.sc.gov.br/html/2005/317_2005_lei_complementar.html: texto curto demais (1600 caracteres)
+- `sc-lc-317-2005`: https://leis.alesc.sc.gov.br/html/2005/317_2005_lei_complementar.html: texto curto demais (1784 caracteres)
 - `sc-lc-491-2010`: https://leis.alesc.sc.gov.br/html/2010/491_2010_lei_complementar.html: texto curto demais (1312 caracteres)
 - `sc-lc-412-2008`: https://leis.alesc.sc.gov.br/html/2008/412_2008_lei_complementar.html: poucos artigos encontrados (0)
-- `sc-lei-6844-1986`: https://leis.alesc.sc.gov.br/html/1986/6844_1986_lei.html: texto curto demais (1777 caracteres)
-- `sc-lei-6843-1986`: https://leis.alesc.sc.gov.br/html/1986/6843_1986_lei.html: texto curto demais (1782 caracteres)
-- `sc-lei-6218-1983`: https://leis.alesc.sc.gov.br/html/1983/6218_1983_lei.html: texto curto demais (1679 caracteres)
-- `sc-lei-5983-1981`: https://leis.alesc.sc.gov.br/html/1981/5983_1981_lei.html: texto curto demais (1315 caracteres)
+- `sc-lei-6844-1986`: https://leis.alesc.sc.gov.br/html/1986/6844_1986_lei.html: poucos artigos encontrados (1)
+- `sc-lei-6843-1986`: https://leis.alesc.sc.gov.br/html/1986/6843_1986_lei.html: poucos artigos encontrados (0)
+- `sc-lei-6218-1983`: https://leis.alesc.sc.gov.br/html/1983/6218_1983_lei.html: poucos artigos encontrados (0)
+- `sc-lei-5983-1981`: https://leis.alesc.sc.gov.br/html/1981/5983_1981_lei.html: texto curto demais (1363 caracteres)
 - `sc-lei-7541-1988`: https://leis.alesc.sc.gov.br/html/1988/7541_1988_lei.html: poucos artigos encontrados (0)
 - `sc-lei-19609-2025`: https://leis.alesc.sc.gov.br/html/2025/19609_2025_lei.html: texto curto demais (1414 caracteres)
 - `sc-lei-14675-2009`: https://leis.alesc.sc.gov.br/html/2009/14675_2009_lei.html: poucos artigos encontrados (0)
-- `sc-lei-6063-1982`: https://leis.alesc.sc.gov.br/html/1982/6063_1982_lei.html: texto curto demais (1151 caracteres)
+- `sc-lei-6063-1982`: https://leis.alesc.sc.gov.br/html/1982/6063_1982_lei.html: texto curto demais (1221 caracteres)
 - `sc-lei-17492-2018`: https://leis.alesc.sc.gov.br/html/2018/17492_2018_lei.html: texto curto demais (1177 caracteres)
-- `sc-lei-6320-1983`: https://leis.alesc.sc.gov.br/html/1983/6320_1983_lei.html: texto curto demais (1441 caracteres)
+- `sc-lei-6320-1983`: https://leis.alesc.sc.gov.br/html/1983/6320_1983_lei.html: texto curto demais (1916 caracteres)
