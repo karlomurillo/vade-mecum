@@ -1,37 +1,46 @@
 # Lei Complementar nº 465/2009 do Estado de Santa Catarina (Tribunal Administrativo Tributário (processo administrativo tributário))
 
-> Fonte oficial: https://legislacao.sef.sc.gov.br/html/Leis/2009/Lc_09_465.htm
+> Fonte oficial: https://leis.alesc.sc.gov.br/html/2009/465_2009_lei_complementar.html
 > Redação vigente: os trechos tachados na compilação oficial (revogados ou com redação anterior) foram removidos. Para vê-los, abra texto-com-revogados.md.
 > Cópia para consulta. Não substitui a publicação oficial (Diário Oficial, DEOAB, DJe).
 
 ---
 
-LEI COMPLEMENTAR N 465, de 3 de dezembro de 2009
+LEI COMPLEMENTAR N 465, de 03 de dezembro de 2009
 
-DOE de 03.12.09
+Procedência: Governamental
+
+Natureza: PLC/0035.7/2009
+
+DOE: 18.744 de 03/12/2009
+
+Alterada pelas Leis: 628/2014; 710/2017; 773/2021; 891/2025;
+
+Revogada parcialmente pela Lei: 485/2010
+
+Ver Lei: 15.856/2012
+
+Fonte: ALESC/Coord. Documentação
 
 Cria o Tribunal Administrativo Tributário do Estado de Santa Catarina e estabelece outras providências.
 
-O GOVERNADOR DO ESTADO DE SANTA CATARINA, Faço saber a todos os habitantes deste Estado que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
+O GOVERNADOR DO ESTADO DE SANTA CATARINA,
+
+Faço saber a todos os habitantes deste Estado que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
 CAPÍTULO I
+
 DISPOSIÇÕES GERAIS
 
-Art. 1° – ALTERADO – Lei Complementar nº 773/21 - Efeitos a partir de 12.08.21:
+Art. 1º Fica criado o Tribunal Administrativo Tributário do Estado de Santa Catarina, para julgar em instância administrativa os litígios de natureza tributária ou não tributária, decorrentes da aplicação da legislação estadual própria. (Redação dada pela LC 773, de 2021)
 
-Art. 1º Fica criado o Tribunal Administrativo Tributário do Estado de Santa Catarina, para julgar em instância administrativa os litígios de natureza tributária ou não tributária, decorrentes da aplicação da legislação estadual própria.
-
-Art. 1° - Redação original vigente de 03.12.09 a 11.08.21:
-
-Art. 1º Fica criado o Tribunal Administrativo Tributário do Estado de Santa Catarina, para julgar em instância administrativa os litígios fiscais suscitados pela aplicação da legislação tributária estadual.
-
-Art. 2º O Tribunal será formado das seguintes instâncias:
+Art. 2 O Tribunal será formado das seguintes instâncias:
 
 I - primeira instância, constituída por Julgadores de Processos Fiscais, em julgamento singular; e
 
 II - segunda instância, por colegiado de composição paritária.
 
-Art. 3º Os Julgadores de Processos Fiscais, os Conselheiros e o Procurador do Estado designado junto ao Tribunal Administrativo Tributário são impedidos de atuar em processos:
+Art. 3 Os Julgadores de Processos Fiscais, os Conselheiros e o Procurador do Estado designado junto ao Tribunal Administrativo Tributário são impedidos de atuar em processos:
 
 I - de interesse de seus parentes consanguíneos ou afins até o quarto grau inclusive;
 
@@ -39,11 +48,11 @@ II - de interesse de pessoa jurídica de direito privado de que sejam titulares,
 
 III - em que tomaram parte ou tenham interferido em qualquer condição ou a qualquer título, exceto na condição de Conselheiro ou representante do Estado de Santa Catarina.
 
-Art. 4º As autoridades julgadoras são incompetentes para declarar a inconstitucionalidade ou ilegalidade de lei, decreto ou ato normativo de Secretário de Estado.
+Art. 4 As autoridades julgadoras são incompetentes para declarar a inconstitucionalidade ou ilegalidade de lei, decreto ou ato normativo de Secretário de Estado.
 
 Parágrafo único. O Tribunal Administrativo Tributário, em qualquer de suas câmaras, poderá apreciar a alegação de ilegalidade ou inconstitucionalidade reconhecida por entendimento manso e pacífico do Supremo Tribunal Federal ou do Superior Tribunal de Justiça.
 
-Art. 5º São nulos os atos, termos, despachos e decisões praticados:
+Art. 5 São nulos os atos, termos, despachos e decisões praticados:
 
 I - por pessoa incompetente; ou
 
@@ -57,11 +66,11 @@ II - com preterição do direito de defesa.
 
 § 4 Sempre que possível, as irregularidades, incorreções ou omissões deverão ser sanadas, de ofício ou mediante requerimento da parte interessada, de modo a permitir o prosseguimento do feito.
 
-Art. 6º Fica assegurado às partes interessadas o acesso aos autos, bem como solicitar cópias ou certidões.
+Art. 6 Fica assegurado às partes interessadas o acesso aos autos, bem como solicitar cópias ou certidões.
 
 Parágrafo único. Cabe ao interessado o custo da extração das cópias de documentos dos autos e certidões que solicitar.
 
-Art. 7º Opera-se a desistência total ou parcial do litígio na esfera administrativa:
+Art. 7 Opera-se a desistência total ou parcial do litígio na esfera administrativa:
 
 I - expressamente, por pedido do sujeito passivo; ou
 
@@ -74,21 +83,24 @@ b) pela propositura de ação judicial relativa à matéria objeto do processo a
 Parágrafo único. A Secretaria de Estado da Fazenda ou a Procuradoria Geral do Estado, no âmbito de suas competências, ao tomar conhecimento de qualquer das ocorrências referidas no inciso II, comunicará o fato ao Presidente do Tribunal Administrativo Tributário, que determinará de ofício o arquivamento do processo.
 
 CAPÍTULO II
+
 DAS AUTORIDADES PROCESSUAIS
 
 Seção I
+
 Do Órgão Preparador
 
-Art. 8º Compete a cada Gerência Regional da Fazenda Estadual, na qualidade de órgão preparador, organizar o processo na forma de autos forenses.
+Art. 8 Compete a cada Gerência Regional da Fazenda Estadual, na qualidade de órgão preparador, organizar o processo na forma de autos forenses.
 
 § 1 As reclamações serão informadas, no prazo de oito dias, pela autoridade fiscal que efetuou o lançamento ou por servidor designado para este fim.
 
 § 2 O órgão preparador deverá sanear o processo, corrigindo eventuais vícios e irregularidades, determinando as diligências que forem necessárias.
 
 Seção II
+
 Dos Julgadores de Processos Fiscais
 
-Art. 9º Os Julgadores de Processos Fiscais serão designados pelo Secretário de Estado da Fazenda, observado o seguinte:
+Art. 9 Os Julgadores de Processos Fiscais serão designados pelo Secretário de Estado da Fazenda, observado o seguinte:
 
 I - serão escolhidos entre servidores integrantes da carreira de Auditor Fiscal da Receita Estadual, nível IV, de ilibada reputação e reconhecido saber jurídico tributário, com formação superior em Direito, Ciências Contábeis, Ciências Econômicas ou Administração de Empresas;
 
@@ -99,6 +111,7 @@ III - ficam subordinados à presidência do Tribunal Administrativo Tributário.
 Parágrafo único. Acarretará perda da função de Julgador, e impedimento pelo prazo de três anos para nova designação mesmo que ad hoc, o descumprimento das metas de produtividade previstas no Regimento Interno.
 
 Seção III
+
 Da Segunda Instância
 
 Art. 10. O colegiado será constituído por três Câmaras de Julgamento, compostas por seis Conselheiros cada uma e respectivos Presidentes.
@@ -112,6 +125,8 @@ III - no caso de impedimento ou ausência de qualquer dos membros da Câmara de 
 IV - as sessões serão públicas em todas as suas fases e as decisões serão tomadas por voto nominal e aberto, sendo nula de pleno direito a decisão que não observar quaisquer destes requisitos.
 
 Parágrafo único. As sessões da Câmara Especial de Recursos exigirão a presença de, no mínimo, dez Conselheiros e o Presidente, mantida a paridade.
+
+Art. 10-A. Os processos de competência do Tribunal Administrativo Tributário do Estado de Santa Catarina poderão ser julgados em sessões presenciais ou em ambiente virtual, na forma estabelecida no Regimento Interno. (Redação do Art. 10-A incluída pela LC 891, de 2025)
 
 Art. 11. O Presidente e o Vice-Presidente do Tribunal Administrativo Tributário serão pessoas equidistantes da Fazenda Pública e dos contribuintes, bacharéis em Direito, de reconhecido saber jurídico tributário, livremente escolhidas e nomeadas pelo Chefe do Poder Executivo, competindo:
 
@@ -143,20 +158,6 @@ II - o descumprimento de metas de produtividade previstas no Regimento Interno, 
 
 § 5 Na hipótese do parágrafo anterior, o Presidente do Tribunal Administrativo Tributário comunicará imediatamente o fato ao Secretário de Estado da Fazenda e solicitará ao Presidente da Federação respectiva para que, no prazo de dez dias, encaminhe ao Secretário de Estado da Fazenda lista tríplice necessária à nomeação do substituto e seu suplente pelo Chefe do Poder Executivo, para completar o mandato.
 
-§ 6º – REVOGADO – Lei Complementar nº 485/10 - Efeitos a partir de 11.01.10:
-
-§ 6º REVOGADO.
-
-§ 6 - Redação original vigente de 03.12.09 a 10.01.10:
-
-§ 6 O mandato dos Conselheiros iniciará sempre:
-
-I - da Primeira Câmara de Julgamento, no dia 1 de fevereiro dos anos pares;
-
-II - da Segunda Câmara de Julgamento, no dia 1 de outubro dos anos pares; e
-
-III - da Terceira Câmara de Julgamento, no dia 1 de junho dos anos ímpares.
-
 § 7 Aos Conselheiros referidos no inciso I fica assegurado o pagamento de jeton, por sessão de que participarem, correspondente a 60% (sessenta por cento) sobre o valor do vencimento do grupo NOS, nível 12, referência J, da escala padrão do quadro de pessoal civil da Administração Direta, estabelecido na Lei Complementar n 322, de 2 de março de 2006.
 
 § 8 A composição das Câmaras, obedecido os mandatos ora existentes, será fixado no Regimento Interno.
@@ -184,6 +185,7 @@ d) Supervisão de Controle Processual.
 Parágrafo único. As atribuições dos serviços referidos neste artigo serão definidas no Regimento Interno.
 
 Seção IV
+
 Da Procuradoria Geral do Estado
 
 Art. 16. Compete a Procuradoria Geral do Estado representar o Estado de Santa Catarina junto ao Tribunal Administrativo Tributário no julgamento de cada processo, por intermédio de Procurador do Estado designado pelo Procurador-Geral do Estado.
@@ -205,6 +207,7 @@ Art. 18. É indispensável a presença do Procurador do Estado em qualquer sess�
 Parágrafo único. Nos demais casos o Procurador do Estado será intimado por meio eletrônico em portal próprio, nos termos do que estabelece o art. 46 desta Lei Complementar.
 
 CAPÍTULO III
+
 DA TRAMITAÇÃO DO PROCESSO
 
 Art. 19. A tramitação do processo no Tribunal Administrativo Tributário far-se-á de acordo com as normas do seu Regimento Interno, observado o seguinte:
@@ -220,9 +223,11 @@ III - as pautas de julgamento dos processos em segunda instância serão publica
 § 2 Sem prejuízo do disposto nos incisos I e II, os processos poderão ser distribuídos conforme a matéria, o sujeito passivo ou o quantitativo de processos em carga para cada julgador singular ou relator ou outro critério previsto no Regimento Interno.
 
 CAPÍTULO IV
+
 DO JULGAMENTO EM PRIMEIRA INSTÂNCIA
 
 Seção Única
+
 Da Reclamação
 
 Art. 20. A fase contenciosa do processo inicia-se com a apresentação de reclamação, pelo sujeito passivo, contra notificação fiscal.
@@ -258,12 +263,15 @@ V - fundamentação da decisão, expondo as razões de decidir; e
 VI - os efeitos da decisão, o prazo para seu cumprimento ou para a interposição de recurso.
 
 CAPÍTULO V
+
 DO JULGAMENTO EM SEGUNDA INSTÂNCIA
 
 Seção I
+
 Das Ações Originárias
 
 Subseção I
+
 Do Pedido de Cancelamento de Notificação Fiscal
 
 Art. 22. O Diretor de Administração Tributária ou o Procurador-Chefe da Procuradoria Fiscal da Procuradoria Geral do Estado, ouvida a autoridade lançadora, poderá interpor pedido de cancelamento, ainda que parcial, de notificação fiscal quando:
@@ -293,6 +301,7 @@ II - razões do cancelamento proposto.
 Art. 24. O pedido de cancelamento de notificação fiscal será julgado em instância única pela Câmara Especial de Recursos, aplicando-se, no que couber, as regras previstas para o Recurso Especial.
 
 Subseção II
+
 Do Procedimento Administrativo de Revisão
 
 Art. 25. Fica extinto a partir da data da entrada em vigor da presente Lei Complementar, o Procedimento Administrativo de Revisão.
@@ -301,15 +310,12 @@ Art. 25. Fica extinto a partir da data da entrada em vigor da presente Lei Compl
 
 § 2 Não cabe procedimento administrativo de revisão na hipótese a que se refere o inciso II do art. 173 do Código Tributário Nacional.
 
-Nota:
-
-V: Lei 3938/66
-
 Art. 26. Admitido o procedimento administrativo de revisão que foram protocolados até a data de entrada em vigor desta Lei Complementar, o pedido será julgado pela Câmara Especial de Recursos.
 
 Parágrafo único. Aplicam-se ao procedimento administrativo de revisão, no que couber, as regras previstas para o Recurso Especial.
 
 Subseção III
+
 Da Uniformização da Jurisprudência Administrativa
 
 Art. 27. Compete à Câmara Especial de Recursos a edição de Súmulas para uniformizar a jurisprudência administrativa e dirimir conflitos de entendimento, nos casos de:
@@ -335,6 +341,7 @@ IV - por proposta da Diretoria de Administração Tributária.
 § 4 As súmulas serão publicadas na página eletrônica do Tribunal Administrativo Tributário.
 
 Seção II
+
 Dos Recursos
 
 Art. 28. São cabíveis os seguintes recursos perante o Tribunal Administrativo Tributário:
@@ -346,6 +353,7 @@ II - Recurso Especial; e
 III - Pedido de Esclarecimento.
 
 Subseção I
+
 Do Recurso Ordinário
 
 Art. 29. Das decisões do Julgador de Processos Fiscais caberá recurso ao Tribunal Administrativo Tributário, com efeito suspensivo:
@@ -383,6 +391,7 @@ II - propor a realização de diligências e perícias.
 § 12. O acórdão deverá conter ainda intimação para cumprimento da decisão e o prazo respectivo.
 
 Subseção II
+
 Do Recurso Especial
 
 Art. 30. Da decisão de Câmara de Julgamento caberá Recurso Especial, com efeito suspensivo, à Câmara Especial de Recursos, no prazo de 15 (quinze) dias, contados da ciência do acórdão, quando a decisão recorrida:
@@ -406,6 +415,7 @@ II - resultar de voto de desempate do Presidente da Câmara.
 § 7 Sendo o recurso de iniciativa do Procurador do Estado, a parte recorrida será intimada para, no prazo de quinze dias, querendo, apresentar contra-razões.
 
 Subseção III
+
 Do Pedido de Esclarecimento
 
 Art. 31. Cabe Pedido de Esclarecimento ao redator do acórdão, de quaisquer das Câmaras estabelecidas para julgamento em segunda instância, com efeito suspensivo, no prazo de cinco dias contados do respectivo ciente, quando a decisão recorrida:
@@ -421,6 +431,7 @@ II - deixar de apreciar matéria de fato ou de direito alegada na petição.
 § 3 O Pedido de Esclarecimento interrompe o prazo para interposição de Recurso Especial.
 
 CAPÍTULO VI
+
 DAS DILIGÊNCIAS E PERÍCIAS
 
 Art. 32. A autoridade julgadora determinará, de ofício ou a requerimento do Procurador do Estado ou do sujeito passivo, a realização de diligências ou perícias, quando as entender necessárias.
@@ -456,6 +467,7 @@ IV - a verificação for prescindível ou impraticável.
 Parágrafo único. O despacho que indeferir o pedido de diligência ou perícia deverá ser fundamentado e será apreciado como preliminar pela instância de recurso.
 
 CAPÍTULO VII
+
 DA EFICÁCIA DAS DECISÕES
 
 Art. 35. São definitivas as decisões:
@@ -471,6 +483,7 @@ Art. 36. O prazo para cumprimento das decisões proferidas em primeira ou segund
 Parágrafo único. Na falta de disposição expressa na legislação tributária ou fixação pela autoridade competente, o prazo para cumprimento de despacho será de cinco dias, contados da data em que se considere cientificado aquele que o deva cumprir.
 
 CAPÍTULO VIII
+
 DAS INTIMAÇÕES
 
 Art. 37. O sujeito passivo será intimado das pautas de julgamento e das decisões administrativas, proferidas em primeira ou segunda instância, por meio de publicação oficial inserida na página eletrônica do Tribunal Administrativo Tributário.
@@ -499,16 +512,16 @@ II - se por carta, na data indicada pelo correio no Aviso de Recebimento - AR; e
 
 III - se por edital, quinze dias após a data de sua publicação no Diário Oficial do Estado.
 
-§ 3º – ACRESCIDO – Lei Complementar nº 628/14 - Efeitos a partir de 28.04.14:
-
-§ 3º O sujeito passivo poderá ser intimado das decisões e atos processuais, a critério do Presidente do Tribunal Administrativo Tributário, por meio do Domicílio Tributário Eletrônico do Contribuinte (DTEC), portal disponibilizado na página da Secretaria de Estado da Fazenda na internet.
+§ 3º O sujeito passivo poderá ser intimado das decisões e atos processuais, a critério do Presidente do Tribunal Administrativo Tributário, por meio do Domicílio Tributário Eletrônico do Contribuinte (DTEC), portal disponibilizado na página da Secretaria de Estado da Fazenda na internet. (NR) (Redação do § 3º dada pela LC 628, de 2014).
 
 Art. 38. O Tribunal Administrativo Tributário disponibilizará para consulta pública, em sua página eletrônica, todas as decisões e acórdãos.
 
 CAPÍTULO IX
+
 DO PROCESSO ELETRÔNICO
 
 Seção I
+
 Disposições Gerais
 
 Art. 39. O envio de reclamações e recursos, bem como a prática de atos processuais em geral, por meio eletrônico serão admitidos, mediante uso de assinatura eletrônica, sendo obrigatória a habilitação prévia do usuário junto ao Tribunal Administrativo Tributário.
@@ -536,6 +549,7 @@ Art. 42. Os documentos produzidos eletronicamente e juntados aos processos eletr
 Art. 43. Os autos do processo serão conservados em meio eletrônico, devendo, se for o caso, ser digitalizadas as peças ainda em meio físico.
 
 Seção II
+
 Da Petição Eletrônica
 
 Art. 44. A reclamação e os recursos serão interpostos em meio eletrônico, na forma prevista em regulamento.
@@ -557,6 +571,7 @@ II - dez dias, para os demais documentos.
 § 6 Enquanto não disponibilizada a assinatura digital por certificação eletrônica, cabe ao interessado, no prazo de dez dias, sob pena de ter a petição tida por inexistente, entregá-la também em meio físico, no órgão regional da Fazenda de sua escolha.
 
 Seção III
+
 Da Comunicação Eletrônica dos Atos Processuais
 
 Art. 45. O Tribunal Administrativo Tributário disponibilizará página eletrônica, em sítio da rede mundial de computadores, onde serão publicados os atos processuais e administrativos próprios e comunicações em geral.
@@ -582,6 +597,7 @@ Art. 46. As intimações serão feitas por meio eletrônico em portal próprio a
 § 5 As intimações feitas na forma deste artigo serão consideradas pessoais para todos os efeitos legais.
 
 CAPÍTULO X
+
 DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 Art. 47. As decisões em processos administrativos contenciosos deverão ser proferidas, em cada etapa, nos seguintes prazos, contados da interposição da reclamação ou recurso:
@@ -606,13 +622,9 @@ Art. 49. Aplica-se subsidiariamente, ao processo administrativo fiscal, no que c
 
 Parágrafo único. Nos processos regulados pela presente Lei Complementar não incidirão honorários advocatícios.
 
-Art. 49-A – ACRESCIDO – Lei Complementar nº 710/17, art. 1º – Efeitos a partir de 29.12.17:
+Art. 49-A. Aplicam-se ao lançamento do Imposto sobre a Propriedade de Veículos Automotores (IPVA), no que couber, as disposições desta Lei Complementar que tratam da notificação fiscal. (NR) (Redação do Art. 49-A, incluída pela LC 710, de 2017).
 
-Art. 49-A. Aplicam-se ao lançamento do Imposto sobre a Propriedade de Veículos Automotores (IPVA), no que couber, as disposições desta Lei Complementar que tratam da notificação fiscal.
-
-Art. 49-B – ACRESCIDO – Lei Complementar nº 710/17, art. 2º – Efeitos a partir de 29.12.17:
-
-Art. 49-B. Fica mantida a competência da Diretoria de Administração Tributária da Secretaria de Estado da Fazenda para a revisão e a correção de ofício do lançamento do Imposto sobre a Propriedade de Veículos Automotores (IPVA) nos casos que não envolvam litígios fiscais, na forma prevista em regulamento.
+Art. 49-B. Fica mantida a competência da Diretoria de Administração Tributária da Secretaria de Estado da Fazenda para a revisão e a correção de ofício do lançamento do Imposto sobre a Propriedade de Veículos Automotores (IPVA) nos casos que não envolvam litígios fiscais, na forma prevista em regulamento.” (NR) (Redação do Art. 49-B, incluída pela LC 710, de 2017).
 
 Art. 50. Ficam convalidados os atos processuais praticados por meio eletrônico até a data de publicação desta Lei Complementar, desde que tenham atingido sua finalidade e não tenha havido prejuízo para as partes.
 
@@ -620,7 +632,7 @@ Art. 51. O Anexo VII-C da Lei Complementar n 381, de 07 de maio de 2007, passa a
 
 Art. 52. O Tribunal Administrativo Tributário fica vinculado à Secretaria de Estado da Fazenda.
 
-Art. 53. O art. 24, da Lei Complementar n 317, de 30 de dezembro de 2005, passa a vigorar com a seguinte redação:
+Art. 53. O art. 24, da Lei Complementar n. 317, de 30 de dezembro de 2005, passa a vigorar com a seguinte redação:
 
 “Art. 24. .......................................................................................
 
@@ -628,17 +640,15 @@ Art. 53. O art. 24, da Lei Complementar n 317, de 30 de dezembro de 2005, passa 
 
 III - à Procuradoria Fiscal: exercer a representação do Estado junto ao Tribunal Administrativo Tributário, promover a cobrança da dívida ativa e atuar nos processos judiciais e administrativos que tratem de matéria tributária, inclusive para fins de assessoramento e consultoria jurídica; e
 
-.............................................................................................”(NR)
+.....................................................................................................................”(NR)
 
-Art. 53-A – ACRESCIDO – Lei Complementar nº 773/21 - Efeitos a partir de 12.08.21:
-
-Art. 53-A. Fica atribuída ao Tribunal Administrativo Tributário do Estado de Santa Catarina também a competência para julgar, no âmbito administrativo, litígios decorrentes de contribuições previdenciárias estaduais, bem como outros litígios pecuniários, ainda que de natureza não tributária, desde que não se submetam ao regime próprio de julgamento, aplicando-se esta Lei Complementar no que for compatível.
+Art. 53-A. Fica atribuída ao Tribunal Administrativo Tributário do Estado de Santa Catarina também a competência para julgar, no âmbito administrativo, litígios decorrentes de contribuições previdenciárias estaduais, bem como outros litígios pecuniários, ainda que de natureza não tributária, desde que não se submetam ao regime próprio de julgamento, aplicando-se esta Lei Complementar no que for compatível. (Redação do Art. 53-A incluída pela LC 773, de 2021)
 
 Art. 54. Esta Lei Complementar entra em vigor 60 (sessenta) dias após a sua publicação.
 
 Art. 55. Ficam revogados os arts. 172 a 207 da Lei n 3.938, de 26 de dezembro de 1966.
 
-Florianópolis, 3 de dezembro de 2009
+Florianópolis, 03 de dezembro de 2009.
 
 Luiz Henrique da Silveira
 

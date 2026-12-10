@@ -2,6 +2,13 @@
 
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
+## 2026-12-10
+- **Lei Complementar nº 465/2009 do Estado de Santa Catarina (Tribunal Administrativo Tributário (processo administrativo tributário))** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 1, art. 2, art. 3, art. 4, art. 5, art. 6, art. 7, art. 8, art. 9, art. 10-A (incluído), art. 13, art. 25, art. 37, art. 49-A, art. 49-B, art. 53-A, art. 55, art. 1-R (suprimido), art. 1 (suprimido).
+- **Lei nº 3.938/1966 do Estado de Santa Catarina (Normas de legislação tributária estadual (inclui contencioso e dívida ativa))** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 1, art. 2, art. 4, art. 6, art. 7, art. 8, art. 10, art. 14, art. 16, art. 17, art. 18, art. 20-A, art. 21, art. 24, art. 25, art. 27, art. 28, art. 29, art. 30, art. 31, art. 34, art. 35, art. 36, art. 37, art. 38, art. 39, art. 40, art. 41, art. 43, art. 44, art. 45, art. 46, art. 47, art. 48, art. 49, art. 50, art. 51, art. 52, art. 53-A e outros.
+- **Lei nº 19.030/2024 do Estado de Santa Catarina (Contagem em dias úteis dos prazos dos processos administrativos estaduais)** — texto vigente alterado em: (cabeçalho/preâmbulo).
+- **Lei nº 18.781/2023 do Estado de Santa Catarina (Suspensão dos prazos dos processos administrativos estaduais de 20 de dezembro a 20 de janeiro)** — texto vigente alterado em: (cabeçalho/preâmbulo).
+- **Lei nº 13.136/2004 do Estado de Santa Catarina (ITCMD)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 2, art. 3, art. 6, art. 7, art. 8, art. 9, art. 10, art. 11, art. 12, art. 12-A, art. 13, art. 14, art. 15, art. 18.
+
 ## 2026-12-09
 - **Provimento nº 149/2023 da Corregedoria Nacional de Justiça (Código Nacional de Normas da Corregedoria Nacional de Justiça — Foro Extrajudicial (CNN/CN/CNJ-Extra))** — texto vigente alterado em: (cabeçalho/preâmbulo).
 - **Decreto-Lei nº 2.848/1940 (Código Penal)** — texto vigente alterado em: art. 181, art. 182-S.
