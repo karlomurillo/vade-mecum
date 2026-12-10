@@ -466,7 +466,7 @@ Nota Técnica Incra/DF/DFC n. 2/2016
 
 Resolução n. 6, de 21 de novembro de 2016 - Escola Nacional de Formação e Aperfeiçoamento de Magistrados Ministro Sálvio de Figueiredo Teixeira – ENFAM
 
-Observação / CUMPRDEC / CONSULTA
+Observação / CUMPRDEC / CONSULTA / Exposição de motivos
 
 SEI n. 08219/2023.
 

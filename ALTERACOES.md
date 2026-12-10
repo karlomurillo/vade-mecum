@@ -2,6 +2,11 @@
 
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
+## 2026-12-09
+- **Provimento nº 149/2023 da Corregedoria Nacional de Justiça (Código Nacional de Normas da Corregedoria Nacional de Justiça — Foro Extrajudicial (CNN/CN/CNJ-Extra))** — texto vigente alterado em: (cabeçalho/preâmbulo).
+- **Decreto-Lei nº 2.848/1940 (Código Penal)** — texto vigente alterado em: art. 181, art. 182-S.
+- **Decreto-Lei nº 5.452/1943 (Consolidação das Leis do Trabalho (CLT))** — texto vigente alterado em: art. 840-A.
+
 ## 2026-12-07
 - **Lei nº 13.136/2004 do Estado de Santa Catarina (ITCMD)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 2, art. 3, art. 6, art. 7, art. 8, art. 9, art. 10, art. 11, art. 12, art. 12-A, art. 13, art. 14, art. 15, art. 18.
 

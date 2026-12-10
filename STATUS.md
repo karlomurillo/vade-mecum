@@ -1,6 +1,6 @@
 # Situação da base
 
-Última execução: **09/12/2026 02:25** (horário de Brasília).
+Última execução: **09/12/2026 21:23** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
@@ -92,7 +92,7 @@
 | Lei nº 13.988/2020 — Transação tributária | `federal/lei-13988-2020` | OK | 2026-12-09 | 2026-12-05 | 38 |
 | Lei nº 8.397/1992 — Medida cautelar fiscal | `federal/lei-8397-1992` | OK | 2026-12-09 | 2026-12-05 | 20 |
 | Lei nº 9.430/1996 — Legislação tributária federal | `federal/lei-9430-1996` | OK | 2026-12-09 | 2026-12-05 | 103 |
-| Decreto-Lei nº 5.452/1943 — Consolidação das Leis do Trabalho (CLT) | `federal/dl-5452-1943` | OK | 2026-12-09 | 2026-12-05 | 1016 |
+| Decreto-Lei nº 5.452/1943 — Consolidação das Leis do Trabalho (CLT) | `federal/dl-5452-1943` | OK | 2026-12-09 | 2026-12-09 | 1016 |
 | Lei nº 605/1949 — Repouso semanal remunerado | `federal/lei-605-1949` | OK | 2026-12-09 | 2026-12-05 | 16 |
 | Lei nº 9.029/1995 — Práticas discriminatórias na relação de trabalho | `federal/lei-9029-1995` | OK | 2026-12-09 | 2026-12-05 | 6 |
 | Lei nº 8.036/1990 — FGTS | `federal/lei-8036-1990` | OK | 2026-12-09 | 2026-12-05 | 49 |
@@ -101,11 +101,11 @@
 | Lei nº 8.212/1991 — Organização e custeio da Seguridade Social | `federal/lei-8212-1991` | OK | 2026-12-09 | 2026-12-05 | 119 |
 | Lei nº 6.019/1974 — Trabalho temporário e terceirização | `federal/lei-6019-1974` | OK | 2026-12-09 | 2026-12-05 | 30 |
 | Lei Complementar nº 150/2015 — Contrato de trabalho doméstico | `federal/lc-150-2015` | OK | 2026-12-09 | 2026-12-05 | 48 |
-| Decreto-Lei nº 2.848/1940 — Código Penal | `federal/dl-2848-1940` | OK | 2026-12-09 | 2026-12-05 | 429 |
+| Decreto-Lei nº 2.848/1940 — Código Penal | `federal/dl-2848-1940` | OK | 2026-12-09 | 2026-12-09 | 429 |
 | Decreto-Lei nº 3.689/1941 — Código de Processo Penal | `federal/dl-3689-1941` | OK | 2026-12-09 | 2026-12-05 | 846 |
 | Regulamento Geral do Estatuto da Advocacia e da OAB — Conselho Federal da OAB — texto consolidado | `oab/regulamento-geral-eaoab` | OK | 2026-12-09 | 2026-12-05 | 182 |
 | Resolução nº 02/2015 do Conselho Federal da OAB — Código de Ética e Disciplina da OAB — texto consolidado | `oab/codigo-etica-disciplina-oab` | OK | 2026-12-09 | 2026-12-05 | 86 |
-| Provimento nº 149/2023 da Corregedoria Nacional de Justiça — Código Nacional de Normas da Corregedoria Nacional de Justiça — Foro Extrajudicial (CNN/CN/CNJ-Extra) | `cnj/provimento-149-2023` | OK | 2026-12-09 | 2026-12-05 | 928 |
+| Provimento nº 149/2023 da Corregedoria Nacional de Justiça — Código Nacional de Normas da Corregedoria Nacional de Justiça — Foro Extrajudicial (CNN/CN/CNJ-Extra) | `cnj/provimento-149-2023` | OK | 2026-12-09 | 2026-12-09 | 928 |
 | Código de Normas da Corregedoria-Geral da Justiça de Santa Catarina — Foro Judicial — CNCGJ/SC, edição 2025 (Provimento CGJ n. 22/2025) com atualizações | `sc/tjsc-codigo-normas-judicial` | OK | 2026-12-09 | 2026-12-05 | 583 |
 | Código de Normas da Corregedoria-Geral do Foro Extrajudicial de Santa Catarina — versão consolidada mais recente publicada pelo TJSC | `sc/tjsc-codigo-normas-extrajudicial` | OK | 2026-12-09 | 2026-12-05 | 1458 |
 | Constituição do Estado de Santa Catarina de 1989 — CE/SC | `sc/sc-constituicao-1989` | ⚠️ ERRO | 2026-12-06 | 2026-12-05 | 261 |
@@ -158,11 +158,11 @@
 - `sc-lc-156-1997`: https://leis.alesc.sc.gov.br/html/1997/156_1997_lei_complementar.html: texto curto demais (1484 caracteres)
 - `sc-lc-219-2001`: https://leis.alesc.sc.gov.br/html/2001/219_2001_lei_complementar.html: texto curto demais (1498 caracteres)
 - `sc-lei-8067-1990`: https://leis.alesc.sc.gov.br/html/1990/8067_1990_lei.html: texto curto demais (1588 caracteres)
-- `sc-lc-339-2006`: https://leis.alesc.sc.gov.br/html/2006/339_2006_lei_complementar.html: texto curto demais (1240 caracteres)
+- `sc-lc-339-2006`: https://leis.alesc.sc.gov.br/html/2006/339_2006_lei_complementar.html: texto curto demais (1322 caracteres)
 - `sc-lc-367-2006`: https://leis.alesc.sc.gov.br/html/2006/367_2006_lei_complementar.html: texto curto demais (1166 caracteres)
 - `sc-lc-575-2012`: https://leis.alesc.sc.gov.br/html/2012/575_2012_lei_complementar.html: texto curto demais (1465 caracteres)
 - `sc-lc-738-2019`: https://leis.alesc.sc.gov.br/html/2019/738_2019_lei_complementar.html: poucos artigos encontrados (0)
-- `sc-lc-317-2005`: https://leis.alesc.sc.gov.br/html/2005/317_2005_lei_complementar.html: texto curto demais (1784 caracteres)
+- `sc-lc-317-2005`: https://leis.alesc.sc.gov.br/html/2005/317_2005_lei_complementar.html: texto curto demais (1870 caracteres)
 - `sc-lc-491-2010`: https://leis.alesc.sc.gov.br/html/2010/491_2010_lei_complementar.html: texto curto demais (1312 caracteres)
 - `sc-lc-412-2008`: https://leis.alesc.sc.gov.br/html/2008/412_2008_lei_complementar.html: poucos artigos encontrados (0)
 - `sc-lei-6844-1986`: https://leis.alesc.sc.gov.br/html/1986/6844_1986_lei.html: poucos artigos encontrados (1)

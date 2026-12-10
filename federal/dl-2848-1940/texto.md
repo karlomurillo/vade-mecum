@@ -2442,13 +2442,13 @@ Pena – reclusão, de 3 (três) a 8 (oito) anos, e multa. (Redação dada pela 
 CAPÍTULO VIII
 DISPOSIÇÕES GERAIS
 
-Art. 181 - É isento de pena quem comete qualquer dos crimes previstos neste título, em prejuízo: (Vide Lei nº 10.741, de 2003)
+Art. 181 - É isento de pena quem comete qualquer dos crimes previstos neste título, em prejuízo: (Vide Lei nº 10.741, de 2003) (Vide ADPF 1185) (Vide ADPF 1241)
 
 I - do cônjuge, na constância da sociedade conjugal;
 
 II - de ascendente ou descendente, seja o parentesco legítimo ou ilegítimo, seja civil ou natural.
 
-Art. 182 - Somente se procede mediante representação, se o crime previsto neste título é cometido em prejuízo: (Vide Lei nº 10.741, de 2003)
+Art. 182 - Somente se procede mediante representação, se o crime previsto neste título é cometido em prejuízo: (Vide Lei nº 10.741, de 2003) (Vide ADPF 1185) (Vide ADPF 1241)
 
 I - do cônjuge desquitado ou judicialmente separado;
 

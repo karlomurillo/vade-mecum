@@ -2,7 +2,7 @@
 
 > Fonte oficial: https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm
 > Texto integral da compilação oficial. Trechos tachados (revogados ou com redação anterior) aparecem entre ~~ ~~.
-> Cópia para consulta. Não substitui o texto publicado no Diário Oficial.
+> Cópia para consulta. Não substitui a publicação oficial (Diário Oficial, DEOAB, DJe).
 
 ---
 
@@ -6216,11 +6216,11 @@ b) por intermédio das Procuradorias Regionais da Justiça do Trabalho.
 
 Art. 840 - A reclamação poderá ser escrita ou verbal.
 
-§ 1º Sendo escrita, a reclamação deverá conter a designação do juízo, a qualificação das partes, a breve exposição dos fatos de que resulte o dissídio, o pedido, que deverá ser certo, determinado e com indicação de seu valor, a data e a assinatura do reclamante ou de seu representante. (Redação dada pela Lei nº 13.467, de 2017)
+§ 1º Sendo escrita, a reclamação deverá conter a designação do juízo, a qualificação das partes, a breve exposição dos fatos de que resulte o dissídio, o pedido, que deverá ser certo, determinado e com indicação de seu valor, a data e a assinatura do reclamante ou de seu representante. (Redação dada pela Lei nº 13.467, de 2017) (Vide ADI 6002)
 
 § 2º Se verbal, a reclamação será reduzida a termo, em duas vias datadas e assinadas pelo escrivão ou secretário, observado, no que couber, o disposto no § 1º deste artigo. (Redação dada pela Lei nº 13.467, de 2017)
 
-§ 3º Os pedidos que não atendam ao disposto no § 1º deste artigo serão julgados extintos sem resolução do mérito. (Incluído pela Lei nº 13.467, de 2017)
+§ 3º Os pedidos que não atendam ao disposto no § 1º deste artigo serão julgados extintos sem resolução do mérito. (Incluído pela Lei nº 13.467, de 2017) (Vide ADI 6002)
 
 Art. 841 - Recebida e protocolada a reclamação, o escrivão ou secretário, dentro de 48 (quarenta e oito) horas, remeterá a segunda via da petição, ou do termo, ao reclamado, notificando-o ao mesmo tempo, para comparecer à audiência do julgamento, que será a primeira desimpedida, depois de 5 (cinco) dias.
 
