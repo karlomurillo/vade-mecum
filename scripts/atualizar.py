@@ -28,6 +28,7 @@ import json
 import re
 import sys
 import time
+from urllib.parse import urljoin
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -109,6 +110,20 @@ def numero_da_norma(titulo: str) -> str | None:
 
 # ---------------------------------------------------------------- download
 
+RE_QUADRO_ALESC = re.compile(rb'<iframe[^>]+src="(/ato-normativo/\d+/(?:documento|compilado))"')
+
+
+def _quadro_alesc(url_final: str, conteudo: bytes) -> str | None:
+    """No portal da ALESC lançado em dezembro de 2026, os endereços antigos
+    (/html/AAAA/NNNN_AAAA_lei.html) redirecionam para /ato-normativo/ID, uma
+    página que só mostra o texto num iframe (/ato-normativo/ID/documento).
+    Devolve o endereço desse iframe, ou None se não for o caso."""
+    if "leis.alesc.sc.gov.br/ato-normativo/" not in url_final:
+        return None
+    m = RE_QUADRO_ALESC.search(conteudo)
+    return urljoin(url_final, m.group(1).decode()) if m else None
+
+
 def baixar(url: str) -> bytes:
     sessao = requests.Session()
     sessao.headers.update({
@@ -121,6 +136,9 @@ def baixar(url: str) -> bytes:
         try:
             r = sessao.get(url, timeout=90)
             if r.status_code == 200 and r.content:
+                interno = _quadro_alesc(r.url, r.content)
+                if interno:  # portal novo da ALESC (12/2026): o texto vem num iframe
+                    return baixar(interno)
                 return r.content
             if r.status_code in (404, 410):  # endereço não existe: não insiste
                 raise RuntimeError(f"HTTP {r.status_code} (página inexistente)")
