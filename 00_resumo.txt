@@ -1,0 +1,14 @@
+200 https://leis.alesc.sc.gov.br/ato-normativo/16618/documento
+200 https://leis.alesc.sc.gov.br/ato-normativo/16618/documento?versao=compilada
+200 https://leis.alesc.sc.gov.br/_next/static/chunks/02cf--r09lbg2.js
+200 https://leis.alesc.sc.gov.br/_next/static/chunks/05wjci380js-5.js
+200 https://leis.alesc.sc.gov.br/_next/static/chunks/0cz1d0mv5g_q7.js
+200 https://leis.alesc.sc.gov.br/_next/static/chunks/10rvpi8-pufh1.js
+200 https://leis.alesc.sc.gov.br/_next/static/chunks/1molf8tshahbz.js
+200 https://leis.alesc.sc.gov.br/_next/static/chunks/1uj0plt22f_9g.js
+200 https://leis.alesc.sc.gov.br/_next/static/chunks/1wsbxa16sklfd.js
+200 https://leis.alesc.sc.gov.br/_next/static/chunks/2yy74b5z36-pi.js
+200 https://leis.alesc.sc.gov.br/_next/static/chunks/38fzbzlcolmia.js
+200 https://leis.alesc.sc.gov.br/_next/static/chunks/3srfjz42u14tx.js
+200 https://leis.alesc.sc.gov.br/_next/static/chunks/3uulq8nt5uqdi.js
+200 https://leis.alesc.sc.gov.br/_next/static/chunks/42t8tjuuf36vh.js
