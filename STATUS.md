@@ -1,11 +1,11 @@
 # Situação da base
 
-Última execução: **10/12/2026 06:17** (horário de Brasília).
+Última execução: **11/12/2026 00:00** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
 | Constituição da República Federativa do Brasil de 1988 — CF/88 | `federal/constituicao-1988` | OK | 2026-12-10 | 2026-12-04 | 428 |
-| Lei nº 10.406, de 10 de janeiro de 2002 — Código Civil | `federal/lei-10406-2002` | OK | 2026-12-10 | 2026-12-04 | 2083 |
+| Lei nº 10.406, de 10 de janeiro de 2002 — Código Civil | `federal/lei-10406-2002` | OK | 2026-12-10 | 2026-12-10 | 2083 |
 | Lei nº 13.105, de 16 de março de 2015 — Código de Processo Civil | `federal/lei-13105-2015` | OK | 2026-12-10 | 2026-12-04 | 1074 |
 | Lei nº 8.245, de 18 de outubro de 1991 — Lei do Inquilinato | `federal/lei-8245-1991` | OK | 2026-12-10 | 2026-12-04 | 91 |
 | Lei Complementar nº 214, de 16 de janeiro de 2025 — Regulamentação da Reforma Tributária (IBS, CBS e IS) | `federal/lc-214-2025` | OK | 2026-12-10 | 2026-12-04 | 580 |
@@ -139,8 +139,8 @@
 | Lei nº 19.609/2025 do Estado de Santa Catarina — PROCON-SC e Fundo Estadual de Defesa do Consumidor | `sc/sc-lei-19609-2025` | OK | 2026-12-10 | 2026-12-06 | 32 |
 | Lei nº 14.675/2009 do Estado de Santa Catarina — Código Estadual do Meio Ambiente | `sc/sc-lei-14675-2009` | OK | 2026-12-10 | 2026-12-06 | 389 |
 | Lei nº 6.063/1982 do Estado de Santa Catarina — Parcelamento do solo urbano — REVOGADA pela Lei 17.492/2018 (art. 52) | `sc/sc-lei-6063-1982` | REVOGADA | 2026-12-10 | 2026-12-06 | 18 |
-| Lei nº 17.492/2018 do Estado de Santa Catarina — Responsabilidade territorial urbana, parcelamento do solo e novas modalidades urbanísticas | `sc/sc-lei-17492-2018` | OK | 2026-12-10 | 2026-12-06 | 44 |
-| Lei nº 6.320/1983 do Estado de Santa Catarina — Normas gerais de saúde (Código Sanitário estadual) | `sc/sc-lei-6320-1983` | OK | 2026-12-10 | 2026-12-06 | 76 |
-| Lei Complementar nº 620/2022 do Município de Joinville — Plano Diretor de Desenvolvimento Sustentável (PDDS) | `joinville/joinville-lc-620-2022` | OK | 2026-12-10 | 2026-12-05 | 150 |
-| Lei Complementar nº 470/2017 do Município de Joinville — Lei de Ordenamento Territorial (LOT) — texto da lei, sem os anexos | `joinville/joinville-lc-470-2017` | OK | 2026-12-10 | 2026-12-05 | 113 |
-| Lei Complementar nº 336/2011 do Município de Joinville — Estudo Prévio de Impacto de Vizinhança (EIV) | `joinville/joinville-lc-336-2011` | OK | 2026-12-10 | 2026-12-05 | 12 |
+| Lei nº 17.492/2018 do Estado de Santa Catarina — Responsabilidade territorial urbana, parcelamento do solo e novas modalidades urbanísticas | `sc/sc-lei-17492-2018` | OK | 2026-12-11 | 2026-12-06 | 44 |
+| Lei nº 6.320/1983 do Estado de Santa Catarina — Normas gerais de saúde (Código Sanitário estadual) | `sc/sc-lei-6320-1983` | OK | 2026-12-11 | 2026-12-06 | 76 |
+| Lei Complementar nº 620/2022 do Município de Joinville — Plano Diretor de Desenvolvimento Sustentável (PDDS) | `joinville/joinville-lc-620-2022` | OK | 2026-12-11 | 2026-12-05 | 150 |
+| Lei Complementar nº 470/2017 do Município de Joinville — Lei de Ordenamento Territorial (LOT) — texto da lei, sem os anexos | `joinville/joinville-lc-470-2017` | OK | 2026-12-11 | 2026-12-05 | 113 |
+| Lei Complementar nº 336/2011 do Município de Joinville — Estudo Prévio de Impacto de Vizinhança (EIV) | `joinville/joinville-lc-336-2011` | OK | 2026-12-11 | 2026-12-05 | 12 |
