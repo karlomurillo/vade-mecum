@@ -16,7 +16,7 @@ Diário da Constituinte de 29/11/88 à 05/10/89
 
 Diário da Assembleia Legislativa nº 3.306 de 19/10/1989
 
-Atualizada até EC/101, de 2026
+Atualizada até EC/103, de 2026
 
 Fonte: ALESC/GCAN
 
@@ -1820,7 +1820,9 @@ b) nos crimes comuns e de responsabilidade, os secretários de Estado, salvo a h
 
 (ADI STF 3279, de 2004 - Decisão Final: julgada procedente para declarar a inconstitucionalidade, com efeitos ex-tunc, da da expressão “bem como os titulares de Fundações, Autarquias e Empresas Públicas, nos crimes de responsabilidade” do art. 83, XI, b; 16.11.2011.)
 
-c) os mandados de segurança e de injunção e os “habeas-data” contra atos e omissões do Governador do Estado, da Mesa e da Presidência da Assembleia Legislativa, do próprio Tribunal ou de algum de seus órgãos, dos Secretários de Estado, do Presidente do Tribunal de Contas, do Procurador-Geral de Justiça e dos juizes de primeiro grau;
+~~c) os mandados de segurança e de injunção e os “habeas-data” contra atos e omissões do Governador do Estado, da Mesa e da Presidência da Assembleia Legislativa, do próprio Tribunal ou de algum de seus órgãos, dos Secretários de Estado, do Presidente do Tribunal de Contas, do Procurador-Geral de Justiça e dos juizes de primeiro grau; ~~
+
+c) os mandados de segurança e de injunção e os habeas data contra atos e omissões do Governador do Estado, da Mesa e da Presidência da Assembleia Legislativa, do próprio Tribunal ou de algum de seus órgãos, dos Secretários de Estado, do Tribunal de Contas, de seus órgãos e membros, do Procurador-Geral de Justiça e dos juízes de primeiro grau; (Redação da alínea C dada pelo art. 1º da EC/103, de 2026)
 
 d) os “habeas-corpus” quando o coator ou paciente for autoridade diretamente sujeita a sua jurisdição;
 
@@ -4317,7 +4319,9 @@ TÍTULO X
 
 DAS DISPOSIÇÕES GERAIS
 
-Art. 193. O Estado destinará à pesquisa científica e tecnológica pelo menos dois por cento de suas receitas correntes, delas excluídas as parcelas pertencentes aos Municípios, destinando-se metade à pesquisa agropecuária, liberados em duodécimos.
+~~Art. 193. O Estado destinará à pesquisa científica e tecnológica pelo menos dois por cento de suas receitas correntes, delas excluídas as parcelas pertencentes aos Municípios, destinando-se metade à pesquisa agropecuária, liberados em duodécimos. ~~
+
+Art. 193. O Estado destinará à pesquisa científica e tecnológica, ao desenvolvimento tecnológico e à inovação, inclusive à formação de recursos humanos nessas áreas, pelo menos 2% (dois por cento) de suas receitas correntes, delas excluídas as parcelas pertencentes aos Municípios, destinando-se metade à pesquisa científica e tecnológica, ao desenvolvimento tecnológico e à inovação relativos à agropecuária, liberados em duodécimos. (Redação do art. 193 dada pelo art. 1º da EC/102, de 2026)
 
 Art. 194. Os serviços notariais e de registro são exercidos em caráter privado, por delegação do Poder Público.
 

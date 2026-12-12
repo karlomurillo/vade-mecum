@@ -2,6 +2,9 @@
 
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
+## 2026-12-11
+- **Constituição do Estado de Santa Catarina de 1989 (CE/SC)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 83, art. 193.
+
 ## 2026-12-10
 - **Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil)** — texto vigente alterado em: art. 206.
 - **Lei Complementar nº 465/2009 do Estado de Santa Catarina (Tribunal Administrativo Tributário (processo administrativo tributário))** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 1, art. 2, art. 3, art. 4, art. 5, art. 6, art. 7, art. 8, art. 9, art. 10-A (incluído), art. 13, art. 25, art. 37, art. 49-A, art. 49-B, art. 53-A, art. 55, art. 1-R (suprimido), art. 1 (suprimido). — **sem alteração da lei**: a ALESC mudou de portal entre 06 e 09/12/2026 e a coleta usou temporariamente a cópia da Secretaria da Fazenda; de volta à ALESC, o texto é idêntico ao de 06/12.
