@@ -1,10 +1,10 @@
 # Situação da base
 
-Última execução: **13/12/2026 06:19** (horário de Brasília).
+Última execução: **13/12/2026 22:08** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
-| Constituição da República Federativa do Brasil de 1988 — CF/88 | `federal/constituicao-1988` | OK | 2026-12-13 | 2026-12-04 | 428 |
+| Constituição da República Federativa do Brasil de 1988 — CF/88 | `federal/constituicao-1988` | OK | 2026-12-13 | 2026-12-13 | 434 |
 | Lei nº 10.406, de 10 de janeiro de 2002 — Código Civil | `federal/lei-10406-2002` | OK | 2026-12-13 | 2026-12-10 | 2083 |
 | Lei nº 13.105, de 16 de março de 2015 — Código de Processo Civil | `federal/lei-13105-2015` | OK | 2026-12-13 | 2026-12-04 | 1074 |
 | Lei nº 8.245, de 18 de outubro de 1991 — Lei do Inquilinato | `federal/lei-8245-1991` | OK | 2026-12-13 | 2026-12-04 | 91 |
