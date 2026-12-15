@@ -2,7 +2,7 @@
 
 > Fonte oficial: https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741compilado.htm
 > Texto integral da compilação oficial. Trechos tachados (revogados ou com redação anterior) aparecem entre ~~ ~~.
-> Cópia para consulta. Não substitui o texto publicado no Diário Oficial.
+> Cópia para consulta. Não substitui a publicação oficial (Diário Oficial, DEOAB, DJe).
 
 ---
 
@@ -16,6 +16,8 @@ Mensagem de veto
 Vigência
 
 (Vide Decreto nº 6.214, de 2007)
+
+(Vide Lei nº 15.582, de 2026) Vigência
 
 | Dispõe sobre o Estatuto da Pessoa Idosa e dá outras providências. (Redação dada pela Lei nº 14.423, de 2022)
 

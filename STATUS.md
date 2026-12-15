@@ -1,6 +1,6 @@
 # Situação da base
 
-Última execução: **15/12/2026 03:53** (horário de Brasília).
+Última execução: **15/12/2026 12:21** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
@@ -36,7 +36,7 @@
 | Decreto nº 7.962/2013 — Comércio eletrônico | `federal/decreto-7962-2013` | OK | 2026-12-15 | 2026-12-05 | 9 |
 | Decreto nº 13.135/2026 — Serviço de Atendimento ao Consumidor (SAC) — substituiu o Decreto nº 11.034/2022 | `federal/decreto-13135-2026` | OK | 2026-12-15 | 2026-12-05 | 25 |
 | Lei nº 9.656/1998 — Planos de saúde | `federal/lei-9656-1998` | OK | 2026-12-15 | 2026-12-05 | 58 |
-| Lei nº 10.741/2003 — Estatuto da Pessoa Idosa | `federal/lei-10741-2003` | OK | 2026-12-15 | 2026-12-05 | 118 |
+| Lei nº 10.741/2003 — Estatuto da Pessoa Idosa | `federal/lei-10741-2003` | OK | 2026-12-15 | 2026-12-15 | 118 |
 | Lei nº 13.146/2015 — Estatuto da Pessoa com Deficiência | `federal/lei-13146-2015` | OK | 2026-12-15 | 2026-12-05 | 131 |
 | Lei nº 8.137/1990 — Crimes contra a ordem tributária, econômica e as relações de consumo | `federal/lei-8137-1990` | OK | 2026-12-15 | 2026-12-05 | 23 |
 | Lei nº 6.015/1973 — Lei de Registros Públicos | `federal/lei-6015-1973` | OK | 2026-12-15 | 2026-12-05 | 321 |

@@ -17,6 +17,8 @@ Vigência
 
 (Vide Decreto nº 6.214, de 2007)
 
+(Vide Lei nº 15.582, de 2026) Vigência
+
 | Dispõe sobre o Estatuto da Pessoa Idosa e dá outras providências. (Redação dada pela Lei nº 14.423, de 2022)
 
 O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

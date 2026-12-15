@@ -2,6 +2,9 @@
 
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
+## 2026-12-15
+- **Lei nº 10.741/2003 (Estatuto da Pessoa Idosa)** — texto vigente alterado em: (cabeçalho/preâmbulo).
+
 ## 2026-12-13
 - **Constituição da República Federativa do Brasil de 1988 (CF/88)** — texto vigente alterado em: art. 17, art. 37, art. 100, art. 109, art. 149, art. 164-A, art. 164-B (incluído), art. 164-C (incluído), art. 165-A (incluído), art. 165-B (incluído), art. 166, art. 175-A (incluído), art. 195, art. 212-A, art. 126, art. 126-A (incluído).
 
