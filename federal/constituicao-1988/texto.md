@@ -170,7 +170,7 @@ XXXI - a sucessão de bens de estrangeiros situados no País será regulada pela
 
 XXXII - o Estado promoverá, na forma da lei, a defesa do consumidor;
 
-XXXIII - todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou de interesse coletivo ou geral, que serão prestadas no prazo da lei, sob pena de responsabilidade, ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado; (Regulamento) (Vide Lei nº 12.527, de 2011)
+XXXIII - todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou de interesse coletivo ou geral, que serão prestadas no prazo da lei, sob pena de responsabilidade, ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado; (Regulamento)(Vide Lei nº 12.527, de 2011)
 
 XXXIV - são a todos assegurados, independentemente do pagamento de taxas:
 
@@ -374,7 +374,7 @@ XIII - duração do trabalho normal não superior a 8 (oito) horas diárias e 40
 
 XIV - jornada de seis horas para o trabalho realizado em turnos ininterruptos de revezamento, salvo negociação coletiva;
 
-XV - repouso semanal remunerado, preferencialmente aos domingos; (Vide Emenda Constitucional nº 141, de 2026) (Vigência)
+XV - repouso semanal remunerado de 2 (dois) dias, um dos quais preferencialmente aos domingos; (Redação dada pela Emenda Constitucional nº 141, de 2026) (Vigência)
 
 XVI - remuneração do serviço extraordinário superior, no mínimo, em cinqüenta por cento à do normal; (Vide Del 5.452, art. 59 § 1º)
 
@@ -7424,13 +7424,19 @@ a) (revogada); (Redação dada pela Emenda Constitucional nº 143, de 2026)
 
 b) (revogada); (Redação dada pela Emenda Constitucional nº 143, de 2026)
 
-II – serão extintas as contribuições previstas na alínea ‘b’ do inciso I e no inciso IV do caput do art. 195 e a contribuição para o Programa de Integração Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição referida no inciso I deste caput; (Redação dada pela Emenda Constitucional nº 143, de 2026)
+II – serão extintas as contribuições previstas na alínea ‘b’ do inciso I e no inciso IV do caput do art. 195 e a contribuição para o Programa de Integração Social de que trata o
 
-III – o imposto previsto no inciso IV do caput do art. 153 da Constituição Federal terá suas alíquotas reduzidas a 0 (zero), exceto em relação aos produtos: (Redação dada pela Emenda Constitucional nº 143, de 2026)
+art. 239, todos da Constituição Federal, desde que instituída a contribuição referida no inciso I deste caput; (Redação dada pela Emenda Constitucional nº 143, de 2026)
+
+III – o imposto previsto no
+
+inciso IV do caput do art. 153 da Constituição Federal terá suas alíquotas reduzidas a 0 (zero), exceto em relação aos produtos: (Redação dada pela Emenda Constitucional nº 143, de 2026)
 
 a) que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e (Redação dada pela Emenda Constitucional nº 143, de 2026)
 
-b) enquadrados nas hipóteses de bens considerados prejudiciais à saúde ou ao meio ambiente para fins de incidência do imposto previsto no inciso VIII do caput do art. 153 da Constituição Federal, nos termos da lei complementar que o instituiu, observado o disposto no inciso II do caput do art. 126-A deste Ato das Disposições Constitucionais Transitórias. (Redação dada pela Emenda Constitucional nº 143, de 2026)
+b) enquadrados nas hipóteses de bens considerados prejudiciais à saúde ou ao meio ambiente para fins de incidência do imposto previsto no
+
+inciso VIII do caput do art. 153 da Constituição Federal, nos termos da lei complementar que o instituiu, observado o disposto no inciso II do caput do art. 126-A deste Ato das Disposições Constitucionais Transitórias. (Redação dada pela Emenda Constitucional nº 143, de 2026)
 
 Art. 126-A. A partir da produção de efeito das alíquotas a que se refere o inciso VI do § 6º do art. 153 da Constituição Federal: (Incluído pela Emenda Constitucional nº 143, de 2026)
 

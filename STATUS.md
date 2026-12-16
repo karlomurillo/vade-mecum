@@ -1,10 +1,10 @@
 # Situação da base
 
-Última execução: **16/12/2026 06:35** (horário de Brasília).
+Última execução: **16/12/2026 16:43** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
-| Constituição da República Federativa do Brasil de 1988 — CF/88 | `federal/constituicao-1988` | OK | 2026-12-16 | 2026-12-13 | 434 |
+| Constituição da República Federativa do Brasil de 1988 — CF/88 | `federal/constituicao-1988` | OK | 2026-12-16 | 2026-12-16 | 434 |
 | Lei nº 10.406, de 10 de janeiro de 2002 — Código Civil | `federal/lei-10406-2002` | OK | 2026-12-16 | 2026-12-10 | 2083 |
 | Lei nº 13.105, de 16 de março de 2015 — Código de Processo Civil | `federal/lei-13105-2015` | OK | 2026-12-16 | 2026-12-04 | 1074 |
 | Lei nº 8.245, de 18 de outubro de 1991 — Lei do Inquilinato | `federal/lei-8245-1991` | OK | 2026-12-16 | 2026-12-04 | 91 |
@@ -107,7 +107,7 @@
 | Resolução nº 02/2015 do Conselho Federal da OAB — Código de Ética e Disciplina da OAB — texto consolidado | `oab/codigo-etica-disciplina-oab` | OK | 2026-12-16 | 2026-12-05 | 86 |
 | Provimento nº 149/2023 da Corregedoria Nacional de Justiça — Código Nacional de Normas da Corregedoria Nacional de Justiça — Foro Extrajudicial (CNN/CN/CNJ-Extra) | `cnj/provimento-149-2023` | OK | 2026-12-16 | 2026-12-09 | 928 |
 | Código de Normas da Corregedoria-Geral da Justiça de Santa Catarina — Foro Judicial — CNCGJ/SC, edição 2025 (Provimento CGJ n. 22/2025) com atualizações | `sc/tjsc-codigo-normas-judicial` | OK | 2026-12-16 | 2026-12-05 | 583 |
-| Código de Normas da Corregedoria-Geral do Foro Extrajudicial de Santa Catarina — versão consolidada mais recente publicada pelo TJSC | `sc/tjsc-codigo-normas-extrajudicial` | ⚠️ ERRO | 2026-12-15 | 2026-12-05 | 1458 |
+| Código de Normas da Corregedoria-Geral do Foro Extrajudicial de Santa Catarina — versão consolidada mais recente publicada pelo TJSC | `sc/tjsc-codigo-normas-extrajudicial` | OK | 2026-12-16 | 2026-12-16 | 1458 |
 | Constituição do Estado de Santa Catarina de 1989 — CE/SC | `sc/sc-constituicao-1989` | OK | 2026-12-16 | 2026-12-11 | 261 |
 | Lei nº 6.745/1985 do Estado de Santa Catarina — Estatuto dos Servidores Públicos Civis do Estado de Santa Catarina | `sc/sc-lei-6745-1985` | OK | 2026-12-16 | 2026-12-05 | 177 |
 | Lei nº 17.292/2017 do Estado de Santa Catarina — Consolidação dos direitos das pessoas com deficiência (inclui reserva de vagas em concursos) | `sc/sc-lei-17292-2017` | OK | 2026-12-16 | 2026-12-05 | 200 |
@@ -144,7 +144,3 @@
 | Lei Complementar nº 620/2022 do Município de Joinville — Plano Diretor de Desenvolvimento Sustentável (PDDS) | `joinville/joinville-lc-620-2022` | OK | 2026-12-16 | 2026-12-05 | 150 |
 | Lei Complementar nº 470/2017 do Município de Joinville — Lei de Ordenamento Territorial (LOT) — texto da lei, sem os anexos | `joinville/joinville-lc-470-2017` | OK | 2026-12-16 | 2026-12-05 | 113 |
 | Lei Complementar nº 336/2011 do Município de Joinville — Estudo Prévio de Impacto de Vizinhança (EIV) | `joinville/joinville-lc-336-2011` | OK | 2026-12-16 | 2026-12-05 | 12 |
-
-## Erros da última execução
-
-- `tjsc-codigo-normas-extrajudicial`: https://www.tjsc.jus.br/documents/d/extrajudicial/codigo_normas_extrajudicial_provimenton-43_2026-assinadodia15_dez-_atualizadoem_15_dezembro_-docx: poucos artigos encontrados (0)

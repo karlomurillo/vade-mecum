@@ -2,6 +2,10 @@
 
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
+## 2026-12-16
+- **Código de Normas da Corregedoria-Geral do Foro Extrajudicial de Santa Catarina (versão consolidada mais recente publicada pelo TJSC)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 322, art. 1.376-A.
+- **Constituição da República Federativa do Brasil de 1988 (CF/88)** — texto vigente alterado em: art. 7.
+
 ## 2026-12-15
 - **Lei nº 10.741/2003 (Estatuto da Pessoa Idosa)** — texto vigente alterado em: (cabeçalho/preâmbulo).
 
