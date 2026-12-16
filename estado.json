@@ -9,8 +9,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:16:37-03:00",
-    "ultima_tentativa": "2026-12-15T12:16:34-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:28:57-03:00",
+    "ultima_tentativa": "2026-12-16T01:28:55-03:00",
     "versao_conversao": 5
   },
   "constituicao-1988": {
@@ -23,8 +23,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-13",
-    "ultima_coleta_ok": "2026-12-15T12:07:46-03:00",
-    "ultima_tentativa": "2026-12-15T12:07:42-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:20:06-03:00",
+    "ultima_tentativa": "2026-12-16T01:20:03-03:00",
     "versao_conversao": 5
   },
   "decreto-11034-2022": {
@@ -42,8 +42,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:14:15-03:00",
-    "ultima_tentativa": "2026-12-15T12:14:12-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:26:29-03:00",
+    "ultima_tentativa": "2026-12-16T01:26:27-03:00",
     "versao_conversao": 5
   },
   "decreto-13135-2026": {
@@ -56,8 +56,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:10:27-03:00",
-    "ultima_tentativa": "2026-12-15T12:10:26-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:22:46-03:00",
+    "ultima_tentativa": "2026-12-16T01:22:45-03:00",
     "versao_conversao": 5
   },
   "decreto-20910-1932": {
@@ -70,8 +70,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:14:41-03:00",
-    "ultima_tentativa": "2026-12-15T12:14:39-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:26:56-03:00",
+    "ultima_tentativa": "2026-12-16T01:26:54-03:00",
     "versao_conversao": 5
   },
   "decreto-2181-1997": {
@@ -84,8 +84,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:10:18-03:00",
-    "ultima_tentativa": "2026-12-15T12:10:15-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:22:38-03:00",
+    "ultima_tentativa": "2026-12-16T01:22:35-03:00",
     "versao_conversao": 5
   },
   "decreto-57663-1966": {
@@ -98,7 +98,7 @@
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
     "ultima_coleta_ok": "2026-12-05T19:31:08-03:00",
-    "ultima_tentativa": "2026-12-15T12:13:24-03:00"
+    "ultima_tentativa": "2026-12-16T01:25:39-03:00"
   },
   "decreto-7962-2013": {
     "artigos": 9,
@@ -110,8 +110,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:10:23-03:00",
-    "ultima_tentativa": "2026-12-15T12:10:21-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:22:42-03:00",
+    "ultima_tentativa": "2026-12-16T01:22:41-03:00",
     "versao_conversao": 5
   },
   "decreto-9508-2018": {
@@ -124,8 +124,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:14:25-03:00",
-    "ultima_tentativa": "2026-12-15T12:14:23-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:26:39-03:00",
+    "ultima_tentativa": "2026-12-16T01:26:38-03:00",
     "versao_conversao": 5
   },
   "decreto-9739-2019": {
@@ -138,8 +138,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:14:30-03:00",
-    "ultima_tentativa": "2026-12-15T12:14:28-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:26:46-03:00",
+    "ultima_tentativa": "2026-12-16T01:26:42-03:00",
     "versao_conversao": 5
   },
   "dl-2848-1940": {
@@ -152,8 +152,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-09",
-    "ultima_coleta_ok": "2026-12-15T12:16:19-03:00",
-    "ultima_tentativa": "2026-12-15T12:16:16-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:28:40-03:00",
+    "ultima_tentativa": "2026-12-16T01:28:38-03:00",
     "versao_conversao": 5
   },
   "dl-3689-1941": {
@@ -166,8 +166,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:16:25-03:00",
-    "ultima_tentativa": "2026-12-15T12:16:22-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:28:45-03:00",
+    "ultima_tentativa": "2026-12-16T01:28:43-03:00",
     "versao_conversao": 5
   },
   "dl-4657-1942": {
@@ -180,8 +180,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:08:31-03:00",
-    "ultima_tentativa": "2026-12-15T12:08:30-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:20:51-03:00",
+    "ultima_tentativa": "2026-12-16T01:20:50-03:00",
     "versao_conversao": 5
   },
   "dl-5452-1943": {
@@ -194,8 +194,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-09",
-    "ultima_coleta_ok": "2026-12-15T12:15:37-03:00",
-    "ultima_tentativa": "2026-12-15T12:15:32-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:27:56-03:00",
+    "ultima_tentativa": "2026-12-16T01:27:51-03:00",
     "versao_conversao": 5
   },
   "dl-911-1969": {
@@ -208,8 +208,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:11:24-03:00",
-    "ultima_tentativa": "2026-12-15T12:11:23-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:23:35-03:00",
+    "ultima_tentativa": "2026-12-16T01:23:34-03:00",
     "versao_conversao": 5
   },
   "joinville-lc-336-2011": {
@@ -222,8 +222,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:21:12-03:00",
-    "ultima_tentativa": "2026-12-15T12:21:09-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:32:29-03:00",
+    "ultima_tentativa": "2026-12-16T01:32:27-03:00",
     "versao_conversao": 5
   },
   "joinville-lc-470-2017": {
@@ -236,8 +236,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:21:06-03:00",
-    "ultima_tentativa": "2026-12-15T12:21:03-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:32:24-03:00",
+    "ultima_tentativa": "2026-12-16T01:32:21-03:00",
     "versao_conversao": 5
   },
   "joinville-lc-620-2022": {
@@ -250,8 +250,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:21:00-03:00",
-    "ultima_tentativa": "2026-12-15T12:20:57-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:32:18-03:00",
+    "ultima_tentativa": "2026-12-16T01:32:10-03:00",
     "versao_conversao": 5
   },
   "lc-116-2003": {
@@ -264,8 +264,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:15:10-03:00",
-    "ultima_tentativa": "2026-12-15T12:15:08-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:27:27-03:00",
+    "ultima_tentativa": "2026-12-16T01:27:24-03:00",
     "versao_conversao": 5
   },
   "lc-123-2006": {
@@ -278,8 +278,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:12:58-03:00",
-    "ultima_tentativa": "2026-12-15T12:12:53-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:25:13-03:00",
+    "ultima_tentativa": "2026-12-16T01:25:07-03:00",
     "versao_conversao": 5
   },
   "lc-150-2015": {
@@ -292,8 +292,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:16:13-03:00",
-    "ultima_tentativa": "2026-12-15T12:16:12-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:28:35-03:00",
+    "ultima_tentativa": "2026-12-16T01:28:32-03:00",
     "versao_conversao": 5
   },
   "lc-214-2025": {
@@ -306,8 +306,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-04",
-    "ultima_coleta_ok": "2026-12-15T12:08:19-03:00",
-    "ultima_tentativa": "2026-12-15T12:08:06-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:20:38-03:00",
+    "ultima_tentativa": "2026-12-16T01:20:27-03:00",
     "versao_conversao": 5
   },
   "lc-227-2026": {
@@ -320,8 +320,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:14:59-03:00",
-    "ultima_tentativa": "2026-12-15T12:14:54-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:27:16-03:00",
+    "ultima_tentativa": "2026-12-16T01:27:10-03:00",
     "versao_conversao": 5
   },
   "lc-87-1996": {
@@ -334,8 +334,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:15:05-03:00",
-    "ultima_tentativa": "2026-12-15T12:15:02-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:27:21-03:00",
+    "ultima_tentativa": "2026-12-16T01:27:19-03:00",
     "versao_conversao": 5
   },
   "lei-10257-2001": {
@@ -348,8 +348,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:11:33-03:00",
-    "ultima_tentativa": "2026-12-15T12:11:31-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:23:45-03:00",
+    "ultima_tentativa": "2026-12-16T01:23:43-03:00",
     "versao_conversao": 5
   },
   "lei-10259-2001": {
@@ -362,8 +362,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:09:23-03:00",
-    "ultima_tentativa": "2026-12-15T12:09:21-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:21:45-03:00",
+    "ultima_tentativa": "2026-12-16T01:21:43-03:00",
     "versao_conversao": 5
   },
   "lei-10406-2002": {
@@ -376,8 +376,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-10",
-    "ultima_coleta_ok": "2026-12-15T12:07:51-03:00",
-    "ultima_tentativa": "2026-12-15T12:07:49-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:20:12-03:00",
+    "ultima_tentativa": "2026-12-16T01:20:09-03:00",
     "versao_conversao": 5
   },
   "lei-10522-2002": {
@@ -390,8 +390,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:15:14-03:00",
-    "ultima_tentativa": "2026-12-15T12:15:13-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:27:31-03:00",
+    "ultima_tentativa": "2026-12-16T01:27:30-03:00",
     "versao_conversao": 5
   },
   "lei-1060-1950": {
@@ -404,8 +404,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:09:32-03:00",
-    "ultima_tentativa": "2026-12-15T12:09:31-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:21:54-03:00",
+    "ultima_tentativa": "2026-12-16T01:21:53-03:00",
     "versao_conversao": 5
   },
   "lei-10741-2003": {
@@ -418,8 +418,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-15",
-    "ultima_coleta_ok": "2026-12-15T12:10:48-03:00",
-    "ultima_tentativa": "2026-12-15T12:10:34-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:22:56-03:00",
+    "ultima_tentativa": "2026-12-16T01:22:54-03:00",
     "versao_conversao": 5
   },
   "lei-10931-2004": {
@@ -432,8 +432,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:13:29-03:00",
-    "ultima_tentativa": "2026-12-15T12:13:27-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:25:43-03:00",
+    "ultima_tentativa": "2026-12-16T01:25:42-03:00",
     "versao_conversao": 5
   },
   "lei-11101-2005": {
@@ -446,8 +446,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:13:03-03:00",
-    "ultima_tentativa": "2026-12-15T12:13:01-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:25:17-03:00",
+    "ultima_tentativa": "2026-12-16T01:25:16-03:00",
     "versao_conversao": 5
   },
   "lei-11196-2005": {
@@ -460,8 +460,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-04",
-    "ultima_coleta_ok": "2026-12-15T12:08:23-03:00",
-    "ultima_tentativa": "2026-12-15T12:08:22-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:20:43-03:00",
+    "ultima_tentativa": "2026-12-16T01:20:41-03:00",
     "versao_conversao": 5
   },
   "lei-11340-2006": {
@@ -474,8 +474,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:12:35-03:00",
-    "ultima_tentativa": "2026-12-15T12:12:32-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:24:50-03:00",
+    "ultima_tentativa": "2026-12-16T01:24:47-03:00",
     "versao_conversao": 5
   },
   "lei-11419-2006": {
@@ -488,8 +488,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:09:48-03:00",
-    "ultima_tentativa": "2026-12-15T12:09:46-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:22:10-03:00",
+    "ultima_tentativa": "2026-12-16T01:22:07-03:00",
     "versao_conversao": 5
   },
   "lei-11804-2008": {
@@ -502,8 +502,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:12:10-03:00",
-    "ultima_tentativa": "2026-12-15T12:12:08-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:24:24-03:00",
+    "ultima_tentativa": "2026-12-16T01:24:22-03:00",
     "versao_conversao": 5
   },
   "lei-12016-2009": {
@@ -516,8 +516,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:08:42-03:00",
-    "ultima_tentativa": "2026-12-15T12:08:40-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:21:03-03:00",
+    "ultima_tentativa": "2026-12-16T01:21:00-03:00",
     "versao_conversao": 5
   },
   "lei-12153-2009": {
@@ -530,8 +530,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:09:28-03:00",
-    "ultima_tentativa": "2026-12-15T12:09:26-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:21:50-03:00",
+    "ultima_tentativa": "2026-12-16T01:21:48-03:00",
     "versao_conversao": 5
   },
   "lei-12288-2010": {
@@ -544,8 +544,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:14:36-03:00",
-    "ultima_tentativa": "2026-12-15T12:14:33-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:26:51-03:00",
+    "ultima_tentativa": "2026-12-16T01:26:49-03:00",
     "versao_conversao": 5
   },
   "lei-12318-2010": {
@@ -558,8 +558,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:12:40-03:00",
-    "ultima_tentativa": "2026-12-15T12:12:38-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:24:55-03:00",
+    "ultima_tentativa": "2026-12-16T01:24:53-03:00",
     "versao_conversao": 5
   },
   "lei-12527-2011": {
@@ -572,8 +572,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:08:57-03:00",
-    "ultima_tentativa": "2026-12-15T12:08:55-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:21:18-03:00",
+    "ultima_tentativa": "2026-12-16T01:21:15-03:00",
     "versao_conversao": 5
   },
   "lei-12846-2013": {
@@ -586,8 +586,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-04",
-    "ultima_coleta_ok": "2026-12-15T12:08:27-03:00",
-    "ultima_tentativa": "2026-12-15T12:08:26-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:20:47-03:00",
+    "ultima_tentativa": "2026-12-16T01:20:46-03:00",
     "versao_conversao": 5
   },
   "lei-12965-2014": {
@@ -600,8 +600,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:09:07-03:00",
-    "ultima_tentativa": "2026-12-15T12:09:04-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:21:29-03:00",
+    "ultima_tentativa": "2026-12-16T01:21:26-03:00",
     "versao_conversao": 5
   },
   "lei-12990-2014": {
@@ -614,8 +614,8 @@
     "revogada": true,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:14:20-03:00",
-    "ultima_tentativa": "2026-12-15T12:14:18-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:26:35-03:00",
+    "ultima_tentativa": "2026-12-16T01:26:32-03:00",
     "versao_conversao": 5
   },
   "lei-13105-2015": {
@@ -628,8 +628,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-04",
-    "ultima_coleta_ok": "2026-12-15T12:07:59-03:00",
-    "ultima_tentativa": "2026-12-15T12:07:54-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:20:20-03:00",
+    "ultima_tentativa": "2026-12-16T01:20:15-03:00",
     "versao_conversao": 5
   },
   "lei-13140-2015": {
@@ -642,8 +642,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:09:43-03:00",
-    "ultima_tentativa": "2026-12-15T12:09:40-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:22:04-03:00",
+    "ultima_tentativa": "2026-12-16T01:22:02-03:00",
     "versao_conversao": 5
   },
   "lei-13146-2015": {
@@ -656,8 +656,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:10:53-03:00",
-    "ultima_tentativa": "2026-12-15T12:10:51-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:23:03-03:00",
+    "ultima_tentativa": "2026-12-16T01:22:59-03:00",
     "versao_conversao": 5
   },
   "lei-13460-2017": {
@@ -670,8 +670,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:14:47-03:00",
-    "ultima_tentativa": "2026-12-15T12:14:44-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:27:02-03:00",
+    "ultima_tentativa": "2026-12-16T01:26:59-03:00",
     "versao_conversao": 5
   },
   "lei-13465-2017": {
@@ -684,8 +684,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:11:39-03:00",
-    "ultima_tentativa": "2026-12-15T12:11:36-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:23:52-03:00",
+    "ultima_tentativa": "2026-12-16T01:23:48-03:00",
     "versao_conversao": 5
   },
   "lei-13709-2018": {
@@ -698,8 +698,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:09:01-03:00",
-    "ultima_tentativa": "2026-12-15T12:09:00-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:21:23-03:00",
+    "ultima_tentativa": "2026-12-16T01:21:21-03:00",
     "versao_conversao": 5
   },
   "lei-13874-2019": {
@@ -712,8 +712,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:13:08-03:00",
-    "ultima_tentativa": "2026-12-15T12:13:06-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:25:22-03:00",
+    "ultima_tentativa": "2026-12-16T01:25:20-03:00",
     "versao_conversao": 5
   },
   "lei-13966-2019": {
@@ -726,8 +726,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:13:33-03:00",
-    "ultima_tentativa": "2026-12-15T12:13:32-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:25:48-03:00",
+    "ultima_tentativa": "2026-12-16T01:25:46-03:00",
     "versao_conversao": 5
   },
   "lei-13988-2020": {
@@ -740,8 +740,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:15:19-03:00",
-    "ultima_tentativa": "2026-12-15T12:15:17-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:27:37-03:00",
+    "ultima_tentativa": "2026-12-16T01:27:34-03:00",
     "versao_conversao": 5
   },
   "lei-14063-2020": {
@@ -754,8 +754,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:10:04-03:00",
-    "ultima_tentativa": "2026-12-15T12:10:01-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:22:24-03:00",
+    "ultima_tentativa": "2026-12-16T01:22:22-03:00",
     "versao_conversao": 5
   },
   "lei-14133-2021": {
@@ -768,8 +768,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:13:55-03:00",
-    "ultima_tentativa": "2026-12-15T12:13:51-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:26:10-03:00",
+    "ultima_tentativa": "2026-12-16T01:26:07-03:00",
     "versao_conversao": 5
   },
   "lei-14965-2024": {
@@ -782,8 +782,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:14:04-03:00",
-    "ultima_tentativa": "2026-12-15T12:14:02-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:26:20-03:00",
+    "ultima_tentativa": "2026-12-16T01:26:18-03:00",
     "versao_conversao": 5
   },
   "lei-15040-2024": {
@@ -796,8 +796,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:11:45-03:00",
-    "ultima_tentativa": "2026-12-15T12:11:42-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:23:57-03:00",
+    "ultima_tentativa": "2026-12-16T01:23:55-03:00",
     "versao_conversao": 5
   },
   "lei-15142-2025": {
@@ -810,8 +810,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:14:09-03:00",
-    "ultima_tentativa": "2026-12-15T12:14:07-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:26:24-03:00",
+    "ultima_tentativa": "2026-12-16T01:26:23-03:00",
     "versao_conversao": 5
   },
   "lei-4591-1964": {
@@ -824,8 +824,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:11:15-03:00",
-    "ultima_tentativa": "2026-12-15T12:11:13-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:23:25-03:00",
+    "ultima_tentativa": "2026-12-16T01:23:23-03:00",
     "versao_conversao": 5
   },
   "lei-4717-1965": {
@@ -838,8 +838,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:08:52-03:00",
-    "ultima_tentativa": "2026-12-15T12:08:50-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:21:12-03:00",
+    "ultima_tentativa": "2026-12-16T01:21:10-03:00",
     "versao_conversao": 5
   },
   "lei-4886-1965": {
@@ -852,8 +852,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:13:38-03:00",
-    "ultima_tentativa": "2026-12-15T12:13:36-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:25:54-03:00",
+    "ultima_tentativa": "2026-12-16T01:25:51-03:00",
     "versao_conversao": 5
   },
   "lei-5172-1966": {
@@ -866,8 +866,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:14:51-03:00",
-    "ultima_tentativa": "2026-12-15T12:14:50-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:27:07-03:00",
+    "ultima_tentativa": "2026-12-16T01:27:05-03:00",
     "versao_conversao": 5
   },
   "lei-5474-1968": {
@@ -880,8 +880,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:13:21-03:00",
-    "ultima_tentativa": "2026-12-15T12:13:21-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:25:36-03:00",
+    "ultima_tentativa": "2026-12-16T01:25:35-03:00",
     "versao_conversao": 5
   },
   "lei-5478-1968": {
@@ -894,8 +894,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:12:05-03:00",
-    "ultima_tentativa": "2026-12-15T12:12:04-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:24:19-03:00",
+    "ultima_tentativa": "2026-12-16T01:24:17-03:00",
     "versao_conversao": 5
   },
   "lei-5764-1971": {
@@ -908,8 +908,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:13:13-03:00",
-    "ultima_tentativa": "2026-12-15T12:13:11-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:25:27-03:00",
+    "ultima_tentativa": "2026-12-16T01:25:25-03:00",
     "versao_conversao": 5
   },
   "lei-6015-1973": {
@@ -922,8 +922,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:11:05-03:00",
-    "ultima_tentativa": "2026-12-15T12:11:02-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:23:15-03:00",
+    "ultima_tentativa": "2026-12-16T01:23:12-03:00",
     "versao_conversao": 5
   },
   "lei-6019-1974": {
@@ -936,8 +936,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:16:09-03:00",
-    "ultima_tentativa": "2026-12-15T12:16:08-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:28:29-03:00",
+    "ultima_tentativa": "2026-12-16T01:28:28-03:00",
     "versao_conversao": 5
   },
   "lei-605-1949": {
@@ -950,8 +950,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:15:41-03:00",
-    "ultima_tentativa": "2026-12-15T12:15:40-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:28:01-03:00",
+    "ultima_tentativa": "2026-12-16T01:27:59-03:00",
     "versao_conversao": 5
   },
   "lei-6404-1976": {
@@ -964,8 +964,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:12:46-03:00",
-    "ultima_tentativa": "2026-12-15T12:12:43-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:25:01-03:00",
+    "ultima_tentativa": "2026-12-16T01:24:58-03:00",
     "versao_conversao": 5
   },
   "lei-6515-1977": {
@@ -978,8 +978,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:12:25-03:00",
-    "ultima_tentativa": "2026-12-15T12:12:23-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:24:39-03:00",
+    "ultima_tentativa": "2026-12-16T01:24:37-03:00",
     "versao_conversao": 5
   },
   "lei-6729-1979": {
@@ -992,8 +992,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:13:43-03:00",
-    "ultima_tentativa": "2026-12-15T12:13:41-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:25:59-03:00",
+    "ultima_tentativa": "2026-12-16T01:25:57-03:00",
     "versao_conversao": 5
   },
   "lei-6766-1979": {
@@ -1006,8 +1006,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:11:28-03:00",
-    "ultima_tentativa": "2026-12-15T12:11:27-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:23:40-03:00",
+    "ultima_tentativa": "2026-12-16T01:23:38-03:00",
     "versao_conversao": 5
   },
   "lei-6830-1980": {
@@ -1020,8 +1020,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:09:53-03:00",
-    "ultima_tentativa": "2026-12-15T12:09:51-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:22:15-03:00",
+    "ultima_tentativa": "2026-12-16T01:22:13-03:00",
     "versao_conversao": 5
   },
   "lei-6858-1980": {
@@ -1034,8 +1034,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:11:55-03:00",
-    "ultima_tentativa": "2026-12-15T12:11:53-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:24:08-03:00",
+    "ultima_tentativa": "2026-12-16T01:24:06-03:00",
     "versao_conversao": 5
   },
   "lei-7347-1985": {
@@ -1048,8 +1048,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:08:47-03:00",
-    "ultima_tentativa": "2026-12-15T12:08:45-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:21:07-03:00",
+    "ultima_tentativa": "2026-12-16T01:21:06-03:00",
     "versao_conversao": 5
   },
   "lei-7357-1985": {
@@ -1062,8 +1062,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:13:18-03:00",
-    "ultima_tentativa": "2026-12-15T12:13:16-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:25:32-03:00",
+    "ultima_tentativa": "2026-12-16T01:25:30-03:00",
     "versao_conversao": 5
   },
   "lei-7998-1990": {
@@ -1076,8 +1076,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:15:54-03:00",
-    "ultima_tentativa": "2026-12-15T12:15:53-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:28:14-03:00",
+    "ultima_tentativa": "2026-12-16T01:28:14-03:00",
     "versao_conversao": 5
   },
   "lei-8009-1990": {
@@ -1090,8 +1090,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:09:58-03:00",
-    "ultima_tentativa": "2026-12-15T12:09:56-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:22:19-03:00",
+    "ultima_tentativa": "2026-12-16T01:22:18-03:00",
     "versao_conversao": 5
   },
   "lei-8036-1990": {
@@ -1104,8 +1104,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:15:50-03:00",
-    "ultima_tentativa": "2026-12-15T12:15:49-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:28:11-03:00",
+    "ultima_tentativa": "2026-12-16T01:28:08-03:00",
     "versao_conversao": 5
   },
   "lei-8069-1990": {
@@ -1118,8 +1118,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:12:15-03:00",
-    "ultima_tentativa": "2026-12-15T12:12:13-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:24:29-03:00",
+    "ultima_tentativa": "2026-12-16T01:24:27-03:00",
     "versao_conversao": 5
   },
   "lei-8078-1990": {
@@ -1132,8 +1132,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:10:12-03:00",
-    "ultima_tentativa": "2026-12-15T12:10:10-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:22:32-03:00",
+    "ultima_tentativa": "2026-12-16T01:22:31-03:00",
     "versao_conversao": 5
   },
   "lei-8112-1990": {
@@ -1146,8 +1146,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:13:48-03:00",
-    "ultima_tentativa": "2026-12-15T12:13:46-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:26:04-03:00",
+    "ultima_tentativa": "2026-12-16T01:26:02-03:00",
     "versao_conversao": 5
   },
   "lei-8137-1990": {
@@ -1160,8 +1160,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:10:59-03:00",
-    "ultima_tentativa": "2026-12-15T12:10:56-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:23:09-03:00",
+    "ultima_tentativa": "2026-12-16T01:23:06-03:00",
     "versao_conversao": 5
   },
   "lei-8212-1991": {
@@ -1174,8 +1174,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:16:05-03:00",
-    "ultima_tentativa": "2026-12-15T12:16:03-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:28:25-03:00",
+    "ultima_tentativa": "2026-12-16T01:28:23-03:00",
     "versao_conversao": 5
   },
   "lei-8213-1991": {
@@ -1188,8 +1188,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:16:00-03:00",
-    "ultima_tentativa": "2026-12-15T12:15:57-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:28:20-03:00",
+    "ultima_tentativa": "2026-12-16T01:28:17-03:00",
     "versao_conversao": 5
   },
   "lei-8245-1991": {
@@ -1202,8 +1202,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-04",
-    "ultima_coleta_ok": "2026-12-15T12:08:03-03:00",
-    "ultima_tentativa": "2026-12-15T12:08:02-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:20:24-03:00",
+    "ultima_tentativa": "2026-12-16T01:20:23-03:00",
     "versao_conversao": 5
   },
   "lei-8397-1992": {
@@ -1216,8 +1216,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:15:24-03:00",
-    "ultima_tentativa": "2026-12-15T12:15:22-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:27:42-03:00",
+    "ultima_tentativa": "2026-12-16T01:27:40-03:00",
     "versao_conversao": 5
   },
   "lei-8429-1992": {
@@ -1230,8 +1230,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:13:59-03:00",
-    "ultima_tentativa": "2026-12-15T12:13:58-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:26:15-03:00",
+    "ultima_tentativa": "2026-12-16T01:26:13-03:00",
     "versao_conversao": 5
   },
   "lei-8560-1992": {
@@ -1244,8 +1244,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:12:20-03:00",
-    "ultima_tentativa": "2026-12-15T12:12:18-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:24:34-03:00",
+    "ultima_tentativa": "2026-12-16T01:24:32-03:00",
     "versao_conversao": 5
   },
   "lei-8906-1994": {
@@ -1258,8 +1258,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:09:13-03:00",
-    "ultima_tentativa": "2026-12-15T12:09:10-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:21:34-03:00",
+    "ultima_tentativa": "2026-12-16T01:21:32-03:00",
     "versao_conversao": 5
   },
   "lei-8934-1994": {
@@ -1272,8 +1272,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:12:50-03:00",
-    "ultima_tentativa": "2026-12-15T12:12:49-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:25:04-03:00",
+    "ultima_tentativa": "2026-12-16T01:25:04-03:00",
     "versao_conversao": 5
   },
   "lei-8935-1994": {
@@ -1286,8 +1286,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:11:10-03:00",
-    "ultima_tentativa": "2026-12-15T12:11:08-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:23:20-03:00",
+    "ultima_tentativa": "2026-12-16T01:23:18-03:00",
     "versao_conversao": 5
   },
   "lei-9029-1995": {
@@ -1300,8 +1300,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:15:46-03:00",
-    "ultima_tentativa": "2026-12-15T12:15:44-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:28:05-03:00",
+    "ultima_tentativa": "2026-12-16T01:28:04-03:00",
     "versao_conversao": 5
   },
   "lei-9099-1995": {
@@ -1314,8 +1314,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:09:18-03:00",
-    "ultima_tentativa": "2026-12-15T12:09:16-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:21:40-03:00",
+    "ultima_tentativa": "2026-12-16T01:21:37-03:00",
     "versao_conversao": 5
   },
   "lei-9278-1996": {
@@ -1328,8 +1328,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:12:29-03:00",
-    "ultima_tentativa": "2026-12-15T12:12:28-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:24:44-03:00",
+    "ultima_tentativa": "2026-12-16T01:24:42-03:00",
     "versao_conversao": 5
   },
   "lei-9307-1996": {
@@ -1342,8 +1342,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:09:37-03:00",
-    "ultima_tentativa": "2026-12-15T12:09:35-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:21:59-03:00",
+    "ultima_tentativa": "2026-12-16T01:21:57-03:00",
     "versao_conversao": 5
   },
   "lei-9430-1996": {
@@ -1356,8 +1356,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:15:29-03:00",
-    "ultima_tentativa": "2026-12-15T12:15:27-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:27:48-03:00",
+    "ultima_tentativa": "2026-12-16T01:27:45-03:00",
     "versao_conversao": 5
   },
   "lei-9492-1997": {
@@ -1370,8 +1370,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:11:50-03:00",
-    "ultima_tentativa": "2026-12-15T12:11:48-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:24:03-03:00",
+    "ultima_tentativa": "2026-12-16T01:24:00-03:00",
     "versao_conversao": 5
   },
   "lei-9503-1997": {
@@ -1384,8 +1384,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:12:01-03:00",
-    "ultima_tentativa": "2026-12-15T12:11:58-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:24:14-03:00",
+    "ultima_tentativa": "2026-12-16T01:24:11-03:00",
     "versao_conversao": 5
   },
   "lei-9514-1997": {
@@ -1398,8 +1398,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:11:20-03:00",
-    "ultima_tentativa": "2026-12-15T12:11:18-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:23:31-03:00",
+    "ultima_tentativa": "2026-12-16T01:23:28-03:00",
     "versao_conversao": 5
   },
   "lei-9656-1998": {
@@ -1412,8 +1412,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:10:31-03:00",
-    "ultima_tentativa": "2026-12-15T12:10:30-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:22:51-03:00",
+    "ultima_tentativa": "2026-12-16T01:22:49-03:00",
     "versao_conversao": 5
   },
   "lei-9784-1999": {
@@ -1426,8 +1426,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:08:37-03:00",
-    "ultima_tentativa": "2026-12-15T12:08:34-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:20:57-03:00",
+    "ultima_tentativa": "2026-12-16T01:20:54-03:00",
     "versao_conversao": 5
   },
   "mp-2200-2-2001": {
@@ -1440,8 +1440,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:10:07-03:00",
-    "ultima_tentativa": "2026-12-15T12:10:07-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:22:28-03:00",
+    "ultima_tentativa": "2026-12-16T01:22:27-03:00",
     "versao_conversao": 5
   },
   "provimento-149-2023": {
@@ -1454,8 +1454,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-09",
-    "ultima_coleta_ok": "2026-12-15T12:16:45-03:00",
-    "ultima_tentativa": "2026-12-15T12:16:40-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:29:05-03:00",
+    "ultima_tentativa": "2026-12-16T01:29:00-03:00",
     "versao_conversao": 5
   },
   "regulamento-geral-eaoab": {
@@ -1468,8 +1468,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:16:31-03:00",
-    "ultima_tentativa": "2026-12-15T12:16:28-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:28:52-03:00",
+    "ultima_tentativa": "2026-12-16T01:28:48-03:00",
     "versao_conversao": 5
   },
   "sc-constituicao-1989": {
@@ -1482,8 +1482,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-11",
-    "ultima_coleta_ok": "2026-12-15T12:17:07-03:00",
-    "ultima_tentativa": "2026-12-15T12:17:05-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:29:24-03:00",
+    "ultima_tentativa": "2026-12-16T01:29:21-03:00",
     "versao_conversao": 5
   },
   "sc-lc-156-1997": {
@@ -1496,8 +1496,8 @@
     "revogada": true,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:17:54-03:00",
-    "ultima_tentativa": "2026-12-15T12:17:51-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:30:10-03:00",
+    "ultima_tentativa": "2026-12-16T01:30:08-03:00",
     "versao_conversao": 5
   },
   "sc-lc-219-2001": {
@@ -1510,8 +1510,8 @@
     "revogada": true,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:17:59-03:00",
-    "ultima_tentativa": "2026-12-15T12:17:57-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:30:15-03:00",
+    "ultima_tentativa": "2026-12-16T01:30:13-03:00",
     "versao_conversao": 5
   },
   "sc-lc-317-2005": {
@@ -1524,8 +1524,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:18:46-03:00",
-    "ultima_tentativa": "2026-12-15T12:18:28-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:30:44-03:00",
+    "ultima_tentativa": "2026-12-16T01:30:42-03:00",
     "versao_conversao": 5
   },
   "sc-lc-339-2006": {
@@ -1538,8 +1538,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:18:10-03:00",
-    "ultima_tentativa": "2026-12-15T12:18:07-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:30:25-03:00",
+    "ultima_tentativa": "2026-12-16T01:30:23-03:00",
     "versao_conversao": 5
   },
   "sc-lc-367-2006": {
@@ -1552,8 +1552,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:18:15-03:00",
-    "ultima_tentativa": "2026-12-15T12:18:13-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:30:29-03:00",
+    "ultima_tentativa": "2026-12-16T01:30:28-03:00",
     "versao_conversao": 5
   },
   "sc-lc-412-2008": {
@@ -1566,8 +1566,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:18:57-03:00",
-    "ultima_tentativa": "2026-12-15T12:18:54-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:30:54-03:00",
+    "ultima_tentativa": "2026-12-16T01:30:52-03:00",
     "versao_conversao": 5
   },
   "sc-lc-465-2009": {
@@ -1580,8 +1580,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-10",
-    "ultima_coleta_ok": "2026-12-15T12:19:42-03:00",
-    "ultima_tentativa": "2026-12-15T12:19:41-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:31:42-03:00",
+    "ultima_tentativa": "2026-12-16T01:31:40-03:00",
     "versao_conversao": 5
   },
   "sc-lc-491-2010": {
@@ -1594,8 +1594,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:18:51-03:00",
-    "ultima_tentativa": "2026-12-15T12:18:49-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:30:49-03:00",
+    "ultima_tentativa": "2026-12-16T01:30:47-03:00",
     "versao_conversao": 5
   },
   "sc-lc-575-2012": {
@@ -1608,8 +1608,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:18:20-03:00",
-    "ultima_tentativa": "2026-12-15T12:18:18-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:30:34-03:00",
+    "ultima_tentativa": "2026-12-16T01:30:32-03:00",
     "versao_conversao": 5
   },
   "sc-lc-738-2019": {
@@ -1622,8 +1622,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:18:25-03:00",
-    "ultima_tentativa": "2026-12-15T12:18:23-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:30:39-03:00",
+    "ultima_tentativa": "2026-12-16T01:30:37-03:00",
     "versao_conversao": 5
   },
   "sc-lc-755-2019": {
@@ -1636,8 +1636,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:17:22-03:00",
-    "ultima_tentativa": "2026-12-15T12:17:20-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:29:39-03:00",
+    "ultima_tentativa": "2026-12-16T01:29:37-03:00",
     "versao_conversao": 5
   },
   "sc-lei-10297-1996": {
@@ -1650,8 +1650,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:17:44-03:00",
-    "ultima_tentativa": "2026-12-15T12:17:41-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:30:00-03:00",
+    "ultima_tentativa": "2026-12-16T01:29:58-03:00",
     "versao_conversao": 5
   },
   "sc-lei-13136-2004": {
@@ -1664,8 +1664,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-10",
-    "ultima_coleta_ok": "2026-12-15T12:17:38-03:00",
-    "ultima_tentativa": "2026-12-15T12:17:37-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:29:55-03:00",
+    "ultima_tentativa": "2026-12-16T01:29:53-03:00",
     "versao_conversao": 5
   },
   "sc-lei-14675-2009": {
@@ -1678,8 +1678,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:20:24-03:00",
-    "ultima_tentativa": "2026-12-15T12:20:22-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:31:52-03:00",
+    "ultima_tentativa": "2026-12-16T01:31:50-03:00",
     "versao_conversao": 5
   },
   "sc-lei-17292-2017": {
@@ -1692,8 +1692,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:17:17-03:00",
-    "ultima_tentativa": "2026-12-15T12:17:15-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:29:34-03:00",
+    "ultima_tentativa": "2026-12-16T01:29:32-03:00",
     "versao_conversao": 5
   },
   "sc-lei-17492-2018": {
@@ -1706,8 +1706,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:20:50-03:00",
-    "ultima_tentativa": "2026-12-15T12:20:32-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:32:02-03:00",
+    "ultima_tentativa": "2026-12-16T01:32:00-03:00",
     "versao_conversao": 5
   },
   "sc-lei-17654-2018": {
@@ -1720,8 +1720,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:17:28-03:00",
-    "ultima_tentativa": "2026-12-15T12:17:25-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:29:44-03:00",
+    "ultima_tentativa": "2026-12-16T01:29:42-03:00",
     "versao_conversao": 5
   },
   "sc-lei-18781-2023": {
@@ -1734,8 +1734,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-10",
-    "ultima_coleta_ok": "2026-12-15T12:19:16-03:00",
-    "ultima_tentativa": "2026-12-15T12:19:15-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:31:15-03:00",
+    "ultima_tentativa": "2026-12-16T01:31:13-03:00",
     "versao_conversao": 5
   },
   "sc-lei-19030-2024": {
@@ -1748,8 +1748,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-10",
-    "ultima_coleta_ok": "2026-12-15T12:19:21-03:00",
-    "ultima_tentativa": "2026-12-15T12:19:19-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:31:20-03:00",
+    "ultima_tentativa": "2026-12-16T01:31:18-03:00",
     "versao_conversao": 5
   },
   "sc-lei-19609-2025": {
@@ -1762,8 +1762,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:20:19-03:00",
-    "ultima_tentativa": "2026-12-15T12:19:45-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:31:47-03:00",
+    "ultima_tentativa": "2026-12-16T01:31:45-03:00",
     "versao_conversao": 5
   },
   "sc-lei-3938-1966": {
@@ -1776,8 +1776,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-10",
-    "ultima_coleta_ok": "2026-12-15T12:19:25-03:00",
-    "ultima_tentativa": "2026-12-15T12:19:24-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:31:25-03:00",
+    "ultima_tentativa": "2026-12-16T01:31:23-03:00",
     "versao_conversao": 5
   },
   "sc-lei-5624-1979": {
@@ -1790,8 +1790,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:17:34-03:00",
-    "ultima_tentativa": "2026-12-15T12:17:31-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:29:50-03:00",
+    "ultima_tentativa": "2026-12-16T01:29:47-03:00",
     "versao_conversao": 5
   },
   "sc-lei-5983-1981": {
@@ -1804,8 +1804,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:19:30-03:00",
-    "ultima_tentativa": "2026-12-15T12:19:28-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:31:30-03:00",
+    "ultima_tentativa": "2026-12-16T01:31:28-03:00",
     "versao_conversao": 5
   },
   "sc-lei-6063-1982": {
@@ -1818,8 +1818,8 @@
     "revogada": true,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:20:29-03:00",
-    "ultima_tentativa": "2026-12-15T12:20:27-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:31:57-03:00",
+    "ultima_tentativa": "2026-12-16T01:31:55-03:00",
     "versao_conversao": 5
   },
   "sc-lei-6218-1983": {
@@ -1832,8 +1832,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:19:12-03:00",
-    "ultima_tentativa": "2026-12-15T12:19:10-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:31:10-03:00",
+    "ultima_tentativa": "2026-12-16T01:31:08-03:00",
     "versao_conversao": 5
   },
   "sc-lei-6320-1983": {
@@ -1846,8 +1846,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:20:54-03:00",
-    "ultima_tentativa": "2026-12-15T12:20:53-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:32:07-03:00",
+    "ultima_tentativa": "2026-12-16T01:32:05-03:00",
     "versao_conversao": 5
   },
   "sc-lei-6745-1985": {
@@ -1860,8 +1860,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:17:12-03:00",
-    "ultima_tentativa": "2026-12-15T12:17:10-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:29:29-03:00",
+    "ultima_tentativa": "2026-12-16T01:29:27-03:00",
     "versao_conversao": 5
   },
   "sc-lei-6843-1986": {
@@ -1874,8 +1874,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:19:07-03:00",
-    "ultima_tentativa": "2026-12-15T12:19:04-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:31:05-03:00",
+    "ultima_tentativa": "2026-12-16T01:31:02-03:00",
     "versao_conversao": 5
   },
   "sc-lei-6844-1986": {
@@ -1888,8 +1888,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:19:01-03:00",
-    "ultima_tentativa": "2026-12-15T12:19:00-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:30:59-03:00",
+    "ultima_tentativa": "2026-12-16T01:30:57-03:00",
     "versao_conversao": 5
   },
   "sc-lei-7541-1988": {
@@ -1902,8 +1902,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:19:38-03:00",
-    "ultima_tentativa": "2026-12-15T12:19:33-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:31:37-03:00",
+    "ultima_tentativa": "2026-12-16T01:31:33-03:00",
     "versao_conversao": 5
   },
   "sc-lei-7543-1988": {
@@ -1916,8 +1916,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:17:48-03:00",
-    "ultima_tentativa": "2026-12-15T12:17:47-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:30:05-03:00",
+    "ultima_tentativa": "2026-12-16T01:30:03-03:00",
     "versao_conversao": 5
   },
   "sc-lei-8067-1990": {
@@ -1930,8 +1930,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-06",
-    "ultima_coleta_ok": "2026-12-15T12:18:04-03:00",
-    "ultima_tentativa": "2026-12-15T12:18:02-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:30:20-03:00",
+    "ultima_tentativa": "2026-12-16T01:30:18-03:00",
     "versao_conversao": 5
   },
   "tjsc-codigo-normas-extrajudicial": {
@@ -1939,13 +1939,13 @@
     "aviso": null,
     "caracteres": 1066460,
     "dias_versao_divergente": 0,
-    "erro": null,
+    "erro": "https://www.tjsc.jus.br/documents/d/extrajudicial/codigo_normas_extrajudicial_provimenton-43_2026-assinadodia15_dez-_atualizadoem_15_dezembro_-docx: poucos artigos encontrados (0)",
     "fonte": "https://www.tjsc.jus.br/documents/d/extrajudicial/codigo_normas_extrajudicial_provimenton-49_2026_atualizadoem_26_outubro_-pdf",
     "revogada": false,
-    "situacao": "OK",
+    "situacao": "ERRO",
     "ultima_alteracao": "2026-12-05",
     "ultima_coleta_ok": "2026-12-15T12:17:02-03:00",
-    "ultima_tentativa": "2026-12-15T12:16:55-03:00",
+    "ultima_tentativa": "2026-12-16T01:29:15-03:00",
     "versao_conversao": 5
   },
   "tjsc-codigo-normas-judicial": {
@@ -1958,8 +1958,8 @@
     "revogada": false,
     "situacao": "OK",
     "ultima_alteracao": "2026-12-05",
-    "ultima_coleta_ok": "2026-12-15T12:16:52-03:00",
-    "ultima_tentativa": "2026-12-15T12:16:48-03:00",
+    "ultima_coleta_ok": "2026-12-16T01:29:12-03:00",
+    "ultima_tentativa": "2026-12-16T01:29:08-03:00",
     "versao_conversao": 5
   }
 }
