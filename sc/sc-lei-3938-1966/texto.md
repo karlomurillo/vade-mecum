@@ -14,9 +14,9 @@ Procedência: Governamental
 
 Natureza: PL 161/66
 
-DO. 8.205 de 30/12/66
+DOE: 8.205 de 30/12/66
 
-Alterada pelas Leis: 3.985/1967; 4.142/1968; 4.220/1968; 4.700/1971; 5.475/1978; 5.644/1979; 5.702/1980; 5.811/1980; 6.195/1982; 6.294/1983; 6.895/1986; 7.168/1987; 7.923/1990; 9.004/1993; 9.941/1995; 10.789/1998; 11.846/2001; 12.002/2001; 12.855/2003; 12.913/2004; 13.104/2004; 13.441/2005; 13.568/2005; 13.572/2005; 14.264/2007; 14.461/2008; 14.967/2009; 15.242/2010; 15.856/2012; 17.427/2017; 17.878/2019; 17.994/2020; 18.045/2020; 18.165/2021; 18.556/2022; 18.721/2023; 19.048/2024;
+Alterada pelas Leis: 3.985/1967; 4.142/1968; 4.220/1968; 4.700/1971; 5.475/1978; 5.644/1979; 5.702/1980; 5.811/1980; 6.195/1982; 6.294/1983; 6.895/1986; 7.168/1987; 7.923/1990; 9.004/1993; 9.941/1995; 10.789/1998; 11.846/2001; 12.002/2001; 12.855/2003; 12.913/2004; 13.104/2004; 13.441/2005; 13.568/2005; 13.572/2005; 14.264/2007; 14.461/2008; 14.967/2009; 15.242/2010; 15.856/2012; 17.427/2017; 17.878/2019; 17.994/2020; 18.045/2020; 18.165/2021; 18.556/2022; 18.721/2023; 19.048/2024; 20.139/2026; 20.143/2026
 
 Ver Leis: 4.342/1969; 4.345/1969; 4.426/1970; 5.517/1979; 5.593/1979; 5.704/1980; 5.980/1981; 5.983/1981; 6.195/1982; 6.541/1985; 7.451/1988; 8.665/1992; 8.854/1992; 8.945/1992; 9.338/1993; 9.560/1994; 10.789/1998; 11.072/1999; 11.117/1999; 11.393/2000; 11.481/2000; 11.640/2000; 11.847/2001; 12.646/2003;
 
@@ -396,9 +396,15 @@ b) dos mandatários, prepostos ou empregados, contra seus mandantes, preponentes
 
 c) dos diretores, gerentes ou representantes de pessoas jurídicas de direito privado, contra estas.
 
-Art. 41. A responsabilidade é excluída pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração. (NR)
+Art. 41. A responsabilidade é excluída, inclusive em relação à multa de mora, pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração.
 
-Parágrafo único. Não se considera espontânea a denúncia apresentada após o início de qualquer procedimento administrativo ou medida de fiscalização, relacionados com a infração. (NR) (Redação dada pela Lei 14.461, de 2008)
+§ 1º Não se considera espontânea a denúncia apresentada após o início de qualquer procedimento administrativo ou medida de fiscalização, relacionados com a infração.
+
+§ 2º Não configuram denúncia espontânea:
+
+I – o parcelamento do crédito tributário; e
+
+II – o pagamento, após o vencimento, de tributo regularmente declarado pelo sujeito passivo. (Redação dada pelo Art 1º da Lei 20.139, de 2026)
 
 TÍTULO III
 
@@ -424,7 +430,11 @@ Lançamento
 
 Art. 45. Compete privativamente à autoridade administrativa constituir o crédito tributário pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e sendo caso, aplicar a penalidade cabível.
 
-Parágrafo único. A atividade administrativa de lançamento é vinculada e obrigatória sob pena de responsabilidade funcional.
+§ 1º A atividade administrativa de lançamento é vinculada e obrigatória sob pena de responsabilidade funcional.
+
+§ 2º No lançamento destinado a prevenir a decadência de crédito tributário cuja exigibilidade houver sido suspensa na forma dos incisos II, IV e V do caput do art. 54 desta Lei, não será cominada multa de ofício ou multa de mora a ele relativa.
+
+§ 3º O disposto no § 2º deste artigo aplica-se, exclusivamente, aos casos em que a suspensão da exigibilidade do crédito tributário tenha ocorrido antes do início de qualquer procedimento de ofício a ele relativo. (Redação dos §§1, 2 e 3, incluídas pelo Art. 2º da Lei 20.139, de 2026)
 
 Art. 46. Quando o valor tributário esteja expresso em moeda estrangeira, no lançamento far-se-á sua convocação em moeda nacional ao câmbio do dia da ocorrência do fato gerador da obrigação.
 
@@ -486,6 +496,10 @@ Art. 53. O lançamento por homologação, que ocorre quanto aos tributos cuja le
 
 § 4º O prazo para a homologação será de 5 (cinco) anos a contar da ocorrência do fato gerador; expirado esse prazo sem que a Fazenda Estadual se tenha pronunciado, considera-se homologado o lançamento e definitivamente extinto o crédito, salvo se comprovado a ocorrência de dolo, fraude ou simulação.
 
+§ 5º No caso de dolo, fraude ou simulação, o prazo de que trata o § 4º deste artigo é contado na forma do inciso I do caput do art. 84 desta Lei.
+
+§ 6º No caso de pagamento parcial do tributo sujeito a lançamento por homologação, o prazo decadencial é contado da ocorrência do fato gerador. (Redação dos §§5 e 6, incluídas pelo Art. 3º da Lei 20.139, de 2026)
+
 Art. 53-A. O tributo sujeito a lançamento por homologação, declarado pelo sujeito passivo, na forma prevista em regulamento, não pago no vencimento, mesmo que objeto de parcelamento não cumprido, inclusive a multa respectiva e demais acréscimos legais, poderá ser sumariamente inscrito em dívida ativa. (NR) (Redação do Art. 53-A, acrescida pela Lei 17.427, de 2017).
 
 CAPÍTULO III
@@ -502,15 +516,31 @@ I – moratória;
 
 II – o depósito do seu montante integral;
 
-III – as reclamações e os recursos, nos termos desta Lei;
+III – as reclamações e os recursos, nos termos da legislação reguladora do processo administrativo tributário; (Redação dada pelo Art. 4º da Lei 20.139, de 2026)
 
 IV – a concessão de medida liminar em mandado de segurança.
 
-V – a concessão de medida liminar ou de tutela antecipada, em outras espécies de ação judicial; e
+V – a concessão de medida liminar ou de tutela provisória, em outras espécies de ação judicial; (Redação dada pelo Art. 4º da Lei 20.139, de 2026)
 
 VI – o parcelamento.(Redação dos incisos V e VI incluída, pela Lei 13.441, de 2005)
 
-Parágrafo único. O disposto neste artigo não dispensa o cumprimento das obrigações acessórias dependentes da obrigação principal cujo crédito seja suspenso, ou dela consequentes.
+VII – a instituição da arbitragem especial tributária e aduaneira, nos termos da legislação específica;
+
+VIII – a proposta de transação aceita pela Administração, nos termos da legislação específica;
+
+IX – o acordo decorrente de mediação, até a sua eventual dissolução, nos termos da legislação específica; e
+
+X – a aceitação, pelo credor, nos termos da regulamentação estabelecida pelos órgãos de cobrança judicial dos créditos tributários, de apólice de seguro garantia ou de carta de fiança bancária oferecidas em execução fiscal, inclusive quando convencionadas por meio de negócio jurídico processual, enquanto estiverem em conformidade com as normas que regem sua aceitação e enquanto não caracterizada hipótese de sinistro.
+
+§ 1º O disposto neste artigo não dispensa o cumprimento das obrigações acessórias dependentes da obrigação principal cujo crédito seja suspenso ou dela consequentes.
+
+§ 2º Fica vedada a exigência de caução ou garantia de depósito para apresentação de reclamações, recursos ou pedidos, nos termos do inciso III do caput deste artigo.
+
+§ 3º Estando em curso a execução fiscal do crédito tributário, a suspensão de sua exigibilidade, nos termos do inciso VII do caput deste artigo, estará condicionada:
+
+I – à prévia suspensão da exigibilidade do crédito tributário na execução fiscal por outra das hipóteses previstas no caput deste artigo; ou
+
+II – ao oferecimento, pelo sujeito passivo, na arbitragem especial tributária e aduaneira, de garantia integral. (Redação dos incisos VII, VIII, IX, X, §§1, 2, 3 e itens I e II incluídas pelo Art. 4º da Lei 20.139, de 2026)
 
 Seção II
 
@@ -708,6 +738,10 @@ I – nas hipóteses dos itens I e II do art. 73, da data da extinção do créd
 
 II – na hipótese do item III ao art. 73, da data em que tornar definitiva a decisão administrativa ou passar em julgado a decisão judicial que tenha reformado, anulado, revogado ou rescindido a decisão condenatória.
 
+§ 1º O disposto no caput deste artigo aplica-se à habilitação do indébito perante a Administração Tributária.
+
+§ 2º O prazo para a habilitação de que trata o § 1º deste artigo contar-se-á da certificação do trânsito em julgado. (Redação dos §§1 e 2 incluídas pelo Art. 5º da Lei 20.139, de 2026)
+
 Art. 77. Prescreve em 2 (dois) anos a ação anulatória da decisão administrativa que denegar a restituição.
 
 Parágrafo único. O prazo de prescrição é interrompido pelo inicio da ação judicial, recomeçando o seu curso por metade, a partir da data da intimação validamente feita ao representante judicial da Fazenda Estadual.
@@ -739,6 +773,18 @@ II – em dinheiro, nos demais casos.
 § 3º A compensação de que trata o § 1º deste artigo também se aplica aos débitos parcelados, exceto os garantidos, nos termos da legislação em vigor.
 
 § 4º Para fins do disposto neste artigo, a verificação da existência de débito deverá ser efetuada em relação a todos os estabelecimentos do sujeito passivo. (NR) (Redação do Art. 80-A, acrescida pela Lei 17.427, de 2017).
+
+Art. 80-B. Os indébitos tributários serão atualizados pelos mesmos índices aplicáveis à atualização dos créditos tributários estaduais.
+
+§ 1º Para os fins do disposto no inciso I do § 2º do art. 80-A desta Lei, considera-se efetivada a restituição na data da emissão do documento de autorização do crédito em conta gráfica, cessando, nessa data, a incidência da atualização prevista no caput deste artigo.
+
+§ 2º A atualização de que trata o caput deste artigo será suportada pelos entes federativos, Poderes, órgãos, entidades e fundos beneficiários da receita tributária objeto da restituição, na proporção dos valores que lhes tenham sido destinados.
+
+§ 3º Tratando-se de restituição em dinheiro, a atualização de que trata o caput deste artigo será calculada pelo mesmo índice utilizado na atualização dos créditos tributários até o mês anterior ao pagamento, acrescido de 1% (um por cento) no mês da disponibilização dos valores ao sujeito passivo, ressalvadas as hipóteses em que a transferência ou o crédito bancário não se efetivar por motivo a ele imputável, caso em que:
+
+I – a atualização e os encargos moratórios deixarão de incidir a partir da data da 1ª (primeira) tentativa válida de pagamento, desde que comprovadamente frustrada por inconsistência dos dados cadastrais ou bancários fornecidos pelo sujeito passivo ou por outro motivo a ele imputável; e
+
+II – a reemissão da ordem bancária, após a regularização dos dados pelo sujeito passivo, não restabelecerá a incidência da atualização de que trata o caput deste artigo relativamente ao período em que a efetivação do pagamento tenha permanecido impedida por motivo a ele imputável. (Redação do Art. 80-B incluída pelo Art. 6º da Lei 20.139, de 2026)
 
 Seção V
 
@@ -796,15 +842,25 @@ Parágrafo único. O direito a que se refere este artigo extingue-se definitivam
 
 Art. 85. A ação para a cobrança do crédito tributário prescreve em cinco anos, contados da data de sua constituição definitiva.
 
-Parágrafo único. A prescrição se interrompe:
+§ 1º A prescrição se interrompe: (Redação dada pelo Art. 7º da Lei 20.139, de 2026)
 
 I – pelo despacho do juiz que ordenar a citação em execução fiscal; Redação do inciso I, dada pela Lei 17.427, de 2017.
 
-II – pelo protesto judicial;
+II – pelo protesto extrajudicial da certidão de dívida ativa ou pelo protesto judicial; (Redação dada pelo Art. 7º da Lei 20.139, de 2026)
 
 III – por qualquer ato judicial que constitua em mora o devedor;
 
 IV – por qualquer ato inequívoco, ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor.
+
+VI – pela instituição da arbitragem especial tributária e aduaneira, nos termos de lei estadual específica, retroagindo à data do requerimento de submissão da controvérsia à arbitragem; (Redação incluída pelo Art. 7º da Lei 20.139, de 2026)
+
+VII – pela sentença de extinção da execução fiscal nos casos de não localização do executado ou de bens passíveis de constrição, desde que a prescrição intercorrente ainda não se tenha iniciado; (Redação incluída pelo Art. 7º da Lei 20.139, de 2026)
+
+VIII – pela informação do crédito na falência ou liquidação extrajudicial do sujeito passivo, ficando o prazo suspenso até o encerramento do processo, nos termos da legislação específica; e (Redação incluída pelo Art. 7º da Lei 20.139, de 2026)
+
+IX – pelo ato inicial da execução fiscal extrajudicial, nos termos da legislação específica. (Redação incluída pelo Art. 7º da Lei 20.139, de 2026)
+
+§ 2º A prescrição interrompida recomeça a correr da data do ato que a interrompeu ou do último ato do processo judicial ou extrajudicial para a interromper (Redação incluída pelo Art. 7º da Lei 20.139, de 2026)
 
 CAPÍTULO V
 
@@ -954,6 +1010,22 @@ Disposições Gerais
 
 Art. 105. A legislação tributária estadual reguladora da competência dos poderes das autoridades administrativas em matéria de fiscalização, aplica-se às pessoas naturais e jurídicas contribuintes ou não, inclusive às que gozem de imunidade ou isenção de caráter pessoal.
 
+Parágrafo único. A Administração Tributária estabelecerá programas de conformidade e outras medidas com vistas à prevenção de conflitos, que deverão assegurar o diálogo e a plena compreensão objetiva e subjetiva de divergências ou de disputas acerca da interpretação ou da aplicação da legislação tributária, nos termos da regulamentação desta Lei, com base nos seguintes princípios:
+
+I – voluntariedade de ingresso e de saída;
+
+II – boa-fé e construção de uma relação de confiança mútua;
+
+III – diálogo e cooperação;
+
+IV – transparência, previsibilidade e segurança jurídica;
+
+V – busca da conformidade tributária;
+
+VI – prevenção de litígios e de imposição de penalidades; e
+
+VII – proporcionalidade e imparcialidade. (Redação do parágrafo único, incisos I, II, III, IV, V, VI e VII incluídas pelo Art. 8º da Lei 20.139, de 2026)
+
 Art. 106. A Fiscalização dos tributos estaduais é de competência privativa do Serviço de Fiscalização da Fazenda, exceto quanto à taxa judiciária.
 
 Art. 107. Às autoridades, funcionários e servidores jurisdicionados aos poderes, executivo, legislativo e judiciário, incumbe a fiscalização nos papéis e documentos submetidos a seu exame ou despacho.
@@ -978,7 +1050,25 @@ Art. 111. O agente do Fisco que proceder ou presidir a quaisquer diligências de
 
 § 2º – Não havendo livros fiscais, os termos serão lavrados em separado, entregando-se cópia autenticada à pessoa sujeita a fiscalização.
 
-§ 3º O sujeito passivo poderá recolher, até o décimo quinto dia subsequente à data de recebimento do termo de início de fiscalização, os valores relativos a tributo declarado, com os acréscimos legais aplicáveis aos casos de procedimento espontâneo. (Redação dada pela Lei 11.846, de 2001).
+§ 3º O sujeito passivo poderá recolher, até o 15º (décimo quinto) dia subsequente à data de recebimento do Termo de Início de Fiscalização, os valores relativos a tributo declarado, acrescidos dos juros e da multa de mora previstos em lei. (Redação do §3 dada pelo Art. 9º da Lei 20.139, de 2026)
+
+§ 4º O procedimento de fiscalização será precedido da emissão do Termo de Início de Fiscalização, que deverá conter:
+
+I – a identificação da autoridade responsável por sua emissão, das autoridades encarregadas da fiscalização, do sujeito passivo e de seus estabelecimentos objeto da fiscalização;
+
+II – os trabalhos a serem desenvolvidos, com a identificação do objeto da fiscalização, do período a ser examinado e do rol de documentos fiscais do sujeito passivo que serão necessários;
+
+III – a forma de confirmação de sua autenticidade pelo sujeito passivo; e
+
+IV – o prazo de duração do procedimento, observado o disposto no § 1º do art. 46 da Lei Complementar nº 313, de 22 de dezembro de 2005.
+
+§ 5º Na fiscalização de mercadorias em trânsito, o termo de apreensão ou o documento que formalizar a ação fiscal fará as vezes do Termo de Início de Fiscalização, desde que contenha as informações de que trata o § 4º deste artigo.
+
+§ 6º A realização de procedimento de fiscalização em estabelecimento ou domicílio do sujeito passivo será feita mediante a entrega de uma das vias do Termo de Início de Fiscalização ao sujeito passivo, seu representante legal ou preposto.
+
+§ 7º O Termo de Início de Fiscalização poderá ser aditado, mediante ciência ao sujeito passivo, para alteração das informações de que tratam os incisos I e II do § 4º deste artigo, desde que mediante parecer fundamentado.
+
+§ 8º Salvo em caso de justo receio de resistência ao ato fiscalizatório, que deverá ser reduzido a termo e constar do documento a ser entregue ao contribuinte fiscalizado, fica vedado acompanhamento de força policial nas diligências ao estabelecimento do sujeito passivo. (Redação dos §§4, 5, 6, 7 e 8 incluídas pelo Art. 9º da Lei 20.139, de 2026)
 
 Art. 111-A. A autoridade fiscal poderá:
 
@@ -992,33 +1082,29 @@ I – de monitoramento a observação e a avaliação do comportamento fiscal-tr
 
 II – de acompanhamento a observação e a avaliação do comportamento fiscal-tributário do sujeito passivo, mediante controle corrente do cumprimento de obrigações a partir da análise de informações solicitadas pelo Fisco para esse fim ou obtidas mediante visitação in loco, verificação de documentos e registros por amostragem, levantamento de indícios ou processamento e análise de dados e indicadores.
 
-§ 2º Os procedimentos previstos no caput não se constituem em início de procedimento fiscal de constituição do crédito tributário, conforme art. 45, ficando dispensada a lavratura do termo a que se refere o art. 111.
+§ 2º Os procedimentos de que trata o caput deste artigo:
+
+I – não constituem início de procedimento fiscal de constituição do crédito tributário, conforme o disposto no art. 45 desta Lei, ficando dispensada a lavratura do termo de que trata o art. 111 desta Lei;
+
+II – não dão início à contagem do prazo para conclusão da fiscalização de que trata o § 1º do art. 46 da Lei Complementar nº 313, de 2005; e
+
+III – afastam, a partir da ciência do sujeito passivo, a espontaneidade de que trata o § 1º do art. 41 desta Lei em relação às inconsistências apontadas, sujeitando-se a sua regularização ao pagamento da multa de mora prevista em lei, desde que formalizados por meio de comunicação ao sujeito passivo que indique:
+
+a) a inconsistência apurada;
+
+b) o valor do tributo correspondente, se for o caso; e
+
+c) o período de apuração. (Redação do §2 dada pelo Art. 10º da Lei 20.139, de 2026)
 
 § 3º A regularização levada a efeito pelo sujeito passivo antes de eventual início de procedimento fiscal de constituição de crédito tributário, nos termos do art. 45, sujeita-se, quanto à multa, quando for o caso, somente àquela de caráter moratório prevista em lei. (NR) (Redação incluída pela Lei 14.967, de 2009)
 
-Art. 111-B. Será declarado devedor contumaz o contribuinte do ICMS que:
+§ 4º A Administração Tributária priorizará a adoção dos procedimentos de que trata o caput deste artigo antes da lavratura de notificação fiscal, salvo nas seguintes hipóteses:
 
-I – relativamente a qualquer de seus estabelecimentos localizados no Estado, deixar de recolher, no prazo regulamentar, o imposto declarado relativo a 8 (oito) períodos de apuração, sucessivos ou não, nos últimos 12 (doze) meses, em valor superior ao fixado em regulamento; ou (Redação dada pela Lei 17.878, de 2019)
+I – infrações constatadas na fiscalização de mercadorias em trânsito;
 
-II– relativamente à totalidade dos seus estabelecimentos localizados no Estado, tiver créditos tributários inscritos em dívida ativa em valor superior ao estabelecido em regulamento.
+II – indícios de dolo, fraude, sonegação ou conluio; e
 
-§ 1º O contribuinte que for declarado devedor contumaz ficará sujeito, isolada ou cumulativamente, às seguintes medidas:
-
-I – Regime Especial de Fiscalização, na forma prevista em regulamento;
-
-II – impedimento à utilização de benefícios ou incentivos fiscais relativos ao ICMS, na forma prevista em regulamento;e
-
-III – apuração do ICMS por operação ou prestação.
-
-§ 2º Serão desconsiderados, para fins de declaração de devedor contumaz:
-
-I– os contribuintes que forem titulares originários de créditos relativos a precatórios inadimplidos pelo Estado ou por suas autarquias, até o limite do respectivo crédito tributário inscrito em dívida ativa; e
-
-II – os créditos tributários cuja exigibilidade estiver suspensa ou que sejam objeto de garantia integral prestada em juízo. (Redação do inciso II dada pela Lei 18.721, de 2023)
-
-§ 3º O enquadramento do regime especial de que trata o inciso I do § 1º deste artigo não dispensa o contribuinte do cumprimento das demais obrigações acessórias nem afasta a aplicação de outras medidas julgadas necessárias, tais como arrolamento administrativo de bens, proposição de ação cautelar fiscal ou representação ao Ministério Público de Santa Catarina por crime contra a ordem tributária.
-
-§ 4º O contribuinte deixará de ser considerado devedor contumaz se os débitos que motivaram essa condição forem extintos.” (NR) (Redação do §4º dada pela Lei 18.721, de 2023)
+III – outras hipóteses previstas na regulamentação desta Lei. (Redação do §4 incluída pelo Art. 10º da Lei 20.139, de 2026)
 
 Art. 112. Mediante intimação escrita, são obrigados a prestar ao Serviço de Fiscalização da Fazenda todas as informações de que disponham com relação aos bens, negócios ou atividades de terceiros:
 
@@ -1060,6 +1146,8 @@ IV - incentivo, renúncia, benefício ou imunidade de natureza tributária cujo 
 
 Art. 114. A Fazenda Estadual poderá, desde que receba tratamento idêntico, permutar informações e prestar assistências às Fazendas da União, do Distrito Federal, dos Estados e dos Municípios, sem prejuízo do que for fixado em convênio.
 
+Parágrafo único. A Fazenda Estadual poderá celebrar convênios com as Fazendas da União, dos demais Estados, do Distrito Federal e dos Municípios, com vistas ao compartilhamento das atividades de fiscalização, lançamento e cobrança de tributos, bem como das estruturas destinadas ao processo administrativo fiscal, visando à otimização do exercício da capacidade tributária dos entes convenentes. (Redação do parágrafo único incluída pelo Art. 11º da Lei 20.139, de 2026)
+
 Art. 115. Para efeito de levantamentos fiscais, as repartições públicas do Estado, inclusive os departamentos autônomos, autarquias e sociedades de economia mista, sempre que solicitados e sem a menor restrição, franquearão todos os seus arquivos e documentos aos agentes do Fisco devidamente credenciados.
 
 Art. 116. Os agentes do Fisco poderão requisitar o auxílio da Força Pública Estadual quando vítimas de embaraço ou desacato no exercício de suas funções ou quando necessário a efetivação de medida prevista na legislação tributária estadual, ainda que não configure ato definitivo em lei como crime ou contravenção.
@@ -1067,6 +1155,142 @@ Art. 116. Os agentes do Fisco poderão requisitar o auxílio da Força Pública 
 Art. 117. Aos funcionários do Serviço de Fiscalização da Fazenda é assegurada licença para porte de arma, que lhes será fornecida pela autoridade competente livres de quaisquer tributos e emolumentos.
 
 Parágrafo único. O direito estabelecido neste artigo não se estenderá aos funcionários burocráticos.
+
+Seção I-A
+
+Devedor Contumaz (Redação incluída pelo Art. 1° da Lei 20.143, de 2026)
+
+Seção II
+
+Apreensão
+
+Art. 117-A. Considera-se devedor contumaz o sujeito passivo cujo comportamento fiscal se caracteriza pela inadimplência substancial, reiterada e injustificada de tributos.
+
+§ 1º Para os fins do disposto no caput deste artigo, considera-se inadimplência:
+
+I – substancial: a existência de créditos tributários em situação irregular, inscritos ou não em dívida ativa, em montante igual ou superior a R$ 15.000.000,00 (quinze milhões de reais);
+
+II – reiterada: a manutenção de créditos tributários em situação irregular em, pelo menos, 4 (quatro) períodos de apuração consecutivos, ou em 6 (seis) períodos de apuração alternados, no prazo de 12 (doze) meses; e
+
+III – injustificada: a ausência de motivos objetivos que afastem a configuração da contumácia.
+
+§ 2º A situação irregular do crédito tributário para configuração da inadimplência substancial e reiterada de que tratam os incisos I e II do § 1º deste artigo caracteriza-se pela:
+
+I – ausência de patrimônio conhecido em montante igual ou superior ao valor principal do débito; ou
+
+II – não ocorrência de moratória, de depósito do seu montante integral ou de garantia idônea, de parcelamento ou de medida judicial que suspenda a exigibilidade do crédito tributário.
+
+§ 3º Para os fins do disposto neste artigo, considera-se patrimônio conhecido o valor do patrimônio líquido informado no último balanço patrimonial cuja apresentação seja exigível, conforme Escrituração Contábil Digital (ECD) ou outros demonstrativos contábeis oficiais apresentados espontaneamente pelo contribuinte ou após intimação emitida pela Fazenda Estadual ou obtidos por esta mediante compartilhamento de informações com outros órgãos e outras entidades.
+
+§ 4º O não atendimento à intimação para fornecimento das informações de que trata o § 3º deste artigo implicará a consideração do valor do patrimônio conhecido como 0 (zero) para os fins do disposto neste artigo.
+
+§ 5º Para os fins do disposto no inciso III do § 1º deste artigo, poderá ser alegada pelo sujeito passivo, para demonstrar a presença de motivos objetivos que afastem a configuração de contumácia, a ocorrência de:
+
+I – circunstâncias externas que envolvam estado de calamidade reconhecido pelo Poder Público;
+
+II – apuração de resultado negativo no exercício financeiro corrente e no anterior, salvo indícios de fraude ou má-fé; ou
+
+III – no caso de execução fiscal, ausência da prática de fraude à execução, como a não ocorrência de distribuição de lucros e dividendos, de pagamento de juros sobre capital próprio, de redução do capital social ou de concessão de empréstimos ou mútuos pelo devedor.
+
+§ 6º Para a demonstração dos motivos objetivos que afastem a configuração de contumácia na forma do § 5º deste artigo, são necessárias a consistência e a veracidade das informações cadastrais e da escrituração das obrigações acessórias. (Redação do Art. 117-A incluída pelo Art. 1° da Lei 20.143, de 2026)
+
+Art. 117-B. Também será considerado devedor contumaz:
+
+I – o sujeito passivo que for parte relacionada de pessoa jurídica que:
+
+a) tenha sido baixada ou declarada inapta nos últimos 5 (cinco) anos ou tenha tido a inscrição estadual cancelada nesse período, conforme previsto na regulamentação desta Lei, e possua créditos tributários em situação irregular cujo montante totalize valor igual ou superior a R$ 15.000.000,00 (quinze milhões de reais), inscritos ou não em dívida ativa; ou
+
+b) mantenha a qualificação de devedora contumaz; e
+
+II – a pessoa natural ou jurídica cuja responsabilidade pelos créditos tributários que fundamentaram o enquadramento esteja legalmente configurada.
+
+Parágrafo único. Para os fins do disposto no inciso I do caput deste artigo, considerar-se-á o conceito de partes relacionadas previsto no art. 4º da Lei federal nº 14.596, de 14 de junho de 2023, ou de lei que vier a substituí-la. (Redação do Art. 117-B incluída pelo Art. 1° da Lei 20.143, de 2026)
+
+Art. 117-C. Não serão computados para fins de enquadramento do contribuinte como devedor contumaz os créditos tributários:
+
+I – cuja exigibilidade esteja suspensa; ou
+
+II – que estejam integralmente garantidos em execução fiscal. (Redação do Art. 117-C incluída pelo Art. 1° da Lei 20.143, de 2026)
+
+Art. 117-D. O processo administrativo de enquadramento como devedor contumaz será iniciado com a prévia notificação do sujeito passivo, observadas, no mínimo, as seguintes garantias:
+
+I – indicação dos créditos tributários que dão causa ao enquadramento como devedor contumaz;
+
+II – fundamentação das decisões, com indicação precisa dos elementos de fato e de prova que justificam a medida; e
+
+III – concessão de prazo de 30 (trinta) dias, contados a partir da data da notificação, para:
+
+a) regularizar a situação dos créditos tributários, por meio do pagamento do montante integral, do parcelamento deste ou da demonstração de patrimônio conhecido em valor igual ou superior aos créditos tributários que motivaram a sua notificação; ou
+
+b) apresentar defesa com efeito suspensivo, assegurado o direito ao contraditório e à ampla defesa em face da notificação prévia de caracterização como devedor contumaz.
+
+§ 1º O efeito suspensivo de que trata a alínea “b” do inciso III do caput deste artigo não será assegurado se o sujeito passivo:
+
+I – tiver sido constituído como pessoa jurídica utilizada para a prática de fraude, conluio ou sonegação fiscal, inclusive em proveito de terceiras empresas;
+
+II – tiver participado, segundo evidências, de organização constituída com o propósito de não recolher tributos ou de burlar os mecanismos de cobrança de créditos fiscais, inclusive por meio de emissão de documentos fiscais que relatem operações fictícias ou cessão de créditos inexistentes ou de terceiros;
+
+III – utilizar como insumo, produzir, comercializar ou armazenar mercadoria roubada, furtada, falsificada, adulterada, contrabandeada ou objeto de descaminho;
+
+IV – for fraudulentamente constituído, gerido, dirigido ou administrado por interpostas pessoas que não sejam os verdadeiros sócios ou acionistas;
+
+V – inexistir, de fato, no local em que declara ter o seu domicílio fiscal; ou
+
+VI – no caso de pessoa natural, seja na condição de contribuinte, seja na condição de corresponsável, deliberadamente ocultar bens, receitas ou direitos, inclusive por parte de pessoa jurídica da qual seja sócia, acionista ou administradora de forma ostensiva ou oculta.
+
+§ 2º O sujeito passivo declarado devedor contumaz que incidir em qualquer das hipóteses previstas no § 1º deste artigo poderá ter sua inscrição no cadastro de contribuintes inabilitada, observado o seguinte:
+
+I – a inabilitação deverá ser precedida de notificação do sujeito passivo, que terá o prazo de 30 (trinta) dias para manifestação ou regularização das pendências; e
+
+II – a sanção de que trata este parágrafo não dispensará o sujeito passivo do cumprimento das demais obrigações, inclusive acessórias, nem da aplicação de outras medidas que visem a acelerar a tramitação de processos administrativos tributários, a garantir o recebimento dos créditos tributários ou a assegurar a reparação de danos econômicos, sociais ou concorrenciais. (Redação do Art. 117-D incluída pelo Art. 1° da Lei 20.143, de 2026)
+
+Art. 117-E. Serão aplicadas ao devedor contumaz, isolada ou cumulativamente, as seguintes medidas:
+
+I – impedimento de:
+
+a) fruição de quaisquer benefícios fiscais, inclusive a concessão de remissão ou de anistia;
+
+b) participação em licitações promovidas pela Administração Pública;
+
+c) formalização de vínculos, a qualquer título, com a Administração Pública, como autorização, licença, habilitação, concessão de exploração ou outorga de direitos; e
+
+d) propositura de recuperação judicial ou de prosseguimento desta, motivando a convolação da recuperação judicial em falência a pedido da Fazenda Estadual; e
+
+II – declaração de inaptidão da inscrição no cadastro de contribuintes, na forma prevista na regulamentação desta Lei, enquanto perdurarem as condições que deram causa à decisão que o caracterizou como devedor contumaz.
+
+§ 1º O disposto na alínea “c” do inciso I do caput deste artigo não se aplicará aos contratos nem aos vínculos, a qualquer título, vigentes antes de o sujeito passivo ser considerado devedor contumaz quando este:
+
+I – preste serviço público essencial, nos termos do art. 10 da Lei federal nº 7.783, de 28 de junho de 1989, ou de lei que vier a substituí-la; ou
+
+II – opere infraestruturas críticas, nos termos do Decreto federal nº 9.573, de 22 de novembro de 2018, ou de ato que vier a substituí-lo.
+
+§ 2º Nas hipóteses do § 1º deste artigo, a penalidade de que trata a alínea ‘c’ do inciso I do caput deste artigo somente será aplicável em relação aos processos licitatórios ou a outros tipos de vínculos com a Administração Pública celebrados após o sujeito passivo ser considerado devedor contumaz. (Redação do Art. 117-E incluída pelo Art. 1° da Lei 20.143, de 2026)
+
+Art. 117-F. Na hipótese de pagamento ou de negociação das dívidas pelo devedor, o processo será:
+
+I – encerrado, se houver pagamento integral das dívidas; ou
+
+II – suspenso, se houver negociação integral das dívidas e regular adimplemento das parcelas devidas.
+
+§ 1º Na hipótese de negociação das dívidas pelo devedor, a Fazenda Estadual poderá rever a exclusão da qualificação do sujeito passivo como devedor contumaz se houver demonstração de comportamento protelatório deliberado.
+
+§ 2º Para os fins do disposto no § 1º deste artigo, considera-se comportamento protelatório deliberado a existência de, no mínimo, 4 (quatro) parcelamentos referentes aos débitos constantes do processo de enquadramento, sem que tenham sido quitados, pelo menos, 75% (setenta e cinco por cento) dos créditos tributários parcelados. (Redação do Art. 117-F incluída pelo Art. 1° da Lei 20.143, de 2026)
+
+Art. 117-G. O sujeito passivo deixará de ser caracterizado como devedor contumaz quando, cumulativamente:
+
+I – não houver novos créditos tributários que sustentem a manutenção do enquadramento; e
+
+II – os créditos tributários tiverem sido extintos ou houver demonstração de patrimônio conhecido em valor igual ou superior aos débitos que motivaram a sua inclusão. (Redação do Art. 117-G incluída pelo Art. 1° da Lei 20.143, de 2026)
+
+Art. 117-H. O enquadramento do contribuinte como devedor contumaz não o dispensará do cumprimento das demais obrigações, inclusive acessórias, nem afastará a aplicação das seguintes medidas:
+
+I – arrolamento administrativo de bens;
+
+II – proposição de ação cautelar fiscal;
+
+III – inclusão em regime diferenciado de apuração e recolhimento; e
+
+IV – representação ao Ministério Público por crime contra a ordem tributária. (Redação do Art. 117-H incluída pelo Art. 1° da Lei 20.143, de 2026)
 
 Seção II
 
@@ -1148,7 +1372,13 @@ Disposições Preliminares.
 
 Art. 131. Constitui dívida ativa tributária a proveniente de crédito dessa natureza, regularmente inscrita na repartição administrativa competente, depois de esgotado o prazo fixado, para pagamento pela lei ou por decisão final proferida em processo regular.
 
-Parágrafo único. A fluência de juros de mora não exclui, para os efeitos deste artigo, a liquidez do crédito.
+§ 1º A fluência de juros de mora não exclui, para os efeitos deste artigo, a liquidez do crédito. (Redação dada pelo Art. 12º da Lei 20.139, de 2026)
+
+§ 2º O controle de legalidade da inscrição em dívida ativa consiste na análise, pela Fazenda Estadual, dos requisitos de certeza, liquidez e exigibilidade, essenciais à formação do título executivo, e constitui direito do contribuinte e dever da Fazenda Estadual credora, que poderá realizá-lo a qualquer tempo, de ofício ou a requerimento do interessado.
+
+§ 3º Os órgãos e as entidades não integrantes da estrutura da SEF, responsáveis pela constituição de créditos de natureza tributária ou não tributária, deverão encaminhar à SEF todas as informações necessárias à inscrição em dívida ativa e à cobrança, administrativa ou judicial, dos créditos definitivamente constituídos ou reconhecidos pelo sujeito passivo, no prazo máximo de 12 (doze) meses, contado da data de sua exigibilidade, salvo disposição legal em contrário.
+
+§ 4º Na hipótese de concessão de parcelamento do crédito antes de seu encaminhamento para inscrição em dívida ativa, o prazo de que trata o § 3º deste artigo não terá início ou, se já iniciado, ficará suspenso enquanto o parcelamento estiver vigente, retomando-se sua contagem, pelo período remanescente, a partir da data em que o saldo devedor se tornar exigível em decorrência da rescisão ou do cancelamento do parcelamento, observada a legislação específica aplicável. (Redação dos §§ 2, 3 e 4 incluídas pelo Art. 12º da Lei 20.139, de 2026)
 
 Art. 132. A dívida regularmente inscrita goza da presunção da certeza e liquidez e tem o efeito de prova pré-constituída.
 
@@ -1171,6 +1401,18 @@ Art. 134. A dívida ativa do Estado será apurada e inscrita por órgão própri
 § 5º O prazo máximo para que se considerem esgotadas as possibilidades de cobrança, amigável das Certidões de Dívida Ativa, é de cento e oitenta dias a contar da data da remessa para a instituição financeira. (AC) (Redação incluída pela Lei 12.855, de 2003)
 
 § 6º Considera-se inadimplido o parcelamento concedido ao ocorrer atraso no pagamento de 3 (três) parcelas, sucessivas ou não, ou o transcurso de 90 (noventa) dias, contados do vencimento da última prestação.” (NR) (Redação do § 6º, dada pela Lei 17.427, de 2017).
+
+§ 7º O termo de inscrição da dívida ativa, autenticado pela autoridade competente, indicará obrigatoriamente:
+
+I – o nome do devedor e dos corresponsáveis, bem como, sempre que possível, o domicílio ou a residência daquele e destes;
+
+II – a quantia devida e a maneira de calcular os juros de mora acrescidos;
+
+III – a origem e a natureza do crédito, mencionada especificamente a disposição da lei em que seja fundado;
+
+IV – a data em que foi inscrita; e
+
+V – sendo o caso, o número do processo administrativo de que se originar o crédito. (Redação do §7 incluída pelo Art. 13º da Lei 20.139, de 2026)
 
 Art. 135. A Certidão de Dívida Ativa conterá os mesmos elementos do Termo de Inscrição e será autenticada pela autoridade competente.
 
@@ -1326,15 +1568,27 @@ I – nome, domicílio tributário ou endereço e número de inscrição do noti
 
 II – as importâncias devidas a título de tributo, multa, juros e atualização monetária, conforme o caso; (NR) (Redação dada pela Lei 14.967, de 2009)
 
-III – indicação sucinta da origem e natureza do crédito, mencionada especificamente a disposição da lei em que seja fundado;
+III – (Revogado pelo Art. 85 da Lei 20.139, de 2026)
 
-IV – data da emissão e assinatura do notificante;
+IV – (Revogado pelo Art. 85 da Lei 20.139, de 2026)
 
 V – intimação para pagamento ou contestação, com indicação do respectivo prazo e data de seu início;
 
 VI – a assinatura do notificado, seu representante legal ou preposto idôneo.
 
-§ 1º Prescinde de assinatura do notificante a Notificação Fiscal emitida por processo eletrônico, bem como os respectivos anexos, intimações e termos de início e de encerramento de fiscalização. (NR) (Redação dada pela Lei 14.967, de 2009)
+VI – a assinatura do notificado, seu representante legal ou preposto idôneo.
+
+VII – a descrição clara dos fatos;
+
+VIII – o dispositivo legal infringido e a penalidade aplicada;
+
+IX – a subsunção dos fatos descritos ao dispositivo legal infringido;
+
+X – o local e a hora da emissão; e
+
+XI – a indicação do cargo e do número de matrícula do notificante. (Redação dos incisos VII, VIII, IX, X e XI incluídas pelo Art. 14º da Lei 20.139, de 2026)
+
+§ 1º Prescinde de assinatura manuscrita do notificante a notificação fiscal emitida por processo eletrônico, bem como os respectivos anexos, intimações e termos de início e de encerramento de fiscalização, considerando-se assinados pelo notificante mediante assinatura eletrônica, nos termos do art. 225-B desta Lei. (Redação do §1 dada pelo Art. 14º da Lei 20.139, de 2026)
 
 § 2º O prazo para pagamento da notificação fiscal será de 30 (trinta) dias, contados da data em que se considerar efetuada a intimação. (Renumerado pela Lei 11.847, de 2001)
 
@@ -1424,7 +1678,7 @@ Art. 210. O Secretário de Estado da Fazenda poderá delegar a competência para
 
 (Revogado tacitamente, pela Lei 11.847, de 2001)
 
-Art. 211. A resposta à consulta aproveita apenas a quem a formulou.
+Art. 211. A resposta à consulta produzirá efeitos exclusivamente em relação a quem a formulou, sem prejuízo da vinculação da interpretação nela fixada no âmbito do órgão emissor. (Redação dada pelo Art. 15º da Lei 20.139, de 2026)
 
 § 1º Sendo considerada a matéria relevante e de interesse geral, a resposta da consulta poderá ser publicada com efeitos normativos, caso em que se aplicará a todos os contribuintes.
 
@@ -1500,7 +1754,7 @@ a) caixa postal eletrônica, que será considerada endereço do DTEC para fins d
 
 b) registro e acesso ao sistema eletrônico da SEF, com tecnologia que preserve o sigilo, a identificação, a autenticidade e a integridade de suas comunicações; e
 
-II – o usuário do DTEC efetuará o acesso às comunicações eletrônicas e às respectivas cientificações com o uso de certificado digital ou de senha de acesso, observado o seguinte:
+II – o usuário do DTEC efetuará o acesso às comunicações eletrônicas e às respectivas cientificações com o uso de certificado digital, de conta da Plataforma gov.br ou de senha de acesso, observado o seguinte: (Redação dada pelo Art. 16º da Lei 20.139, de 2026)
 
 a) o certificado digital deverá ser emitido segundo critérios estabelecidos pela Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil);
 
@@ -1508,7 +1762,9 @@ b) a senha de acesso e o correspondente nome de usuário serão fornecidos pelo 
 
 c) o uso de senha de acesso ao DTEC será concedido em caráter excepcional e por solicitação do usuário e deverá ser precedido de reconhecimento e aceitação dos riscos inerentes a essa forma de autenticação; e
 
-d) o sujeito passivo não poderá alegar nulidade jurídica das cientificações e dos documentos assinados eletronicamente no âmbito do DTEC com o uso de sua senha de acesso. (Redação dada pela Lei 17.427, de 2017).
+d) o sujeito passivo não poderá alegar nulidade jurídica das cientificações e dos documentos assinados eletronicamente no âmbito do DTEC com o uso de seu certificado digital, da conta da Plataforma gov.br ou de sua senha de acesso; e (Redação dada pelo Art. 16º da Lei 20.139, de 2026)
+
+e) o controle de acesso via conta da Plataforma gov.br às caixas postais eletrônicas do DTEC atenderá às condições previstas na regulamentação desta Lei. (Redação incluída pelo Art. 16º da Lei 20.139, de 2026)
 
 § 3º Fica dispensada a intimação pessoal ou por via postal do sujeito passivo no âmbito do DTEC, sendo este considerado intimado, e a comunicação eletrônica considerada recebida:
 
@@ -1536,7 +1792,7 @@ I – devendo ser disponibilizado protocolo eletrônico ao sujeito passivo; e
 
 II – sendo considerado tempestivo se for transmitido até as 24 (vinte e quatro) horas do último dia do prazo previsto na comunicação.
 
-§ 7º A comunicação eletrônica expedida pela SEF poderá ser acessada e cientificada por procurador, a quem o sujeito passivo tenha outorgado poderes específicos para representá-lo, somente após o registro do instrumento de mandato no SAT, conforme disposto em regulamento. (Redação do § 7º, dada pela Lei 17.427, de 2017).
+§ 7º As intimações e demais comunicações eletrônicas expedidas pela SEF poderão ser dirigidas ao procurador do sujeito passivo ou por ele acessadas e cientificadas, desde que lhe tenham sido outorgados poderes específicos para representá-lo e o instrumento de mandato esteja registrado no SAT, conforme disposto na regulamentação desta Lei. (Redação dada pelo Art. 16º da Lei 20.139, de 2026)
 
 ) (Redação dada pela Lei 15.856, de 2012)
 
@@ -1612,6 +1868,8 @@ b) (Revogado pela Lei 17.878, de 2019)
 
 § 8º O Edital de Notificação de que trata o inciso IV do caput poderá se restringir à identificação do sujeito passivo e do documento objeto da intimação na hipótese de ser disponibilizado ao sujeito passivo, pela SEF, acesso, por meio da internet, aos documentos relacionados à intimação, inclusive aos anexos, no caso de Notificação Fiscal.” (NR) (Redação incluída pela Lei 17.878, de 2019)
 
+§ 9º A partir do seu credenciamento no DTEC, a comunicação entre a SEF e o sujeito passivo será realizada preferencialmente por este meio de comunicação, na forma do art. 221-A desta Lei. (Redação incluída pelo Art. 17º da Lei 20.139, de 2026)
+
 Art. 225-B. Os atos administrativos, inclusive as intimações emitidas por Autoridade Fiscal de constituição de crédito tributário, poderão ser expedidos e cientificados mediante o uso de assinatura eletrônica.
 
 § 1º Para o disposto nesta Lei, considera-se assinatura eletrônica as seguintes formas de identificação do signatário:
@@ -1619,6 +1877,8 @@ Art. 225-B. Os atos administrativos, inclusive as intimações emitidas por Auto
 I – assinatura digital baseada em certificado digital emitido por Autoridade Certificadora credenciada pela Infra-estrutura de Chaves Públicas Brasileiras – ICP-Brasil; e
 
 II – mediante cadastro do usuário em sistema informatizado da Secretaria de Estado da Fazenda, conforme disciplinado em regulamento.
+
+III – assinatura eletrônica avançada mediante a utilização de conta da Plataforma gov.br, no nível de confiabilidade exigido na regulamentação desta Lei. (Redação dada pelo Art. 18º da Lei 20.139, de 2026)
 
 Art. 225-C O Procurador do Estado, a Diretoria de Administração Tributária e o sujeito passivo, em petição fundamentada, poderão propor ao Secretário de Estado da Fazenda, no prazo máximo de noventa dias contados da cientificação da decisão, procedimento administrativo de revisão, apenas com efeito devolutivo, contra decisão do Tribunal Administrativo Tributário de que não caiba mais recurso.
 

@@ -14,6 +14,8 @@ Natureza: PL./0880/2025
 
 DOE: 22.659-A, de 11/12/2025
 
+Alterada pela Lei: 20.145/2026
+
 Fonte: ALESC/GCAN.
 
 Institui o Programa Estadual de Proteção e Defesa do Consumidor de Santa Catarina (PROCON-SC) e altera a Lei Complementar nº 741, de 2019, que dispõe sobre a estrutura organizacional básica e o modelo de gestão da Administração Pública Estadual, no âmbito do Poder Executivo, e estabelece outras providências.
@@ -138,7 +140,9 @@ X – Divisão de Planejamento e Operações; e
 
 XI – Escola do Consumidor.
 
-Parágrafo único. A Escola do Consumidor tem por finalidade promover a formação, a capacitação e o aperfeiçoamento técnico dos agentes públicos e demais integrantes do Sistema Estadual de Defesa do Consumidor (SINDC), favorecendo a produção e disseminação de conhecimento técnico-científico sobre as relações de consumo, a educação financeira e a cidadania, como fundamentos essenciais para a formulação de políticas públicas e para a consolidação de uma sociedade composta por consumidores conscientes de seus direitos e deveres.
+~~Parágrafo único. A Escola do Consumidor tem por finalidade promover a formação, a capacitação e o aperfeiçoamento técnico dos agentes públicos e demais integrantes do Sistema Estadual de Defesa do Consumidor (SINDC), favorecendo a produção e disseminação de conhecimento técnico-científico sobre as relações de consumo, a educação financeira e a cidadania, como fundamentos essenciais para a formulação de políticas públicas e para a consolidação de uma sociedade composta por consumidores conscientes de seus direitos e deveres. ~~
+
+Parágrafo único. A Escola do Consumidor tem por finalidade promover a formação, a capacitação e o aperfeiçoamento técnico dos agentes públicos e demais integrantes do Sistema Estadual de Defesa do Consumidor (SEDC), favorecendo a produção e disseminação de conhecimento técnico-científico sobre as relações de consumo, a educação financeira e a cidadania, como fundamentos essenciais para a formulação de políticas públicas e para a consolidação de uma sociedade composta por consumidores conscientes de seus direitos e deveres. (Redação dada pelo Art. 1° da Lei 20.145, de 2026)
 
 Art. 5º A implementação da Política Estadual de Proteção e Defesa do Consumidor prevê uma sede localizada no Município de Florianópolis, com descentralização para as demais regiões do Estado por meio da criação de coordenadorias regionais e postos de atendimento, visando ampliar a cobertura de atendimento.
 
@@ -152,7 +156,9 @@ II – respeitar e promover a diversidade cultural, étnica, racial, de gênero,
 
 III – estimular a criação e o fortalecimento de conselhos municipais de defesa do consumidor, reconhecendo-os como espaços legítimos de deliberação, formulação, avaliação e controle social de políticas públicas relacionadas, direta ou indiretamente, à defesa dos direitos do consumidor; e
 
-IV – adotar a regionalização como estratégia de equidade e eficiência, promovendo o planejamento territorial integrado, com identificação de prioridades de intervenção e formação de redes locais de proteção e atendimento ao consumidor, garantindo o efetivo acesso dos cidadãos ao SINDC.
+~~IV – adotar a regionalização como estratégia de equidade e eficiência, promovendo o planejamento territorial integrado, com identificação de prioridades de intervenção e formação de redes locais de proteção e atendimento ao consumidor, garantindo o efetivo acesso dos cidadãos ao SINDC. ~~
+
+IV – adotar a regionalização como estratégia de equidade e eficiência, promovendo o planejamento territorial integrado, com identificação de prioridades de intervenção e formação de redes locais de proteção e atendimento ao consumidor, garantindo o efetivo acesso dos cidadãos ao SEDC. (Redação dada pelo Art. 2° da Lei 20.145, de 2026)
 
 § 1º Compete ao PROCON-SC coordenar, em articulação com os órgãos municipais de proteção e defesa do consumidor, a gestão das relações de consumo, conforme os compromissos políticos e legais vigentes, promovendo a integração entre os diferentes órgãos e as diferentes entidades públicas e privadas, mediante a criação de mecanismos e estruturas institucionais que facilitem a cooperação e o fortalecimento das políticas públicas de proteção e defesa do consumidor no Estado.
 
@@ -178,7 +184,9 @@ Parágrafo único. Fica o FUNDEC vinculado à Secretaria de Estado da Segurança
 
 Art. 9º Constituem receitas do FUNDEC:
 
-I – os valores relativos a multas decorrentes de infrações às normas de defesa do consumidor aplicadas pelos órgãos e pelas entidades integrantes do SINDC;
+~~I – os valores relativos a multas decorrentes de infrações às normas de defesa do consumidor aplicadas pelos órgãos e pelas entidades integrantes do SINDC; ~~
+
+I – os valores relativos a multas decorrentes de infrações às normas de defesa do consumidor aplicadas pelos órgãos e pelas entidades integrantes do SEDC; (Redação dada pelo Art. 3° da Lei 20.145, de 2026)
 
 II – os valores relativos a multas decorrentes da aplicação do disposto no inciso I do caput do art. 56 e no caput do art. 57 da Lei federal nº 8.078, de 1990, conforme disposto em legislação específica;
 
@@ -208,11 +216,17 @@ III – ao desenvolvimento de projetos e ações de fiscalização e repressão 
 
 IV – à realização de projetos de capacitação e treinamento técnico de agentes públicos que atuam diretamente na proteção e defesa do consumidor, nos âmbitos estadual e municipais;
 
-V – ao apoio institucional e operacional aos órgãos e às entidades que integram o SINDC, com vistas ao seu fortalecimento técnico, estrutural e funcional;
+~~V – ao apoio institucional e operacional aos órgãos e às entidades que integram o SINDC, com vistas ao seu fortalecimento técnico, estrutural e funcional; ~~
 
-VI – ao apoio a entidades civis de defesa do consumidor, sem fins lucrativos e regularmente constituídas há mais de 2 (dois) anos, que comprovem atuação compatível com os objetivos do SINDC;
+~~VI – ao apoio a entidades civis de defesa do consumidor, sem fins lucrativos e regularmente constituídas há mais de 2 (dois) anos, que comprovem atuação compatível com os objetivos do SINDC; ~~
 
-VII – à execução de projetos e ações voltadas à modernização da infraestrutura tecnológica dos órgãos e das entidades integrantes do SINDC, inclusive por meio da aquisição de equipamentos, softwares, sistemas informatizados e serviços correlatos;
+~~VII – à execução de projetos e ações voltadas à modernização da infraestrutura tecnológica dos órgãos e das entidades integrantes do SINDC, inclusive por meio da aquisição de equipamentos, softwares, sistemas informatizados e serviços correlatos; ~~
+
+V – ao apoio institucional e operacional aos órgãos e às entidades que integram o SEDC, com vistas ao seu fortalecimento técnico, estrutural e funcional;
+
+VI – ao apoio a entidades civis de defesa do consumidor, sem fins lucrativos e regularmente constituídas há mais de 2 (dois) anos, que comprovem atuação compatível com os objetivos do SEDC;
+
+VII – à execução de projetos e ações voltadas à modernização da infraestrutura tecnológica dos órgãos e das entidades integrantes do SEDC, inclusive por meio da aquisição de equipamentos, softwares, sistemas informatizados e serviços correlatos; (Redação dos incisos V, VI e VII dada pelo Art. 4° da Lei 20.145, de 2026)
 
 VIII – ao pagamento de honorários periciais, nos casos em que for necessária a produção de prova técnica em procedimentos administrativos ou judiciais relacionados à defesa dos direitos do consumidor, desde que não possa ser realizada por órgão técnico oficial do Estado;
 
@@ -220,7 +234,9 @@ IX – ao custeio de despesas operacionais e estruturais necessárias à execuç
 
 X – ao apoio à realização de pesquisas, diagnósticos e levantamentos estatísticos sobre o mercado de consumo e sobre os principais problemas enfrentados pelo consumidor no Estado.
 
-Parágrafo único. Poderão apresentar propostas para recebimento de recursos do FUNDEC os órgãos e as entidades integrantes do SINDC e as organizações da sociedade civil sem fins lucrativos, regularmente constituídas há mais de 2 (dois) anos, que comprovem atuação compatível com os objetivos do Fundo.
+~~Parágrafo único. Poderão apresentar propostas para recebimento de recursos do FUNDEC os órgãos e as entidades integrantes do SINDC e as organizações da sociedade civil sem fins lucrativos, regularmente constituídas há mais de 2 (dois) anos, que comprovem atuação compatível com os objetivos do Fundo. ~~
+
+Parágrafo único. Poderão apresentar propostas para recebimento de recursos do FUNDEC os órgãos e as entidades integrantes do SEDC e as organizações da sociedade civil sem fins lucrativos, regularmente constituídas há mais de 2 (dois) anos, que comprovem atuação compatível com os objetivos do Fundo. (Redação do parágrafo único dada pelo Art. 4° da Lei 20.145, de 2026)
 
 Seção II
 
@@ -262,7 +278,9 @@ I – zelar pela boa e regular aplicação dos recursos do FUNDEC e pela consecu
 
 II – examinar e decidir acerca dos pedidos de recursos para execução de projetos, nos moldes previstos neste Capítulo;
 
-III – estimular, por intermédio dos órgãos e das entidades integrantes do SINDC, a promoção de eventos educativos ou científicos cuja temática tenha pertinência com as finalidades do FUNDEC;
+~~III – estimular, por intermédio dos órgãos e das entidades integrantes do SINDC, a promoção de eventos educativos ou científicos cuja temática tenha pertinência com as finalidades do FUNDEC; ~~
+
+III – estimular, por intermédio dos órgãos e das entidades integrantes do SEDC, a promoção de eventos educativos ou científicos cuja temática tenha pertinência com as finalidades do FUNDEC; (Redação dada pelo Art. 5° da Lei 20.145, de 2026)
 
 IV – editar, inclusive com a colaboração de órgãos oficiais ou de entidades civis, material informativo sobre matérias compreendidas no campo temático de que trata o art. 5º desta Lei;
 

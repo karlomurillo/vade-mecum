@@ -16,7 +16,7 @@ Natureza: PL 386/88
 
 DO 13.610 de 30/12/88
 
-Alterada pelas Leis: 8.505/1991; 8.766/1992; 8.946/1992; 9.088/1993; 9.383/1993; 9.820/1994; 10.058/1995; 10.220/1996; 10.298/1996; 10.643/1998; 10.925/1998; 11.053/1998; 11.308/1999; 11.617/2000; 11.751/2001; 12.063/2001; 12.064/2001; 12.065/2001; 12.902/2004; 13.194/2004; 13.236/2004; 13.248/2004; 13.662/2005; 14.131/2007; 14.263/2007; 14.264/2007; 14.385/2008; 14.461/2008; 14.499/2008; 14.957/2009; 15.510/2011; 15.711/2011; 16.296/2013; 16.418/2014; 16.940/2016; 17.430/2017; 17.621/2018; 17.804/2019; 17.878/2019; 18.044/2020; 18.045/2020; 18.319/2021; 18.721/2023; 18.801/2023; 18.968/2024; 19.664/2025;
+Alterada pelas Leis: 8.505/1991; 8.766/1992; 8.946/1992; 9.088/1993; 9.383/1993; 9.820/1994; 10.058/1995; 10.220/1996; 10.298/1996; 10.643/1998; 10.925/1998; 11.053/1998; 11.308/1999; 11.617/2000; 11.751/2001; 12.063/2001; 12.064/2001; 12.065/2001; 12.902/2004; 13.194/2004; 13.236/2004; 13.248/2004; 13.662/2005; 14.131/2007; 14.263/2007; 14.264/2007; 14.385/2008; 14.461/2008; 14.499/2008; 14.957/2009; 15.510/2011; 15.711/2011; 16.296/2013; 16.418/2014; 16.940/2016; 17.430/2017; 17.621/2018; 17.804/2019; 17.878/2019; 18.044/2020; 18.045/2020; 18.319/2021; 18.721/2023; 18.801/2023; 18.968/2024; 19.664/2025; 20.147/2026
 
 Ver Leis: 7.672/1989; 7.722/1989; 8.067/1990; 8.451/1991; 13.194/2004; 14.262/2007; 14.605/2008; 14.649/2009;
 
@@ -161,6 +161,18 @@ XVII – não se aplica a taxa de alteração de dados do veículo ou proprietá
 XVIII – os atos destinados e relativos ao produtor rural. (NR) (Redação incluída pela Lei 18.319, de 2021)
 
 XIX – os atos relativos aos beneficiários do Programa CNH Emprego na Pista. (Redação incluída pela Lei 18.968, de 2024)
+
+XX – em relação ao Certificado de Licenciamento Anual (CLA) de que trata o código 2.4.2.8 da Tabela III desta Lei, os veículos automotores registrados no Estado pela Superintendência Regional da Polícia Federal em Santa Catarina, desde que:
+
+a) sejam de propriedade da União e estejam formalmente vinculados à utilização pelo órgão; ou
+
+b) estejam sequestrados, apreendidos ou sujeitos a medida assecuratória e tenham sua utilização pelo órgão expressamente autorizada por decisão judicial.
+
+Parágrafo único. A isenção de que trata o inciso XX do caput deste artigo:
+
+I – cessará para os fatos geradores posteriores quando deixar de existir qualquer requisito que tenha fundamentado seu reconhecimento; e
+
+II – não dispensará o licenciamento anual, nem o cumprimento dos requisitos de registro, circulação e segurança veicular, quando aplicáveis, previstos na legislação de trânsito. (Redação do inciso XX, alíneas a e b, parágrafo único e incisos I e II incluídas pelo Art. 1° da Lei 20.147, de 2026) (Esta Lei entra em vigor em 1º de fevereiro de 2027, produzindo efeitos pelo prazo de 5 (cinco) anos)
 
 Art. 7º A taxa de serviços gerais será recolhida:
 

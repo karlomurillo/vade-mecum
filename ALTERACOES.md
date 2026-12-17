@@ -3,6 +3,9 @@
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
 ## 2026-12-16
+- **Lei nº 19.609/2025 do Estado de Santa Catarina (PROCON-SC e Fundo Estadual de Defesa do Consumidor)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 4, art. 6, art. 9, art. 11, art. 13.
+- **Lei nº 7.541/1988 do Estado de Santa Catarina (Taxas estaduais (inclui taxa judiciária e de serviços gerais))** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 6.
+- **Lei nº 3.938/1966 do Estado de Santa Catarina (Normas de legislação tributária estadual (inclui contencioso e dívida ativa))** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 41, art. 45, art. 53, art. 54, art. 76, art. 80-A, art. 80-B (incluído), art. 85, art. 105, art. 111, art. 111-A, art. 114, art. 117, art. 117-A (incluído), art. 117-B (incluído), art. 117-C (incluído), art. 117-D (incluído), art. 117-E (incluído), art. 117-F (incluído), art. 117-G (incluído), art. 117-H (incluído), art. 131, art. 134, art. 166, art. 211, art. 221-A, art. 225-A, art. 225-B, art. 111-B (suprimido).
 - **Código de Normas da Corregedoria-Geral do Foro Extrajudicial de Santa Catarina (versão consolidada mais recente publicada pelo TJSC)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 322, art. 1.376-A.
 - **Constituição da República Federativa do Brasil de 1988 (CF/88)** — texto vigente alterado em: art. 7.
 
