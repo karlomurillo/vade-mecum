@@ -24,7 +24,7 @@ Revogada parcialmente pelas Leis: 74/1993; 417/2008; 587/2013; 614/2013; 765/202
 
 Ver Leis: 6.462/84; 6.491/84; 6.703/85; 129/94; 172/98; 13.385/05; 412/08; 454/09; 534/11; 614/13; 16.773/15
 
-ADI TJSC: 5038457-65.2026.8.24.0000 - em julgamento (05/05/2026)
+ADI TJSC: 5038457-65.2026.8.24.0000 - julgada improcedente (21/10/2026)
 
 Link para a pesquisa dos Decretos do Executivo:
 
@@ -466,7 +466,7 @@ p) O transporte, assim entendido como os meios fornecidos ao policial-militar pa
 
 q) Assistência social e médica hospitalar para sí e seus dependentes, nas condições estabelecidas pelo poder Executivo;
 
-r) o direito à vaga para seus dependentes nos Colégios Policiais Militares; e (Redação dada pela LC 880, de 2025) (ADI TJSC: 5038457-65.2026.8.24.0000 - em julgamento - 05/05/2026)
+r) o direito à vaga para seus dependentes nos Colégios Policiais Militares; e (Redação dada pela LC 880, de 2025) (ADI TJSC: 5038457-65.2026.8.24.0000 - julgada improcedente (21/10/2026)
 
 s) outros direitos previstos em legislação específica e peculiar. (Redação incluída pela LC 880, de 2025)
 

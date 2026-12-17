@@ -16,7 +16,7 @@ Natureza: PL. 309/96
 
 D.O. 15.582 de 26/12/96
 
-Alterada pelas Leis: 10.727/1998; 10.757/1998; 10.789/1998; 11.308/1999; 11.350/2000; 11.648/2000; 11.846/2001; 12.141/2002; 12.498/2002; 12.567/2003; 12.569/2003; 13.074/2004; 13.237/2004; 13.346/2005; 13.437/2005; 13.562/2005; 13.634/2005; 13.742/2006; 13.841/2006; 13.992/2007; 14.264/2007; 14.461/2008; 14.605/2008; 14.948/2009; 14.960/2009; 14.967/2009; 15.108/2010; 15.242/2010; 15.459/2011; 15.510/2011; 15.856/2012; 16.853/2015; 17.427/2017; 17.538/2018; 17.736/2019; 17.737/2019; 17.761/2019; 17.820/2019; 17.878/2019; 17.958/2020; 18.045/2020; 18.165/2021; 18.241/2021; 18.256/2021; 18.319/2021; 18.368/2022; 18.397/2022; 18.521/2022; 18.591/2023; 18.632/2023; 18.721/2023; 18.802/2023; 18.847/2024; 18.900/2024; 19.016/2024; 19.048/2024; 19.172/2025; 19.201/2025; 19.377/2025; 19.390/2025;
+Alterada pelas Leis: 10.727/1998; 10.757/1998; 10.789/1998; 11.308/1999; 11.350/2000; 11.648/2000; 11.846/2001; 12.141/2002; 12.498/2002; 12.567/2003; 12.569/2003; 13.074/2004; 13.237/2004; 13.346/2005; 13.437/2005; 13.562/2005; 13.634/2005; 13.742/2006; 13.841/2006; 13.992/2007; 14.264/2007; 14.461/2008; 14.605/2008; 14.948/2009; 14.960/2009; 14.967/2009; 15.108/2010; 15.242/2010; 15.459/2011; 15.510/2011; 15.856/2012; 16.853/2015; 17.427/2017; 17.538/2018; 17.736/2019; 17.737/2019; 17.761/2019; 17.820/2019; 17.878/2019; 17.958/2020; 18.045/2020; 18.165/2021; 18.241/2021; 18.256/2021; 18.319/2021; 18.368/2022; 18.397/2022; 18.521/2022; 18.591/2023; 18.632/2023; 18.721/2023; 18.802/2023; 18.847/2024; 18.900/2024; 19.016/2024; 19.048/2024; 19.172/2025; 19.201/2025; 19.377/2025; 19.390/2025; 20.138/2026; 20.139/2026; 20.140/2026;
 
 Ver Leis: 11.398/2000; 11.481/2000; 13.352/2005; 13.790/2006; 13.992/2007; 14.264/2007; 14.267/2007; 14.835/2009; 17.427/2017; 17.737/2019; 18.101/2021; 18.123/2021; 18.197/2021; 18.827/2024;
 
@@ -784,6 +784,12 @@ IV – vier a perecer, deteriorar-se ou extraviar-se.
 
 ~~§ 9º Ao fim do quinto ano contado da data do lançamento a que se refere o § 1º do art. 22, o saldo remanescente do crédito será cancelado de modo a não mais ocasionar estornos. ~~(Revogado pela Lei 11.648, de 2000)
 
+Art. 30-A. Na hipótese de encerramento de atividade do estabelecimento, sem que haja transferência da mercadoria em estoque ou do crédito fiscal para outro estabelecimento do mesmo contribuinte situado neste Estado, nos termos da legislação tributária, observar-se-á o seguinte:
+
+I – será promovida a baixa da mercadoria em estoque por meio de emissão de documento fiscal, com a finalidade de estorno do correspondente crédito fiscal; e
+
+II – o saldo credor residual, se houver, será cancelado. (Redação do Art. 30-A dada pelo Art. 4 da Lei 20.140, de 2026)
+
 SEÇÃO V
 
 Da Transferência de Créditos
@@ -1412,6 +1418,40 @@ II – quando o veículo estiver trafegando sem as mercadorias referidas no Pass
 
 Parágrafo único. A presunção referida no inciso I deste artigo poderá ser ilidida por prova inequívoca de que as mercadorias não foram entregues ou comercializadas em território catarinense. (AC) (Redação incluída pela Lei 13.237, de 2004)
 
+Art. 49-B. Presumir-se-á subfaturamento de fornecimento de mercadoria ou de prestação de serviço tributáveis quando se constatar sua utilização na composição de ofertas combinadas ou de pacotes que incluam o fornecimento de mercadorias ou a prestação de serviços imunes ao imposto, desde que:
+
+I – inexista possibilidade de cancelamento de item imune;
+
+II – o cancelamento de item imune não resulte em redução proporcional do preço do pacote ou da oferta combinada; ou
+
+III – não seja possível a aquisição ou a contratação avulsa, respectivamente, de mercadoria ou de serviço tributáveis, com as mesmas características e pelo mesmo preço estabelecidos em pacote ou em oferta combinada.
+
+§ 1º Para os fins do disposto neste artigo, considera-se:
+
+I – pacote: a mensalidade paga por assinantes que inclua, além do serviço de comunicação, o fornecimento de outros serviços ou mercadorias; e
+
+II – oferta combinada: a oferta que visa ao fornecimento ou à prestação simultânea de diferentes mercadorias e serviços em uma mesma operação, por 1 (um) preço único.
+
+§ 2º O valor do subfaturamento de fornecimento de mercadoria ou de prestação de serviço tributáveis de que trata o caput deste artigo corresponderá:
+
+I – tratando-se de prestação de serviço de comunicação:
+
+a) à diferença entre o preço de contratação avulsa do serviço tributável e o preço atribuído a ele no pacote; ou
+
+b) na impossibilidade de identificação do preço de contratação avulsa de que trata a alínea ‘a’ deste inciso, à diferença entre o preço total do pacote e o preço atribuído ao serviço tributável; e
+
+II – tratando-se de fornecimento de mercadoria ou de prestação de outros serviços tributáveis:
+
+a) à diferença entre o preço de aquisição ou de contratação avulsa, respectivamente, da mercadoria ou do serviço tributável e o preço estabelecido na oferta combinada; ou
+
+b) na impossibilidade de identificação do preço de aquisição ou de contratação avulsa de que trata a alínea ‘a’ deste inciso, à diferença entre o preço total da oferta combinada e o preço atribuído ao item tributável.
+
+§ 3º A presunção de que trata este artigo não será aplicada em relação a mercadorias e a serviços imunes quando, comprovadamente:
+
+I – houver oferta individualizada de cada mercadoria ou serviço; e
+
+II – os respectivos valores forem acrescidos ao preço de aquisição ou de contratação avulsa da mercadoria ou do serviço tributável. (Redação do Art. 49-B dada pelo Art. 4 da Lei 20.140, de 2026)
+
 Art. 50. Fica o Poder Executivo autorizado a celebrar convênios, protocolos e acordos visando à fiscalização, arrecadação ou operacionalização do imposto, podendo, inclusive, delegar competência, observada a legislação federal complementar.
 
 CAPÍTULO X
@@ -1494,7 +1534,7 @@ MULTA de 75% (setenta e cinco por cento) do valor do crédito indevido.
 
 Parágrafo único. A multa prevista neste artigo será reajustada para:
 
-I – 100% (cento por cento) do valor do crédito quando o imposto estiver destacado em documento fiscal declarado inidôneo em edital publicado pela administração tributária;
+~~I – 100% (cento por cento) do valor do crédito quando o imposto estiver destacado em documento fiscal declarado inidôneo em edital publicado pela administração tributária; ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
 ~~II – 150% (cento e cinqüenta por cento) do valor do crédito quando: ~~
 
@@ -1548,7 +1588,9 @@ VI – destinada à venda fora do estabelecimento, sem portar os documentos fisc
 
 VII – acobertada com documento fiscal auxiliar de documento fiscal eletrônico que já tenha sido utilizado para acobertar o transporte de mercadoria, constatado por qualquer meio; (NR) (Redação incluída pela Lei 14.967, de 2009)
 
-MULTA de 30% (trinta por cento) do valor da mercadoria.
+~~MULTA de 30% (trinta por cento) do valor da mercadoria. ~~
+
+MULTA de 20% (vinte por cento) do valor da mercadoria. (Redação dada pelo Art. 21 da Lei 20.139, de 2026)
 
 § 1~~º~~ Nas hipóteses previstas nos incisos I, II e III, a multa será reduzida para 5% (cinco por cento) do valor da mercadoria, se esta gozar de isenção ou não-incidência em todas as operações, independente de sua origem, destino ou dos intervenientes.
 
@@ -1584,23 +1626,31 @@ IV – a pessoa diversa do indicado no documento fiscal; ou
 
 V – acobertada com documento fiscal auxiliar de documento fiscal eletrônico que já tenha sido utilizado para prestar serviço de transporte, constatado por qualquer meio:
 
-MULTA de 30% (trinta por cento) do valor da prestação.
+~~MULTA de 30% (trinta por cento) do valor da prestação. ~~
+
+MULTA de 20% (vinte por cento) do valor da mercadoria. (Redação dada pelo Art. 22 da Lei 20.139, de 2026)
 
 Parágrafo único. A penalidade prevista no inciso II será aplicada contra o emitente do documento fiscal quando a fraude identificada for relativa à emissão do documento fiscal. (NR) (Redação dada pela Lei 14.967, de 2009)
 
 Art. 62. Entregar, receber ou manter em estoque ou depósito, em local inscrito ou não no cadastro de contribuintes do imposto, mercadoria sem documento fiscal ou com documento fiscal fraudulento:
 
-MULTA de 30% (trinta por cento) do valor da mercadoria.
+~~MULTA de 30% (trinta por cento) do valor da mercadoria. ~~
+
+MULTA de 20% (vinte por cento) do valor da mercadoria. (Redação dada pelo Art. 23 da Lei 20.139, de 2026)
 
 Art. 63. Entregar mercadoria por meio de veículo utilizado na venda fora do estabelecimento sem emitir documento fiscal:
 
-MULTA de 30% (trinta por cento) do valor da mercadoria.
+~~MULTA de 30% (trinta por cento) do valor da mercadoria. ~~
+
+MULTA de 20% (vinte por cento) do valor da mercadoria.(Redação dada pelo Art. 24 da Lei 20.139, de 2026)
 
 Parágrafo único. Aplica-se à hipótese prevista neste artigo o disposto no § 1º do art. 60.
 
 Art. 64. Transportar mercadoria destinada à venda ambulante sem portar o respectivo documento de arrecadação, nas hipóteses previstas em regulamento.
 
-MULTA de 30% (trinta por cento) do valor da mercadoria.
+~~MULTA de 30% (trinta por cento) do valor da mercadoria. ~~
+
+MULTA de 20% (vinte por cento) do valor da mercadoria. (Redação dada pelo Art. 25 da Lei 20.139, de 2026)
 
 Art. 65. Remeter mercadoria ou prestar serviço de transporte, sujeitos ao recolhimento do imposto por ocasião de sua saída ou início da prestação, sem o respectivo comprovante de recolhimento.
 
@@ -1608,21 +1658,31 @@ MULTA de 75% (setenta e cinco por cento) do valor do imposto.
 
 Art. 66. Entregar ou receber mercadoria em estabelecimento diverso do indicado no documento fiscal como destinatário:
 
-MULTA de 30% (trinta por cento) do valor da mercadoria.
+~~MULTA de 30% (trinta por cento) do valor da mercadoria. ~~
 
-Art. 66-A Entregar ou comercializar em território catarinense, mercadoria acompanhada de Passe Fiscal Interestadual, destinada a outro Estado ou ao Distrito Federal.
+MULTA de 20% (vinte por cento) do valor da mercadoria.(Redação dada pelo Art. 26 da Lei 20.139, de 2026)
 
-MULTA de trinta por cento do valor da mercadoria. (AC) (Redação incluída pela Lei 13.237, de 2004)
+~~Art. 66-A Entregar ou comercializar em território catarinense, mercadoria acompanhada de Passe Fiscal Interestadual, destinada a outro Estado ou ao Distrito Federal. ~~
+
+~~MULTA de trinta por cento do valor da mercadoria. (AC) ~~(Redação incluída pela Lei 13.237, de 2004)
+
+Art. 66-A. Deixar de emitir o Manifesto Eletrônico de Documentos Fiscais (MDF-e) ou o Documento Auxiliar do Manifesto Eletrônico de Documentos Fiscais (DAMDFE), quando exigidos, ou emiti-los em desacordo com a legislação tributária:
+
+MULTA de 10% (dez por cento) do valor das mercadorias transportadas sem o referido documento fiscal. (Redação do Art. 66-A dada pelo Art. 27 da Lei 20.139, de 2026)
 
 Art. 66-B Violar, romper ou danificar dispositivo de segurança aplicado pelo Fisco, nas hipóteses previstas na legislação tributária, para fins de controle de mercadoria transportada:
 
-MULTA de R$ 3.000,00 (três mil reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 3.000,00 (três mil reais). (NR)~~ (Redação incluída pela Lei 14.967, de 2009)
+
+MULTA de 3.000 (três mil) Unidades Fiscais de Santa Catarina (UFESCs). (Redação dada pelo Art. 28 da Lei 20.139, de 2026)
 
 Art. 66-C Deixar de recolher ou reter, no todo ou em parte, o imposto relativo à substituição tributária, devido por contribuinte estabelecido em outra unidade da Federação, quando constatado, durante o transporte, que o imposto não foi recolhido ou retido;
 
 ~~MULTA de 75% (setenta e cinco por cento) do valor do imposto não recolhido ou retido. ~~(Redação incluída pela Lei 14.967, de 2009)
 
-MULTA: 30% (trinta por cento) do valor da mercadoria.
+~~MULTA: 30% (trinta por cento) do valor da mercadoria.~~
+
+MULTA de 75% (setenta e cinco por cento) do valor do imposto devido. (Redação dada pelo Art. 29 da Lei 20.139, de 2026)
 
 Parágrafo único. Na hipótese de recolhimento ou retenção parcial do imposto, a base de cálculo da penalidade prevista neste artigo será reduzida na mesma proporção. (Redação dada pela Lei 15.242, de 2010)
 
@@ -1632,7 +1692,9 @@ Das Infrações relativas à Emissão de Documentos Fiscais
 
 Art. 67. Emitir documento fiscal sem o destaque, quando compulsório, do total ou de parte do imposto devido, ou indicando indevidamente que se trata de operação sem débito do imposto:
 
-MULTA de 100% (cem por cento) do valor do imposto não destacado.
+~~MULTA de 100% (cem por cento) do valor do imposto não destacado. ~~
+
+MULTA de 75% (setenta e cinco por cento) do valor do imposto não destacado. (Redação dada pelo Art. 30 da Lei 20.139, de 2026)
 
 Art. 68. Emitir documento fiscal com destaque de imposto indevido, ou com destaque de imposto maior que o devido:
 
@@ -1642,7 +1704,9 @@ Parágrafo único. A penalidade prevista neste artigo não será aplicada se o a
 
 Art. 69. Emitir documento fiscal consignando declaração falsa quanto ao estabelecimento remetente da mercadoria ou prestador de serviço, ou quanto ao destinatário da mercadoria ou usuário do serviço:
 
-MULTA de 30% (trinta por cento) do valor da operação ou prestação.
+~~MULTA de 30% (trinta por cento) do valor da operação ou prestação.~~
+
+MULTA de 20% (vinte por cento) do valor da operação ou prestação.(Redação dada pelo Art. 31 da Lei 20.139, de 2026)
 
 Parágrafo único. Fica o infrator dispensado do pagamento da multa prevista neste artigo quando, cumulativamente:
 
@@ -1660,7 +1724,9 @@ Parágrafo único. A imposição da multa prevista neste artigo não elide a exi
 
 Art. 69-B Emitir documento fiscal que não seja o legalmente exigido pela legislação tributária:
 
-MULTA de 3% (três por cento) do valor da operação ou prestação, não inferior a R$ 250,00 (duzentos e cinquenta reais), limitada a R$ 2.000,00 (dois mil reais).
+~~MULTA de 3% (três por cento) do valor da operação ou prestação, não inferior a R$ 250,00 (duzentos e cinquenta reais), limitada a R$ 2.000,00 (dois mil reais). ~~
+
+MULTA de 3% (três por cento) do valor da operação ou prestação, não inferior a 250 (duzentas e cinquenta) UFESCs, limitada a 2.000 (duas mil) UFESCs. (Redação dada pelo Art. 32 da Lei 20.139, de 2026)
 
 Parágrafo único. A imposição da multa prevista neste artigo não elide a exigência do imposto e da multa cabíveis. (NR) (Redação incluída pela Lei 14.967, de 2009)
 
@@ -1672,7 +1738,9 @@ II – documento fiscal eletrônico com autorização de uso posterior à consta
 
 III – documento fiscal eletrônico cancelado. (Redação incluída pela Lei 15.242, de 2010)
 
-MULTA de 30% (trinta por cento) sobre o valor das respectivas operações ou prestações. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de 30% (trinta por cento) sobre o valor das respectivas operações ou prestações. (NR)~~ (Redação incluída pela Lei 14.967, de 2009)
+
+MULTA de 20% (vinte por cento) do valor da operação ou prestação. (Redação dada pelo Art. 33 da Lei 20.139, de 2026)
 
 Art. 69-D Emitir documento auxiliar de documento fiscal eletrônico:
 
@@ -1680,13 +1748,17 @@ I – que impossibilite a leitura do documento fiscal eletrônico respectivo; ou
 
 II – em desacordo com a legislação tributária:
 
-MULTA de R$ 200,00 (duzentos reais) por documento, limitada a R$ 2.000,00 (dois mil reais).
+~~MULTA de R$ 200,00 (duzentos reais) por documento, limitada a R$ 2.000,00 (dois mil reais). ~~
+
+MULTA de 200 (duzentas) UFESCs por documento, limitada a 2.000 (duas mil) UFESCs. (Redação dada pelo Art. 34 da Lei 20.139, de 2026)
 
 Parágrafo único. A imposição da multa prevista neste artigo não elide a exigência do imposto e da multa cabíveis. (NR) (Redação incluída pela Lei 14.967, de 2009)
 
 Art. 69-E Deixar de solicitar ao Fisco autorização de uso de documento fiscal eletrônico emitido em contingência:
 
-MULTA de R$ 2.000,00 (dois mil reais).
+~~MULTA de R$ 2.000,00 (dois mil reais). ~~
+
+MULTA de 2.000 (duas mil) UFESCs.(Redação dada pelo Art. 35 da Lei 20.139, de 2026)
 
 Parágrafo único. A imposição da multa prevista neste artigo não elide a exigência do imposto e da multa cabíveis. (NR) (Redação incluída pela Lei 14.967, de 2009)
 
@@ -1698,6 +1770,8 @@ II – à descrição ou à quantidade transportada, estando a mercadoria acondi
 
 MULTA de 30% (trinta por cento) do valor da mercadoria em desacordo com o documento fiscal. (NR) (Redação incluída pela Lei 14.967, de 2009)
 
+MULTA de 20% (vinte por cento) do valor da mercadoria.(Redação dada pelo Art. 36 da Lei 20.139, de 2026)
+
 Art. 69-G Emitir documento fiscal fraudulento, sendo a infração constatada por ocasião do transporte de mercadoria ou da prestação de serviço:
 
 MULTA de 30% (trinta por cento) do valor da mercadoria ou da prestação de serviço. (NR) (Redação incluída pela Lei 14.967, de 2009)
@@ -1708,15 +1782,21 @@ I – ao tipo ou espécie da mercadoria transportada; e
 
 II – à descrição ou à quantidade transportada:
 
-MULTA de 30% (trinta por cento) do valor da mercadoria. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de 30% (trinta por cento) do valor da mercadoria. (NR)~~ (Redação incluída pela Lei 14.967, de 2009)
+
+MULTA de 20% (vinte por cento) do valor da mercadoria.(Redação dada pelo Art. 37 da Lei 20.139, de 2026)
 
 Art. 69-I Deixar de portar o contribuinte que realizar venda fora do estabelecimento os documentos fiscais a serem emitidos por ocasião das vendas:
 
-MULTA de 30% (trinta por cento) da mercadoria. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de 30% (trinta por cento) da mercadoria. (NR) ~~(Redação incluída pela Lei 14.967, de 2009)
+
+MULTA de 20% (vinte por cento) do valor da mercadoria. (Redação dada pelo Art. 38 da Lei 20.139, de 2026)
 
 Art. 70. Emitir documento fiscal de forma ilegível, com omissões, incorreções ou que apresente emendas ou rasuras que dificultem ou impeçam a verificação dos dados nele apostos:
 
-MULTA de 5 (cinco) Unidades Fiscais de Referência – UFIR por documento, não inferior a 100 (cem) Unidades Fiscais de Referência – UFIR, limitada a 1.000 (mil) Unidades Fiscais de Referência – UFIR.
+~~MULTA de 5 (cinco) Unidades Fiscais de Referência – UFIR por documento, não inferior a 100 (cem) Unidades Fiscais de Referência – UFIR, limitada a 1.000 (mil) Unidades Fiscais de Referência – UFIR.~~
+
+MULTA de 5 (cinco) UFESCs por documento, não inferior a 106 (cento e seis) UFESCs, limitada a 1.064 (mil e sessenta e quatro) UFESCs. (Redação dada pelo Art. 39 da Lei 20.139, de 2026)
 
 *MULTA de R$ 5,00 (cinco reais) por documento, não inferior a R$ 106,00 (cento e seis reais), limitada a 1.064,00 (um mil e sessenta e quatro reais) (Ver art. 2º da Lei 13.194, de 2004 - converte o valor para real)
 
@@ -1728,7 +1808,9 @@ Art. 71. Deixar de emitir documento fiscal, estando a operação ou prestação 
 
 ~~MULTA de 3% (três por cento) do valor da operação ou prestação, não inferior a R$ 150,00 (cento e cinqüenta reais), limitada a R$ 1.000,00 (mil reais)”~~ (Redação dada pela Lei 13.841, de 2006)
 
-MULTA de 3% (três por cento) do valor da operação ou prestação, não inferior a R$ 250,00 (duzentos e cinquenta reais), limitada a R$ 2.000,00 (dois mil reais). (Redação dada pela Lei 14.967, de 2009)
+~~MULTA de 3% (três por cento) do valor da operação ou prestação, não inferior a R$ 250,00 (duzentos e cinquenta reais), limitada a R$ 2.000,00 (dois mil reais).~~ (Redação dada pela Lei 14.967, de 2009)
+
+MULTA de 3% (três por cento) do valor da operação ou prestação, não inferior a 250 (duzentas e cinquenta) UFESCs, limitada a 2.000 (duas mil) UFESCs. (Redação dada pelo Art. 40 da Lei 20.139, de 2026)
 
 SEÇÃO IV
 
@@ -1776,13 +1858,19 @@ II – sem lacre ou com o lacre violado, rompido ou não autorizado pelo Fisco; 
 
 III – que imprima documentos fiscais de forma ilegível ou sem as indicações estabelecidas na legislação tributária:
 
-MULTA de R$ 1.500,00 (um mil e quinhentos reais) por equipamento.
+~~MULTA de R$ 1.500,00 (um mil e quinhentos reais) por equipamento. ~~
+
+MULTA de 1.500 (mil e quinhentas) UFESCs por equipamento. (Redação dada pelo Art. 41 da Lei 20.139, de 2026)
 
 Parágrafo único. A multa prevista neste artigo será reajustada para:
 
-I – R$ 3.000,00 (três mil reais), no caso de equipamento com etiqueta autocolante de identificação falsa ou adulterada; e
+~~I – R$ 3.000,00 (três mil reais), no caso de equipamento com etiqueta autocolante de identificação falsa ou adulterada; e ~~
 
-II – R$ 5.000,00 (cinco mil reais), no caso de equipamento, com alteração nas características originais de hardware, software básico ou de qualquer de seus componentes, de modo a possibilitar o uso do equipamento em desacordo com a legislação tributária, ou causar perda ou modificação de dados fiscais. (NR) (Redação dada pela Lei 14.967, de 2009)
+~~II – R$ 5.000,00 (cinco mil reais), no caso de equipamento, com alteração nas características originais de hardware, software básico ou de qualquer de seus componentes, de modo a possibilitar o uso do equipamento em desacordo com a legislação tributária, ou causar perda ou modificação de dados fiscais. (NR) ~~(Redação dada pela Lei 14.967, de 2009)
+
+I – 3.000 (três mil) UFESCs, no caso de equipamento com etiqueta autocolante de identificação falsa ou adulterada; e (Redação dada pelo Art. 41 da Lei 20.139, de 2026)
+
+II – 5.000 (cinco mil) UFESCs, no caso de equipamento, com alteração nas características originais de hardware, software básico ou de qualquer de seus componentes, de modo a possibilitar o uso do equipamento em desacordo com a legislação tributária ou causar perda ou modificação de dados fiscais. (Redação dada pelo Art. 41 da Lei 20.139, de 2026)
 
 Art. 72-A Possuir, utilizar ou manter no estabelecimento equipamento:
 
@@ -1796,13 +1884,19 @@ IV – para calcular ou registrar dados, dotado ou não de mecanismo impressor, 
 
 V – para recebimento de pagamentos com cartões de débito, crédito e de loja (privatelabel) e com demais instrumentos de pagamento eletrônico, cujo comprovante da transação, impresso ou emitido por meio digital, não contenha as informações estabelecidas no § 1º da cláusula segunda do Convênio ICMS 134/16, de 9 de dezembro de 2016, do CONFAZ: (Redação do inciso V, incluída pela Lei 17.761, de 2019)
 
-MULTA de R$ 3.000,00 (três mil reais) por equipamento.
+~~MULTA de R$ 3.000,00 (três mil reais) por equipamento. ~~
 
-Parágrafo único. A multa prevista neste artigo será reajustada para R$ 5.000,00 (cinco mil reais), no caso de equipamento de transmissão eletrônica de dados, capaz de capturar assinatura digitalizada, possibilitar o armazenamento e a transmissão de cupom de venda ou comprovante de pagamento em formato digital, por meio de rede de comunicação de dados, sem a correspondente emissão do comprovante de pagamento pelo equipamento emissor de cupom fiscal. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~Parágrafo único. A multa prevista neste artigo será reajustada para R$ 5.000,00 (cinco mil reais), no caso de equipamento de transmissão eletrônica de dados, capaz de capturar assinatura digitalizada, possibilitar o armazenamento e a transmissão de cupom de venda ou comprovante de pagamento em formato digital, por meio de rede de comunicação de dados, sem a correspondente emissão do comprovante de pagamento pelo equipamento emissor de cupom fiscal. (NR)~~ (Redação incluída pela Lei 14.967, de 2009)
+
+MULTA de 3.000 (três mil) UFESCs por equipamento. (Redação dada pelo Art. 42 da Lei 20.139, de 2026)
+
+Parágrafo único. A multa prevista neste artigo será reajustada para 5.000 (cinco mil) UFESCs, no caso de equipamento de transmissão eletrônica de dados capaz de capturar assinatura digitalizada, possibilitar o armazenamento e a transmissão de cupom de venda ou comprovante de pagamento em formato digital, por meio de rede de comunicação de dados, sem a correspondente emissão do comprovante de pagamento pelo equipamento emissor de cupom fiscal. (Redação dada pelo Art. 42 da Lei 20.139, de 2026)
 
 Art. 72-B. Possuir, utilizar ou manter em local de atendimento ao público dispositivo, conta, chave, símbolo ou código que possibilite que terceiros sejam destinatários dos valores recebidos por meio de transações financeiras ou transações realizadas por qualquer meio de pagamento, inscrito ou não no SPB:
 
-MULTA de R$ 3.000,00 (três mil reais) por conta, chave, símbolo, código ou dispositivo, ainda que se refiram ao mesmo destinatário. (Redação do Art. 72-B incluída pela Lei 19.048, de 2024)
+~~MULTA de R$ 3.000,00 (três mil reais) por conta, chave, símbolo, código ou dispositivo, ainda que se refiram ao mesmo destinatário. ~~(Redação do Art. 72-B incluída pela Lei 19.048, de 2024)
+
+MULTA de 3.000 (três mil) UFESCs por conta, chave, símbolo, código ou dispositivo, ainda que se refiram ao mesmo destinatário.(Redação dada pelo Art. 43 da Lei 20.139, de 2026)
 
 ~~Art. 73. Possuir ou utilizar máquina registradora, terminal ponto de venda – PDV ou equipamento emissor de cupom fiscal – ECF: ~~
 
@@ -1832,49 +1926,77 @@ Art. 73. Utilizar equipamento emissor de cupom fiscal com versão de software b�
 
 MULTA de R$ 1.500,00 (um mil e quinhentos reais) por equipamento. (NR) (Redação dada pela Lei 14.967, de 2009)
 
-Art. 73-A Utilizar programa aplicativo fiscal que possibilite ao equipamento emissor de cupom fiscal a não impressão, na forma prevista na legislação tributária, do registro das operações ou prestações:
+Art. 73. Utilizar programa aplicativo fiscal para emissão de documento fiscal em desacordo com a especificação de requisitos prevista na legislação tributária:
 
-MULTA de R$ 1.500,00 (um mil e quinhentos reais) por equipamento. (NR) (Redação incluída pela Lei 14.967, de 2009)
+MULTA de 1.500 (mil e quinhentas) UFESCs. (Redação do Art. 73 dada pelo Art. 44 da Lei 20.139, de 2026)
 
-Art. 73-B Fornecer programa aplicativo fiscal para uso em equipamento de emissor de cupom fiscal em versão diferente da autorizada:
+~~Art. 73-A Utilizar programa aplicativo fiscal que possibilite ao equipamento emissor de cupom fiscal a não impressão, na forma prevista na legislação tributária, do registro das operações ou prestações: ~~
 
-MULTA de R$ 1.500,00 (um mil e quinhentos reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 1.500,00 (um mil e quinhentos reais) por equipamento. (NR) ~~(Redação incluída pela Lei 14.967, de 2009)
+
+Art. 73-A. Utilizar programa aplicativo fiscal que possibilite a não geração do documento fiscal, na forma prevista na legislação tributária:
+
+MULTA de 1.500 (mil e quinhentas) UFESCs. (Redação do Art. 73-A dada pelo Art. 45 da Lei 20.139, de 2026)
+
+~~Art. 73-B Fornecer programa aplicativo fiscal para uso em equipamento de emissor de cupom fiscal em versão diferente da autorizada: ~~
+
+~~MULTA de R$ 1.500,00 (um mil e quinhentos reais). (NR) ~~(Redação incluída pela Lei 14.967, de 2009)
+
+Art. 73-B. Fornecer programa aplicativo fiscal para emissão de documento fiscal em desacordo com a especificação de requisitos prevista na legislação tributária:
+
+MULTA de 1.500 (mil e quinhentas) UFESCs. (Redação do Art. 73-B dada pelo Art. 46 da Lei 20.139, de 2026)
 
 Art. 73-C Desenvolver, fornecer ou instalar software ou dispositivo de hardware que possibilite perda ou alteração de dados fiscais registrados em equipamento emissor de cupom fiscal:
 
-MULTA de R$ 5.000,00 (cinco mil reais) por equipamento. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 5.000,00 (cinco mil reais) por equipamento. (NR)~~ (Redação incluída pela Lei 14.967, de 2009)
+
+MULTA de 5.000 (cinco mil) UFESCs por equipamento.(Redação dada pelo Art. 47 da Lei 20.139, de 2026)
 
 Art. 73-D Deixar de substituir versão do programa aplicativo fiscal:
 
-MULTA de R$ 1.500,00 (hum mil e quinhentos reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 1.500,00 (hum mil e quinhentos reais). (NR)~~ (Redação incluída pela Lei 14.967, de 2009)
+
+MULTA de 1.500 (mil e quinhentas) UFESCs.(Redação dada pelo Art. 48 da Lei 20.139, de 2026)
 
 Art. 73-E Desenvolver, fornecer ou instalar programa aplicativo fiscal em desacordo com a legislação tributária, que possibilite a perda ou alteração de dados fiscais:
 
-MULTA de R$ 5.000,00 (cinco mil reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 5.000,00 (cinco mil reais). (NR)~~ (Redação incluída pela Lei 14.967, de 2009)
 
-Art. 73-F Deixar de comunicar ao Fisco alteração de uso ou cessação de uso de equipamento emissor de cupom fiscal:
+MULTA de 5.000 (cinco mil) UFESCs.(Redação dada pelo Art. 49 da Lei 20.139, de 2026)
 
-MULTA de R$ 1.500,00 (um mil e quinhentos reais) por equipamento. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~Art. 73-F Deixar de comunicar ao Fisco alteração de uso ou cessação de uso de equipamento emissor de cupom fiscal: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 73-G Deixar de entregar ao Fisco documento fiscal emitido por equipamento emissor de cupom fiscal, quando intimado:
+~~MULTA de R$ 1.500,00 (um mil e quinhentos reais) por equipamento. (NR)~~ (Redação incluída pela Lei 14.967, de 2009) (Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 200,00 (duzentos reais) por equipamento, a cada período de apuração. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~Art. 73-G Deixar de entregar ao Fisco documento fiscal emitido por equipamento emissor de cupom fiscal, quando intimado~~: (Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 73-H Deixar de fornecer ao Fisco senha ou meio eletrônico que possibilite o acesso às funções e aos dados de equipamento emissor de cupom fiscal:
+~~MULTA de R$ 200,00 (duzentos reais) por equipamento, a cada período de apuração. (NR) ~~(Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 5.000,00 (cinco mil reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~Art. 73-H Deixar de fornecer ao Fisco senha ou meio eletrônico que possibilite o acesso às funções e aos dados de equipamento emissor de cupom fiscal: ~~
+
+~~MULTA de R$ 5.000,00 (cinco mil reais). (NR)~~ (Redação incluída pela Lei 14.967, de 2009)
+
+Art. 73-H. Deixar de fornecer ao Fisco de forma imediata senha ou meio eletrônico que possibilite o acesso às funções e aos dados de programa aplicativo fiscal ou sistema gerencial de controle de vendas:
+
+MULTA de 5.000 (cinco mil) UFESCs. (Redação do Art. 73-H dada pelo Art. 50 da Lei 20.139, de 2026)
 
 Art. 73-I Reter ou danificar documento fiscal emitido por equipamento emissor de cupom fiscal, ou parte dele:
 
-MULTA de R$ 1.500,00 (um mil e quinhentos reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 1.500,00 (um mil e quinhentos reais). (NR)~~ (Redação incluída pela Lei 14.967, de 2009)
 
-Art. 73-J. Utilizar bobina de papel para a impressão de documentos fiscais e da Fita-Detalhe que não atenda as especificações da legislação:
+MULTA de 1.500 (mil e quinhentas) UFESCs.(Redação dada pelo Art. 51 da Lei 20.139, de 2026)
 
-MULTA de R$ 3.000,00 (três mil reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~Art. 73-J Utilizar bobina de papel para a impressão de documentos fiscais e da Fita-Detalhe que não atenda as especificações da legislação:~~ (Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 73-K Não instalar ou não utilizar equipamento emissor de cupom fiscal quando obrigatório seu uso:
+~~MULTA de R$ 3.000,00 (três mil reais). (NR)~~ (Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 2.000,00 (dois mil reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~Art. 73-K Não instalar ou não utilizar equipamento emissor de cupom fiscal quando obrigatório seu uso: ~~
+
+~~MULTA de R$ 2.000,00 (dois mil reais). (NR) ~~(Redação incluída pela Lei 14.967, de 2009)
+
+Art. 73-K Não instalar ou não utilizar programa aplicativo fiscal quando obrigatório seu uso:
+
+MULTA de 2.000 (duas mil) UFESCs.(Redação do Art. 73-K dada pelo Art. 52 da Lei 20.139, de 2026)
 
 ~~Art. 74. Intervir em máquina registradora, terminal ponto de venda – PDV ou equipamento emissor de cupom fiscal – ECF, sem possuir atestado de capacitação técnica específico para o equipamento, fornecido pelo fabricante, ou não estar devidamente credenciado na forma prevista na legislação tributária: ~~
 
@@ -1912,81 +2034,81 @@ MULTA de R$ 2.000,00 (dois mil reais). (NR) (Redação incluída pela Lei 14.967
 
 ~~d) utilizar indevidamente, seccionar, rasurar ou não guardar fita detalhe ou leituras dos totalizadores, nos casos previstos em regulamento.~~ (Redação dada pela Lei 11.308, de 1999)
 
-Art. 74. Intervir em equipamento emissor de cupom fiscal sem possuir atestado de capacitação técnica específico para o equipamento:
+~~Art. 74. Intervir em equipamento emissor de cupom fiscal sem possuir atestado de capacitação técnica específico para o equipamento: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 2.000,00 (dois mil reais) por equipamento. (NR) (Redação dada pela Lei 14.967, de 2009)
+~~MULTA de R$ 2.000,00 (dois mil reais) por equipamento. (NR) ~~(Redação dada pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-A Deixar de emitir atestado de intervenção técnica em equipamento emissor de cupom fiscal, ou emiti-lo em desacordo com a legislação tributária:
+~~Art. 74-A Deixar de emitir atestado de intervenção técnica em equipamento emissor de cupom fiscal, ou emiti-lo em desacordo com a legislação tributária: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 1.000,00 (um mil reais) por atestado. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 1.000,00 (um mil reais) por atestado. (NR)~~ (Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-B Deixar o interventor técnico de comunicar ao Fisco qualquer irregularidade encontrada em equipamento emissor de cupom fiscal, que possibilite a supressão ou redução de imposto ou que prejudique os controles fiscais:
+~~Art. 74-B Deixar o interventor técnico de comunicar ao Fisco qualquer irregularidade encontrada em equipamento emissor de cupom fiscal, que possibilite a supressão ou redução de imposto ou que prejudique os controles fiscais: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 1.500,00 (um mil e quinhentos reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 1.500,00 (um mil e quinhentos reais). (NR) ~~(Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-C Lacrar equipamento emissor de cupom fiscal de modo a possibilitar o acesso à placa de controle fiscal, sem o rompimento do lacre:
+~~Art. 74-C Lacrar equipamento emissor de cupom fiscal de modo a possibilitar o acesso à placa de controle fiscal, sem o rompimento do lacre: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 3.000,00 (três mil reais) por equipamento. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 3.000,00 (três mil reais) por equipamento. (NR)~~ (Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-D. Permitir o interventor técnico credenciado pelo Fisco que terceiros, não credenciados, pratiquem intervenções técnicas, em seu nome, em equipamento emissor de cupom fiscal:
+~~Art. 74-D. Permitir o interventor técnico credenciado pelo Fisco que terceiros, não credenciados, pratiquem intervenções técnicas, em seu nome, em equipamento emissor de cupom fiscal: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 1.500,00 (um mil e quinhentos reais) por equipamento. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 1.500,00 (um mil e quinhentos reais) por equipamento. (NR) ~~(Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-E Deixar o interventor técnico de equipamento emissor de cupom fiscal de apurar o valor das operações, das prestações e do imposto, quando não for possível a leitura pelos documentos fiscais totalizadores, nos casos previstos na legislação:
+~~Art. 74-E Deixar o interventor técnico de equipamento emissor de cupom fiscal de apurar o valor das operações, das prestações e do imposto, quando não for possível a leitura pelos documentos fiscais totalizadores, nos casos previstos na legislação: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 1.500,00 (um mil e quinhentos reais) por intervenção técnica. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 1.500,00 (um mil e quinhentos reais) por intervenção técnica. (NR) ~~(Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-F Deixar o interventor técnico de equipamento emissor de cupom fiscal de comunicar a falta ou o rompimento indevido de dispositivo de segurança dedicado a proteção dos recursos removíveis de Memória de Fita-detalhe e dos recursos de armazenamento do software básico:
+~~Art. 74-F Deixar o interventor técnico de equipamento emissor de cupom fiscal de comunicar a falta ou o rompimento indevido de dispositivo de segurança dedicado a proteção dos recursos removíveis de Memória de Fita-detalhe e dos recursos de armazenamento do software básico: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 1.500,00 (um mil e quinhentos reais) por equipamento. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 1.500,00 (um mil e quinhentos reais) por equipamento. (NR)~~ (Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-G Não entregar o interventor técnico de equipamento emissor de cupom fiscal, ao Fisco, os dispositivos de segurança e os documentos de autorização de uso relativo a equipamento sob sua responsabilidade, nas hipóteses previstas na legislação tributária:
+~~Art. 74-G Não entregar o interventor técnico de equipamento emissor de cupom fiscal, ao Fisco, os dispositivos de segurança e os documentos de autorização de uso relativo a equipamento sob sua responsabilidade, nas hipóteses previstas na legislação tributária: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 1.500,00 (um mil e quinhentos reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 1.500,00 (um mil e quinhentos reais). (NR)~~ (Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-H Deixar o interventor técnico de equipamento emissor de cupom fiscal:
+~~Art. 74-H Deixar o interventor técnico de equipamento emissor de cupom fiscal: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-I – de comunicar o furto, roubo, extravio ou destruição de dispositivos de segurança não utilizados; ou
+~~I – de comunicar o furto, roubo, extravio ou destruição de dispositivos de segurança não utilizados; ou ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-II – de entregar os dispositivos de segurança retirados durante a intervenção técnica:
+~~II – de entregar os dispositivos de segurança retirados durante a intervenção técnica: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 100,00 (cem reais) por dispositivo de segurança. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 100,00 (cem reais) por dispositivo de segurança. (NR) ~~(Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-I. Deixar o interventor técnico de equipamento emissor de cupom fiscal de comunicar ao Fisco a permanência de equipamento em manutenção, sob sua responsabilidade, por prazo superior ao previsto na legislação tributária:
+~~Art. 74-I. Deixar o interventor técnico de equipamento emissor de cupom fiscal de comunicar ao Fisco a permanência de equipamento em manutenção, sob sua responsabilidade, por prazo superior ao previsto na legislação tributária: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 200,00 (duzentos reais) por equipamento. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 200,00 (duzentos reais) por equipamento. (NR) ~~(Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-J Deixar o interventor técnico de equipamento emissor de cupom fiscal de comunicar ao Fisco qualquer alteração nos dados cadastrais do estabelecimento credenciado ou dos técnicos credenciados:
+~~Art. 74-J Deixar o interventor técnico de equipamento emissor de cupom fiscal de comunicar ao Fisco qualquer alteração nos dados cadastrais do estabelecimento credenciado ou dos técnicos credenciados: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 1.500,00 (um mil e quinhentos reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 1.500,00 (um mil e quinhentos reais). (NR)~~ (Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-K Entregar o interventor técnico de equipamento emissor de cupom fiscal equipamento sem prévia autorização do Fisco, na forma prevista na legislação tributária:
+~~Art. 74-K Entregar o interventor técnico de equipamento emissor de cupom fiscal equipamento sem prévia autorização do Fisco, na forma prevista na legislação tributária: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 1.500,00 (um mil e quinhentos reais) por equipamento. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 1.500,00 (um mil e quinhentos reais) por equipamento. (NR)~~ (Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-L Deixar o fabricante, importador ou revendedor de equipamento emissor de cupom fiscal de comunicar ao Fisco a entrega de equipamento, na forma prevista na legislação tributária:
+~~Art. 74-L Deixar o fabricante, importador ou revendedor de equipamento emissor de cupom fiscal de comunicar ao Fisco a entrega de equipamento, na forma prevista na legislação tributária: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 5.000,00 (cinco mil reais) por comunicação não efetuada. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 5.000,00 (cinco mil reais) por comunicação não efetuada. (NR)~~ (Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-M. Concorrer para a utilização de equipamento emissor de cupom fiscal em desacordo com a legislação tributária de modo a possibilitar a perda ou alteração de dados registrados no equipamento:
+~~Art. 74-M. Concorrer para a utilização de equipamento emissor de cupom fiscal em desacordo com a legislação tributária de modo a possibilitar a perda ou alteração de dados registrados no equipamento: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 5.000,00 (cinco mil reais) por equipamento. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 5.000,00 (cinco mil reais) por equipamento. (NR)~~ (Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-N Fabricar ou importar equipamento emissor de cupom fiscal contendo software básico ou dispositivo capaz de possibilitar a perda ou alteração de dados fiscais:
+~~Art. 74-N Fabricar ou importar equipamento emissor de cupom fiscal contendo software básico ou dispositivo capaz de possibilitar a perda ou alteração de dados fiscais: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 15.000,00 (quinze mil reais) por equipamento. (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 15.000,00 (quinze mil reais) por equipamento. (NR) ~~(Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-O Deixar o fabricante ou o importador de equipamento emissor de cupom fiscal, quando intimado pelo Fisco, de prestar informações:
+~~Art. 74-O Deixar o fabricante ou o importador de equipamento emissor de cupom fiscal, quando intimado pelo Fisco, de prestar informações: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 5.000,00 (cinco mil reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 5.000,00 (cinco mil reais). (NR)~~ (Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-P Fornecer o interventor técnico autorizado dispositivo de segurança ou senha de acesso à pessoa não autorizada ou não habilitada pelo Fisco:
+~~Art. 74-P Fornecer o interventor técnico autorizado dispositivo de segurança ou senha de acesso à pessoa não autorizada ou não habilitada pelo Fisco: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 3.000,00 (três mil reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 3.000,00 (três mil reais). (NR)~~ (Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-Art. 74-Q Receber do interventor técnico autorizado dispositivo de segurança ou senha de acesso sem estar autorizado ou habilitado pelo Fisco:
+~~Art. 74-Q Receber do interventor técnico autorizado dispositivo de segurança ou senha de acesso sem estar autorizado ou habilitado pelo Fisco: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de R$ 3.000,00 (três mil reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 3.000,00 (três mil reais). (NR)~~ (Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
 Art. 75. A imposição das penalidades de que trata esta seção não elide a exigência do imposto e da multa cabíveis.
 
@@ -1998,13 +2120,17 @@ Das Infrações relativas ao Uso de Equipamentos de Processamento de Dados para 
 
 Art. 76. Utilizar programa para emissão ou impressão de documento fiscal ou escrituração de livro fiscal com vício, fraude ou simulação:
 
-MULTA de 1.000 (mil) Unidades Fiscais de Referência – UFIR.
+~~MULTA de 1.000 (mil) Unidades Fiscais de Referência – UFIR.~~
+
+MULTA de 1.064 (mil e sessenta e quatro) UFESCs.(Redação dada pelo Art. 53 da Lei 20.139, de 2026)
 
 *MULTA de R$ 1.064,00 (um mil e sessenta e quatro reais) (Ver art. 2º da Lei 13.194, de 2004 - converte o valor para real)
 
 Art. 77. Usar sistema eletrônico de processamento de dados, ou qualquer outro, para emissão de documentos fiscais ou escrituração de livros fiscais, sem observar os requisitos previstos na legislação:
 
-MULTA de 1.000 (mil) Unidades Fiscais de Referência – UFIR.
+~~MULTA de 1.000 (mil) Unidades Fiscais de Referência – UFIR.~~
+
+MULTA de 1.064 (mil e sessenta e quatro) UFESCs.(Redação dada pelo Art. 54 da Lei 20.139, de 2026)
 
 *MULTA de R$ 1.064,00 (um mil e sessenta e quatro reais) (Ver art. 2º da Lei 13.194, de 2004 - converte o valor para real)
 
@@ -2014,7 +2140,9 @@ MULTA de 1.000 (mil) Unidades Fiscais de Referência – UFIR.
 
 Art. 78. Não efetuar a entrega de informações em meio eletrônico ou digital, ou fornecê-las em formato diferente do estabelecido na legislação:
 
-MULTA de 0,1% (um décimo por cento) do valor das operações e prestações, relativas a soma das entradas e saídas, ocorridas no período de apuração correspondente ao documento não entregue, não inferior a R$ 1.000,00 (um mil reais).
+~~MULTA de 0,1% (um décimo por cento) do valor das operações e prestações, relativas a soma das entradas e saídas, ocorridas no período de apuração correspondente ao documento não entregue, não inferior a R$ 1.000,00 (um mil reais). ~~
+
+MULTA de 0,1% (um décimo por cento) do valor das operações e prestações relativas à soma das entradas e saídas ocorridas no período de apuração correspondente ao documento não entregue, não inferior a 1.000 (mil) UFESCs. (Redação dada pelo Art. 55 da Lei 20.139, de 2026)
 
 § 1~~º~~ A multa prevista neste artigo será aplicada novamente caso o sujeito passivo não regularizar a situação que ocasionou a sua imposição, no prazo previsto na respectiva intimação, nunca inferior a 30 (trinta) dias.
 
@@ -2022,7 +2150,9 @@ MULTA de 0,1% (um décimo por cento) do valor das operações e prestações, re
 
 Art. 78-A. Não fornecer as informações de que tratam os arts. 46-A e 46-D desta Lei ou fornecê-las com omissões ou incorreções ou em formato diverso do estabelecido na legislação:
 
-MULTA de R$ 30.000,00 (trinta mil reais) por período de competência.
+~~MULTA de R$ 30.000,00 (trinta mil reais) por período de competência.~~
+
+MULTA de 30.000 (trinta mil) UFESCs por período de competência.(Redação dada pelo Art. 56 da Lei 20.139, de 2026)
 
 § 1º A multa de que trata este artigo será aplicada novamente caso, em prazo não inferior a 30 (trinta) dias, o sujeito passivo não regularize a situação que ensejou sua aplicação.
 
@@ -2032,7 +2162,9 @@ Art. 79. Deixar de manter, ou fazê-lo em desacordo com a legislação, arquivo 
 
 ~~MULTA de 1.000 (mil) Unidades Fiscais de Referência – UFIR~~.
 
-MULTA de 0,1% (um décimo por cento) do valor das operações e prestações, relativas a entradas e saídas, ocorridas no período de apuração correspondente ao documento não entregue, não inferior a R$ 1.000,00 (um mil reais).
+~~MULTA de 0,1% (um décimo por cento) do valor das operações e prestações, relativas a entradas e saídas, ocorridas no período de apuração correspondente ao documento não entregue, não inferior a R$ 1.000,00 (um mil reais). ~~
+
+MULTA de 0,1% (um décimo por cento) do valor das operações e prestações relativas a entradas e saídas ocorridas no período de apuração correspondente ao documento não entregue, não inferior a 1.000 (mil) UFESCs. (Redação dada pelo Art. 57 da Lei 20.139, de 2026)
 
 Parágrafo único. Aplica-se a este artigo o disposto nos §§ 1~~º~~ e 2~~º~~ do art. 78. (NR) (Redação incluída pela Lei 14.967, de 2009)
 
@@ -2044,7 +2176,9 @@ Das Infrações relativas a Livros e Documentos Fiscais
 
 Art. 81. Imprimir ou encomendar a impressão de documentos fiscais fraudulentamente ou sem a devida autorização:
 
-MULTA de 10 (dez) Unidades Fiscais de Referência – UFIR por documento fiscal, não inferior a 200 (duzentas) Unidades Fiscais de Referência – UFIR.
+~~MULTA de 10 (dez) Unidades Fiscais de Referência – UFIR por documento fiscal, não inferior a 200 (duzentas) Unidades Fiscais de Referência – UFIR.~~
+
+MULTA de 10 (dez) UFESCs por documento fiscal, não inferior a 212 (duzentas e doze) UFESCs.(Redação dada pelo Art. 58 da Lei 20.139, de 2026)
 
 *MULTA de R$ 10 (dez reais) por documento fiscal, não inferior a R$ 212,00 (duzentos e doze reais) (Ver art. 2º da Lei 13.194, de 2004 - converte o valor para real)
 
@@ -2056,13 +2190,17 @@ II – de outro contribuinte, de contribuinte inexistente ou cuja inscrição te
 
 Art. 81-A Deixar de solicitar a inutilização de numeração em série de documento fiscal eletrônico:
 
-MULTA de R$ 1.000,00 (um mil reais).
+~~MULTA de R$ 1.000,00 (um mil reais). ~~
+
+MULTA de 1.000 (mil) UFESCs.(Redação dada pelo Art. 59 da Lei 20.139, de 2026)
 
 Parágrafo único. Incorre também na multa prevista neste artigo, aquele que deixar de manter registros atualizados referentes à emissão de documento fiscal eletrônico em contingência e utilização dos formulários de segurança. (NR) (Redação incluída pela Lei 14.967, de 2009)
 
 Art. 81-B Deixar de remeter ou disponibilizar ao destinatário o arquivo de documento fiscal eletrônico:
 
-MULTA de R$ 1.000,00 (um mil reais).
+~~MULTA de R$ 1.000,00 (um mil reais). ~~
+
+MULTA de 1.000 (mil) UFESCs.(Redação dada pelo Art. 60 da Lei 20.139, de 2026)
 
 Parágrafo único. Incorre também na multa prevista neste artigo, o destinatário que:
 
@@ -2074,41 +2212,55 @@ III – deixar de comunicar ao Fisco o recebimento de documento fiscal eletrôni
 
 Art. 81-C Vender, adquirir ou utilizar formulário de segurança sem autorização da administração tributária:
 
-MULTA de R$ 10,00 (dez reais) por formulário, não inferior a R$ 250,00 (duzentos e cinquenta reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 10,00 (dez reais) por formulário, não inferior a R$ 250,00 (duzentos e cinquenta reais). (NR)~~ (Redação incluída pela Lei 14.967, de 2009)
+
+MULTA de 10 (dez) UFESCs por formulário, não inferior a 250 (duzentas e cinquenta) UFESCs.(Redação dada pelo Art. 61 da Lei 20.139, de 2026)
 
 Art. 82. Promover a saída de mercadoria, a consumidor final, sem emissão de cupom ou documento fiscal, constatada por qualquer meio:
 
-MULTA de 500 (quinhentas) Unidades Fiscais de Referência – UFIR.
+~~MULTA de 500 (quinhentas) Unidades Fiscais de Referência – UFIR. ~~
 
-*MULTA de R$ 532,00 (quinhentos e trinta e dois reais). (Ver art. 2º da Lei 13.194, de 2004 - converte o valor para real)
+~~*MULTA de R$ 532,00 (quinhentos e trinta e dois reais).~~ (Ver art. 2º da Lei 13.194, de 2004 - converte o valor para real)
+
+MULTA de 532 (quinhentas e trinta e duas) UFESCs.(Redação dada pelo Art. 62 da Lei 20.139, de 2026)
 
 Art. 83. Atrasar a escrituração dos livros fiscais, utilizá-los sem prévia autenticação, ou escriturá-los sem observar os requisitos da legislação do imposto:
 
-MULTA de 200 (duzentas) Unidades Fiscais de Referência – UFIR por livro.
+~~MULTA de 200 (duzentas) Unidades Fiscais de Referência – UFIR por livro.~~
 
-*MULTA de R$ 212,00 (duzentos e doze reais) por livro (Ver art. 2º da Lei 13.194, de 2004 - converte o valor para real)
+~~*MULTA de R$ 212,00 (duzentos e doze reais) por livro~~ (Ver art. 2º da Lei 13.194, de 2004 - converte o valor para real)
+
+MULTA de 212 (duzentas e doze) UFESCs por livro.(Redação dada pelo Art. 63 da Lei 20.139, de 2026)
 
 Art. 83-A Deixar de escriturar os livros fiscais relativos à escrituração fiscal digital:
 
-MULTA de 0,1% (um décimo por cento) da soma do valor contábil das saídas com o valor contábil das entradas, não podendo ser inferior a R$ 500,00 (quinhentos reais), nem superior a R$ 10.000,00 (dez mil reais), por período de apuração.
+~~MULTA de 0,1% (um décimo por cento) da soma do valor contábil das saídas com o valor contábil das entradas, não podendo ser inferior a R$ 500,00 (quinhentos reais), nem superior a R$ 10.000,00 (dez mil reais), por período de apuração. ~~
+
+MULTA de 0,1% (um décimo por cento) da soma do valor contábil das saídas com o valor contábil das entradas, não podendo ser inferior a 500 (quinhentas) UFESCs nem superior a 10.000 (dez mil) UFESCs, por período de apuração.(Redação dada pelo Art. 64 da Lei 20.139, de 2026)
 
 Parágrafo único. Aplica-se a este artigo o disposto nos §§ 1~~º~~ e 2~~º~~ do art. 78. (NR) (Redação incluída pela Lei 14.967, de 2009)
 
 Art. 83-B Escriturar livros fiscais relativos à escrituração fiscal digital com omissões ou incorreções que dificultem ou impeçam a identificação dos dados neles consignados:
 
-MULTA de 1% (um por cento) da soma do valor contábil das entradas ou das saídas, relativamente aos registros fiscais dos livros de entrada ou saída, respectivamente, registrados sem observar os requisitos previstos na legislação, não podendo ser inferior a R$ 250,00 (duzentos e cinquenta reais), limitada a R$ 10.000,00 (dez mil reais), por período de apuração.
+~~MULTA de 1% (um por cento) da soma do valor contábil das entradas ou das saídas, relativamente aos registros fiscais dos livros de entrada ou saída, respectivamente, registrados sem observar os requisitos previstos na legislação, não podendo ser inferior a R$ 250,00 (duzentos e cinquenta reais), limitada a R$ 10.000,00 (dez mil reais), por período de apuração. ~~
+
+MULTA de 1% (um por cento) da soma do valor contábil das entradas ou das saídas, relativamente aos registros fiscais dos livros de entrada ou saída, respectivamente, registrados sem observar os requisitos previstos na legislação, não podendo ser inferior a 250 (duzentas e cinquenta) UFESCs, limitada a 10.000 (dez mil) UFESCs, por período de apuração. (Redação dada pelo Art. 65 da Lei 20.139, de 2026)
 
 Parágrafo único. Aplica-se a este artigo o disposto nos §§ 1~~º~~ e 2~~º~~ do art. 78. (NR) (Redação incluída pela Lei 14.967, de 2009)
 
 Art. 83-C Extraviar, perder, inutilizar ou manter fora do estabelecimento, em local não autorizado, arquivo digital relativo à escrituração fiscal digital:
 
-MULTA de 0,05% (cinco centésimos por cento) da soma dos valores contábeis das entradas e das saídas, não podendo ser inferior a R$ 500,00 (quinhentos reais), nem superior a R$ 10.000,00 (dez mil reais), por arquivo digital.
+~~MULTA de 0,05% (cinco centésimos por cento) da soma dos valores contábeis das entradas e das saídas, não podendo ser inferior a R$ 500,00 (quinhentos reais), nem superior a R$ 10.000,00 (dez mil reais), por arquivo digital. ~~
+
+MULTA de 0,05% (cinco centésimos por cento) da soma dos valores contábeis das entradas e das saídas, não podendo ser inferior a 500 (quinhentas) UFESCs nem superior a 10.000 (dez mil) UFESCs, por arquivo digital.(Redação dada pelo Art. 66 da Lei 20.139, de 2026)
 
 Parágrafo único. Aplica-se a este artigo o disposto nos §§ 1~~º~~ e 2~~º~~ do art. 78. (NR) (Redação incluída pela Lei 14.967, de 2009)
 
 Art. 83-D Deixar de enviar ou exibir ao Fisco arquivo digital referente à escrituração digital:
 
-MULTA de 0,05% (cinco centésimos) por cento da soma dos valores contábeis das entradas e das saídas, não podendo ser inferior a R$ 500,00 (quinhentos reais), nem superior a R$ 10.000,00 (dez mil reais), por arquivo digital.
+~~MULTA de 0,05% (cinco centésimos) por cento da soma dos valores contábeis das entradas e das saídas, não podendo ser inferior a R$ 500,00 (quinhentos reais), nem superior a R$ 10.000,00 (dez mil reais), por arquivo digital. ~~
+
+MULTA de 0,05% (cinco centésimos por cento) da soma dos valores contábeis das entradas e das saídas, não podendo ser inferior a 500 (quinhentas) UFESCs nem superior a 10.000 (dez mil) UFESCs, por arquivo digital.(Redação dada pelo Art. 67 da Lei 20.139, de 2026)
 
 Parágrafo único. Aplica-se a este artigo o disposto nos §§ 1~~º~~ e 2~~º~~ do art. 78. (NR) (Redação incluída pela Lei 14.967, de 2009)
 
@@ -2120,19 +2272,25 @@ Das Infrações relativas ao Cadastro e à Entrega de Informações de Natureza 
 
 Art. 85. Iniciar a atividade de estabelecimento sem a prévia inscrição no cadastro de contribuintes do imposto:
 
-MULTA de 30% (trinta por cento) do valor das mercadorias em estoque, não inferior a 500 (quinhentas) Unidades Fiscais de Referência – UFIR.
+~~MULTA de 30% (trinta por cento) do valor das mercadorias em estoque, não inferior a 500 (quinhentas) Unidades Fiscais de Referência – UFIR.~~
 
-*MULTA de 30% (trinta por cento) do valor das mercadorias em estoque, não inferior a R$ 532,00 (quinhentos e trinta e dois reais) (Ver art. 2º da Lei 13.194, de 2004 - converte o valor para real)
+~~*MULTA de 30% (trinta por cento) do valor das mercadorias em estoque, não inferior a R$ 532,00 (quinhentos e trinta e dois reais)~~ (Ver art. 2º da Lei 13.194, de 2004 - converte o valor para real)
+
+MULTA de 30% (trinta por cento) do valor das mercadorias em estoque, não inferior a 532 (quinhentas e trinta e duas) UFESCs.(Redação dada pelo Art. 68 da Lei 20.139, de 2026)
 
 Art. 86. Não efetuar a entrega das informações de natureza cadastral ou de natureza econômica ou fiscal previstas na legislação tributária ou prestá-las de forma inexata:
 
-MULTA de 200 (duzentas) Unidades Fiscais de Referência – UFIR por documento.
+~~MULTA de 200 (duzentas) Unidades Fiscais de Referência – UFIR por documento. ~~
 
-*MULTA de R$ 212,00 (duzentos e doze reais) por documento (Ver art. 2º da Lei 13.194, de 2004 - converte o valor para real)(Ver art. 1º da Lei 13.742, de 2006) (Ver art. 41 da Lei 17.427, de 2017).
+~~*MULTA de R$ 212,00 (duzentos e doze reais) por documento~~ (Ver art. 2º da Lei 13.194, de 2004 - converte o valor para real)(Ver art. 1º da Lei 13.742, de 2006) (Ver art. 41 da Lei 17.427, de 2017).
+
+MULTA de 212 (duzentas e doze) UFESCs por documento.(Redação dada pelo Art. 69 da Lei 20.139, de 2026)
 
 Art. 87. Deixar de apresentar os livros, documentos ou informações requisitadas pelas autoridades fazendárias:
 
-MULTA de 200 (duzentas) Unidades Fiscais de Referência – UFIR.
+~~MULTA de 200 (duzentas) Unidades Fiscais de Referência – UFIR. ~~
+
+MULTA de 212 (duzentas e doze) UFESCs.(Redação dada pelo Art. 70 da Lei 20.139, de 2026)
 
 *MULTA de R$ 212,00 (duzentos e doze reais) (Ver art. 2º da Lei 13.194, de 2004 - converte o valor para real)
 
@@ -2166,11 +2324,15 @@ MULTA de 5% (cinco por cento) do valor da mercadoria irregular. (NR) (Redação 
 
 Art. 88-C Deixar de comunicar ao Fisco o extravio de selo fiscal:
 
-MULTA de R$ 2.000,00 (dois mil reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 2.000,00 (dois mil reais). (NR)~~ (Redação incluída pela Lei 14.967, de 2009)
+
+MULTA de 2.000 (duas mil) UFESCs.(Redação dada pelo Art. 71 da Lei 20.139, de 2026)
 
 Art. 88-D Reutilizar selo fiscal exigido pela legislação tributária:
 
-MULTA de R$ 5,00 (cinco reais) por selo, não inferior a R$ 250,00 (duzentos e cinquenta reais), limitada a R$ 10.000,00 (dez mil reais). (NR) (Redação incluída pela Lei 14.967, de 2009)
+~~MULTA de R$ 5,00 (cinco reais) por selo, não inferior a R$ 250,00 (duzentos e cinquenta reais), limitada a R$ 10.000,00 (dez mil reais). (NR) ~~(Redação incluída pela Lei 14.967, de 2009)
+
+MULTA de 5 (cinco) UFESCs por selo, não inferior a 250 (duzentas e cinquenta) UFESCs, limitada a 10.000 (dez mil) UFESCs.(Redação dada pelo Art. 72 da Lei 20.139, de 2026)
 
 Art. 88-E A imposição das penalidades de que trata esta Seção não elide a exigência do imposto e da multa cabíveis. (NR) (Redação incluída pela Lei 14.967, de 2009)
 
@@ -2180,13 +2342,17 @@ Outras Infrações
 
 Art. 89. Embaraçar, dificultar, retardar ou impedir, por qualquer meio, a ação fiscalizadora:
 
-MULTA de 200 (duzentas) Unidades Fiscais de Referência – UFIR.
+~~MULTA de 200 (duzentas) Unidades Fiscais de Referência – UFIR.~~
 
-*MULTA de R$ 212,00 (duzentos e doze reais) (Ver art. 2º da Lei 13.194, de 2004 - converte o valor para real)
+MULTA de 212 (duzentas e doze) UFESCs.(Redação dada pelo Art. 73 da Lei 20.139, de 2026)
+
+~~*MULTA de R$ 212,00 (duzentos e doze reais)~~ (Ver art. 2º da Lei 13.194, de 2004 - converte o valor para real)
 
 ~~Parágrafo único. A imposição da penalidade de que trata este artigo não elide a exigência do imposto e da multa cabíveis. ~~
 
-§ 1~~º~~ A multa prevista neste artigo será reajustada para R$ 500,00 (quinhentos reais), no caso de não atendimento à sinalização de parada obrigatória nos postos de fiscalização, fixos ou móveis, de quaisquer veículos que estejam transportando bens, mercadorias ou passageiros. (AC)
+~~§ 1º A multa prevista neste artigo será reajustada para R$ 500,00 (quinhentos reais), no caso de não atendimento à sinalização de parada obrigatória nos postos de fiscalização, fixos ou móveis, de quaisquer veículos que estejam transportando bens, mercadorias ou passageiros. (AC) ~~
+
+§ 1º A multa de que trata este artigo será reajustada para 500 (quinhentas) UFESCs, no caso de não atendimento à sinalização de parada obrigatória nos postos de fiscalização, fixos ou móveis, de quaisquer veículos que estejam transportando bens, mercadorias ou passageiros.(Redação dada pelo Art. 73 da Lei 20.139, de 2026)
 
 § 2~~º~~ A imposição da penalidade de que trata este artigo não elide a exigência do imposto e da multa cabíveis.(Redação dada pela Lei 13.237, de 2004)
 
@@ -2196,19 +2362,25 @@ Art. 90. Descumprir qualquer obrigação acessória prevista na legislação tri
 
 ~~Parágrafo único. Aplica-se a este artigo o disposto no parágrafo único do art. 89.~~
 
-MULTA de R$ 250,00 (duzentos e cinquenta reais). (Redação dada pela Lei 14.967, de 2009)
+~~MULTA de R$ 250,00 (duzentos e cinquenta reais). ~~ (Redação dada pela Lei 14.967, de 2009)
+
+MULTA de 250 (duzentas e cinquenta) UFESCs.(Redação dada pelo Art. 74 da Lei 20.139, de 2026)
 
 ~~Art. 90-A As administradoras de cartões de crédito, débito e similares que não entregarem as informações sobre as operações realizadas por estabelecimentos de contribuintes cujos pagamentos sejam realizados por meio de seus sistemas de crédito, débito ou similar: ~~
 
 Art. 90-A. Deixar a instituição de pagamento de informar à Secretaria de Estado da Fazenda as operações e prestações realizadas por pessoas físicas ou jurídicas cujos recebimentos sejam realizados por meio de cartões de débito, crédito e de loja (privatelabel) e por demais instrumentos de pagamento eletrônico: (Redação dada pela Lei 17.761, de 2019)
 
-MULTA de 0,5% (cinco décimos por cento) do valor das operações ou prestações não informadas ou informadas em desacordo com a legislação, não inferior a R$ 1.000,00 (um mil reais), por período de apuração e por contribuinte cujas informações não foram entregues ou informadas em desacordo. (NR) (Redação incluída pela Lei 13.634, de 2005)
+~~MULTA de 0,5% (cinco décimos por cento) do valor das operações ou prestações não informadas ou informadas em desacordo com a legislação, não inferior a R$ 1.000,00 (um mil reais), por período de apuração e por contribuinte cujas informações não foram entregues ou informadas em desacordo. (NR)~~ (Redação incluída pela Lei 13.634, de 2005)
+
+MULTA de 0,5% (cinco décimos por cento) do valor das operações ou prestações não informadas ou informadas em desacordo com a legislação, não inferior a 1.000 (mil) UFESCs, por período de apuração e por contribuinte cujas informações não foram entregues ou foram informadas em desacordo.(Redação dada pelo Art. 75 da Lei 20.139, de 2026)
 
 ~~Art. 90-B Inocorrendo o atendimento previsto no art. 46-A, o contribuinte que deixar de entregar as informações sobre as operações ou prestações realizadas pelo estabelecimento, referentes aos recebimentos que tenham ocorrido por meio de seus sistemas de crédito, débito ou similares, no prazo estabelecido em intimação formal:~~
 
 Art. 90-B. Deixar o beneficiário de pagamento, nos casos em que a instituição de pagamento não cumprir o disposto no caput do art. 46-A desta Lei, de entregar à Secretaria de Estado da Fazenda a Declaração de Informações de Meios de Pagamento nos termos do § 3º do referido artigo: (Redação dada pela Lei 17.761, de 2019)
 
-MULTA de 0,5% (cinco décimos por cento) do valor das operações ou prestações não informadas ou informadas em desacordo com a legislação, não inferior a R$ 1.000,00 (um mil reais), por período de apuração cujas informações não foram entregues ou informadas em desacordo. (NR) (Redação incluída pela Lei 13.634, de 2005)
+~~MULTA de 0,5% (cinco décimos por cento) do valor das operações ou prestações não informadas ou informadas em desacordo com a legislação, não inferior a R$ 1.000,00 (um mil reais), por período de apuração cujas informações não foram entregues ou informadas em desacordo. (NR) ~~(Redação incluída pela Lei 13.634, de 2005)
+
+MULTA de 0,5% (cinco décimos por cento) do valor das operações ou prestações não informadas ou informadas em desacordo com a legislação, não inferior a 1.000 (mil) UFESCs, por período de apuração cujas informações não foram entregues ou foram informadas em desacordo.(Redação dada pelo Art. 76 da Lei 20.139, de 2026)
 
 Art. 90-C Ficam remitidos os créditos tributários, constituídos com base no inciso II do § 1~~º~~ do art. 73 desta Lei, decorrentes da não implantação de sistema de transferência de fundos nos termos da legislação aplicável.
 
@@ -2216,13 +2388,15 @@ Art. 90-C Ficam remitidos os créditos tributários, constituídos com base no i
 
 § 2~~º~~ O disposto neste artigo não autoriza a restituição ou compensação das importâncias já pagas. (NR) (Redação incluída pela Lei 13.634, de 2005)
 
-Art. 90-D. Deixar o intermediador de serviços e de negócios de informar à Secretaria de Estado da Fazenda as operações e prestações relacionadas no caput do art. 46-D:
+~~Art. 90-D. Deixar o intermediador de serviços e de negócios de informar à Secretaria de Estado da Fazenda as operações e prestações relacionadas no caput do art. 46-D:~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-MULTA de 0,5% (cinco décimos por cento) do valor das operações ou prestações não informadas ou informadas em desacordo com a legislação, não inferior a R$ 1.000,00 (mil reais), por período de apuração e por contribuinte cujas informações não foram entregues ou foram entregues em desacordo. (NR) (Redação incluída pela Lei 18.165, de 2021).
+~~MULTA de 0,5% (cinco décimos por cento) do valor das operações ou prestações não informadas ou informadas em desacordo com a legislação, não inferior a R$ 1.000,00 (mil reais), por período de apuração e por contribuinte cujas informações não foram entregues ou foram entregues em desacordo. (NR) ~~(Redação incluída pela Lei 18.165, de 2021). (Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
 Art. 90-E. Deixar o estabelecimento ou o usuário, nos casos em que o intermediador de serviços e negócios não cumprir o disposto no caput do art. 46-D, de entregar à Secretaria de Estado da Fazenda a Declaração de Informações de Meios de Pagamento, nos termos do seu § 1º:
 
-MULTA de 0,5% (cinco décimos por cento) do valor das operações ou prestações não informadas ou informadas em desacordo com a legislação, não inferior a R$ 1.000,00 (mil reais), por período de apuração cujas informações não foram entregues ou foram entregues em desacordo. (NR) (Redação incluída pela Lei 18.165, de 2021).
+~~MULTA de 0,5% (cinco décimos por cento) do valor das operações ou prestações não informadas ou informadas em desacordo com a legislação, não inferior a R$ 1.000,00 (mil reais), por período de apuração cujas informações não foram entregues ou foram entregues em desacordo. (NR)~~ (Redação incluída pela Lei 18.165, de 2021).
+
+MULTA de 0,5% (cinco décimos por cento) do valor das operações ou prestações não informadas ou informadas em desacordo com a legislação, não inferior a 1.000 (mil) UFESCs, por período de apuração cujas informações não foram entregues ou foram entregues em desacordo.(Redação dada pelo Art. 77 da Lei 20.139, de 2026)
 
 SEÇÃO IX
 
@@ -2230,9 +2404,57 @@ Disposições Gerais
 
 Art. 91. Constitui infração toda ação ou omissão que importe descumprimento de obrigação tributária, principal ou acessória, prevista na legislação.
 
-Art. 92. Para caracterização das infrações previstas neste Capítulo é irrelevante a intenção do agente ou o efeito econômico ou tributário do ato ou omissão.
+~~Art. 92. Para caracterização das infrações previstas neste Capítulo é irrelevante a intenção do agente ou o efeito econômico ou tributário do ato ou omissão. ~~
 
-Art. 93. Considera-se fraude, para os fins deste Capítulo, toda ação ou omissão tendente a impedir ou retardar, total ou parcialmente, o fato gerador da obrigação tributária principal, ou a excluir ou modificar qualquer de suas características essenciais, de modo a reduzir o montante do imposto ou a evitar ou postergar o seu pagamento.
+Art. 92. Para caracterização das infrações de que trata este Capítulo, é irrelevante a intenção do agente ou o efeito econômico ou tributário do ato ou da omissão, ressalvado o disposto nos arts. 92-A e 93-A desta Lei.
+
+Parágrafo único. A aplicação de penalidade será acompanhada de demonstração da conduta infratora de forma individualizada por sujeito passivo. (Redação do Art. 92 dada pelo Art. 78 da Lei 20.139, de 2026)
+
+Art. 92-A. As multas de que trata este Capítulo serão majoradas, quando comprovada a prática dolosa de sonegação, fraude ou conluio pelo sujeito passivo, mediante demonstração fundamentada e individualizada dos elementos que caracterizam a conduta, nos seguintes termos:
+
+I – de 75% (setenta e cinco por cento) para 100% (cem por cento) do valor do imposto lançado ou do crédito indevidamente apropriado; ou
+
+II – de 20% (vinte por cento) para 30% (trinta por cento) do valor da operação ou prestação.
+
+§ 1º A aplicação das multas de que trata este Capítulo em percentual equivalente a 100% (cem por cento) do valor do imposto lançado ou do crédito indevidamente apropriado ou a 30% (trinta por cento) do valor da operação ou prestação fica condicionada à comprovação de que trata o caput deste artigo.
+
+§ 2º Não comprovada a prática dolosa nos termos do caput deste artigo, as multas de que trata este Capítulo em percentual equivalente a 100% (cem por cento) ou a 30% (trinta por cento) serão aplicadas, respectivamente, em 75% (setenta e cinco por cento) ou em 20% (vinte por cento).(Redação do Art. 92-A incluída pelo Art. 79 da Lei 20.139, de 2026)
+
+~~Art. 93. Considera-se fraude, para os fins deste Capítulo, toda ação ou omissão tendente a impedir ou retardar, total ou parcialmente, o fato gerador da obrigação tributária principal, ou a excluir ou modificar qualquer de suas características essenciais, de modo a reduzir o montante do imposto ou a evitar ou postergar o seu pagamento. ~~
+
+Art. 93. Considera-se fraude, para os fins deste Capítulo, toda ação ou omissão dolosa tendente a impedir ou retardar, total ou parcialmente, o fato gerador da obrigação tributária principal ou a excluir ou modificar qualquer de suas características essenciais, de modo a reduzir o montante do imposto ou a evitar ou postergar o seu pagamento.
+
+§ 1º Considera-se sonegação toda ação ou omissão dolosa tendente a impedir ou retardar, total ou parcialmente, o conhecimento por parte da autoridade fazendária:
+
+I – da ocorrência do fato gerador da obrigação tributária principal, sua natureza ou suas circunstâncias materiais; ou
+
+II – das condições pessoais do sujeito passivo suscetíveis de afetar a obrigação tributária principal ou o crédito tributário correspondente.
+
+§ 2º Considera-se conluio o ajuste doloso entre 2 (duas) ou mais pessoas naturais ou jurídicas visando a qualquer dos efeitos de que tratam o caput e o § 1º deste artigo. (Redação do Art. 93 dada pelo Art. 80 da Lei 20.139, de 2026)
+
+Art. 93-A. Para fins do disposto no art. 92-A desta Lei, presumem-se dolosas as seguintes condutas, caracterizando, conforme o caso, fraude, sonegação ou conluio, salvo prova em contrário:
+
+I – emitir ou utilizar documento fiscal falso, contendo informações que não correspondam à efetiva natureza, ao valor ou aos participantes da operação ou prestação;
+
+II – omitir operações ou prestações tributáveis, mediante a utilização de mecanismos que impeçam ou dificultem seu registro nos documentos fiscais ou na escrituração fiscal;
+
+III – adulterar, falsificar ou manipular livros, documentos, registros ou arquivos fiscais, resultando na redução ou supressão do imposto devido;
+
+IV – utilizar documentos fiscais relativos a operações ou prestações inexistentes ou simuladas para apropriação indevida de créditos;
+
+V – simular operações ou prestações, inclusive mediante interposição fictícia de pessoas naturais ou jurídicas, resultando na ocultação da identidade do verdadeiro sujeito passivo ou beneficiário da operação ou prestação ou na redução indevida da carga tributária;
+
+VI – utilizar programas, sistemas ou dispositivos eletrônicos adulterados ou manipulados que permitam omitir operações ou prestações tributáveis ou alterar informações de interesse da fiscalização;
+
+VII – atuar de forma concertada com 1 (uma) ou mais pessoas, mediante práticas que resultem em fraude à fiscalização tributária ou na supressão ou redução indevida do imposto devido;
+
+VIII – reiterar conduta infracional anteriormente praticada com dolo; e
+
+IX – prestar informações divergentes às Administrações Tributárias da União, dos Estados, do Distrito Federal ou dos Municípios acerca das mesmas operações ou prestações.
+
+§ 1º As presunções de que trata este artigo não afastam a caracterização de outras condutas dolosas de fraude, sonegação ou conluio, para fins do disposto no art. 92-A desta Lei, desde que devidamente comprovadas e individualizadas pela autoridade fiscal, com descrição dos fatos, indicação dos elementos de prova e fundamentação por ocasião do lançamento.
+
+§ 2º Para fins do disposto no § 1º deste artigo, na demonstração do elemento subjetivo serão consideradas, entre outros aspectos, a frequência, a voluntariedade, a complexidade e as consequências da conduta, bem como as características do sujeito passivo.(Redação do Art. 93-A incluída pelo Art. 81 da Lei 20.139, de 2026)
 
 Art. 94. Considera-se inidôneo, para os efeitos desta Lei, fazendo prova apenas em favor do fisco, o documento fiscal que contenha vícios que o tornem impróprio para documentar a operação ou prestação a que se refere.
 
@@ -2258,7 +2480,13 @@ II – do deferimento do pedido de parcelamento;
 
 III – do ciente da notificação, caso não ocorra nenhuma das hipóteses anteriores.
 
-§ 2º O disposto neste artigo não se aplica às multas proporcionais previstas neste capítulo.
+~~§ 2º O disposto neste artigo não se aplica às multas proporcionais previstas neste capítulo. ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
+
+§ 3º A majoração de que trata o caput deste artigo não poderá resultar em multa superior a: (Redação incluída pelo Art. 82 da Lei 20.139, de 2026)
+
+I – 150% (cento e cinquenta por cento) do valor do imposto lançado ou do crédito indevido; ou (Redação incluída pelo Art. 82 da Lei 20.139, de 2026)
+
+II – 30% (trinta por cento) do valor da operação ou prestação, quando não houver imposto ou crédito a ela vinculado. (Redação incluída pelo Art. 82 da Lei 20.139, de 2026)
 
 CAPÍTULO XI
 
@@ -3757,6 +3985,8 @@ Das OperaÇÕes com Mercadorias
 ~~Art. 2º Fica reduzida a base de cálculo do ICMS em 41,667% (quarenta e um inteiros e seiscentos e sessenta e sete milésimos por cento) nas operações internas das seguintes mercadorias da cesta básica, previsto no Convênio ICMS 128/94, de 20 de outubro de 1994, do CONFAZ, até 31 de dezembro de 2023: (Redação do caput dada pela Lei 18.368, de 2022)~~
 
 Art. 2º Fica reduzida a base de cálculo do ICMS em 41,667% (quarenta e um inteiros e seiscentos e sessenta e sete milésimos por cento) nas operações internas das seguintes mercadorias da cesta básica, previsto no Convênio ICMS 128/94, de 20 de outubro de 1994, do CONFAZ, até 31 de dezembro de 2026: (Redação do caput dada pela Lei 18.802, de 2023)
+
+Art. 2º Fica reduzida a base de cálculo do ICMS em 41,667% (quarenta e um inteiros e seiscentos e sessenta e sete milésimos por cento) nas operações internas das seguintes mercadorias da cesta básica, previsto no Convênio ICMS 128/94, de 20 de outubro de 1994, do CONFAZ, até 31 de dezembro de 2031: (Redação dada pelo Art 1º da Lei 20.138, de 2026) (Produzindo efeitos a contar de 1º da janeiro de 2027)
 
 ~~I – farinha de trigo, de milho, de mandioca e de arroz~~;
 

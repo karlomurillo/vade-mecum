@@ -16,7 +16,7 @@ Natureza: PL 143/81
 
 DO. 11.858 de 30/11/81
 
-Alterada pelas Leis: 6.294/83; 6.594/85; 6.760/86; 7.541/88; 7.547/89; 8.249/91; 8.309/91; 1.176/94; 9.941/95; 10.065/96; 10.297/96; 10.369/97; 10.789/98; 12.141/02; 12.646/03; 12.855/03; 13.441/05; 13.568/05; 14.264/07; 14.461/08; 14.967/09; 15.242/10; 15.510/11; 15.856/12 Restabelecido art. 78 pela Lei 9.941/95; 17.427/17; 18.045/20; 18.721/2023;
+Alterada pelas Leis: 6.294/83; 6.594/85; 6.760/86; 7.541/88; 7.547/89; 8.249/91; 8.309/91; 1.176/94; 9.941/95; 10.065/96; 10.297/96; 10.369/97; 10.789/98; 12.141/02; 12.646/03; 12.855/03; 13.441/05; 13.568/05; 14.264/07; 14.461/08; 14.967/09; 15.242/10; 15.510/11; 15.856/12 Restabelecido art. 78 pela Lei 9.941/95; 17.427/17; 18.045/20; 18.721/2023; 20.139/2026;
 
 Ver Leis: 6.569/85; 7.543/88; 8.665/92; 11.481/00; 13.136/04; 14.264/07; 15.510/11; 17.221/17; 18.165/21
 
@@ -477,7 +477,9 @@ Art. 63. O prazo para pagamento da Notificação Fiscal é de 30 (trinta) dias, 
 
 ~~Art. 64. O descumprimento das obrigações acessórias descritas na legislação tributária, capituladas nesta Lei, será punido com equivalente a 15 (quinze) UFR’s.~~
 
-Art. 64. O descumprimento de obrigações acessórias descritas na legislação tributária e para as quais não houver previsão de multa específica será punido com multa de R$ 150,00 (cento e cinquenta reais), por ação fiscal. (Redação dada pela LEI 15.510, de 2011)
+~~Art. 64. O descumprimento de obrigações acessórias descritas na legislação tributária e para as quais não houver previsão de multa específica será punido com multa de R$ 150,00 (cento e cinquenta reais), por ação fiscal.~~ (Redação dada pela LEI 15.510, de 2011)
+
+Art. 64. O descumprimento de obrigações acessórias descritas na legislação tributária e para as quais não houver previsão de multa específica será punido com multa de 150 (cento e cinquenta) Unidades Fiscais de Santa Catarina (UFESCs), por ação fiscal. (Redação dada pelo Art. 19 da Lei 20.139 de 2026)
 
 Art. 65. Quando a ação ou emissão configurar infração de mais de um dispositivo desta Lei, será imposta ao infrator a multa mais grave, salvo nos casos de acumulação, expressamente previstos.
 
@@ -547,27 +549,29 @@ DA REDUÇÃO DAS MULTAS
 
 Art. 68. As multas previstas nesta Lei, exigidas por notificação fiscal, serão reduzidas em cinqüenta por cento, quando pagas no prazo de trinta dias contados da data da ciência do sujeito passivo.(Redação dada pela LEI 12.141, de 2002)
 
-§ 1~~º~~ No caso de parcelamento de crédito tributário constituído de ofício e que for requerido no prazo referido no art. 63, a multa exigida por notificação fiscal será reduzida, proporcionalmente aos valores recolhidos:
+~~§ 1º No caso de parcelamento de crédito tributário constituído de ofício e que for requerido no prazo referido no art. 63, a multa exigida por notificação fiscal será reduzida, proporcionalmente aos valores recolhidos: ~~ (Redação revogada pelo Art. 85 da Lei 20.139 de 2026)
 
 I – em 50% (cinqüenta por cento), no caso de recolhimento no mesmo prazo;
 
 II – em 45% (quarenta e cinco por cento), no caso de recolhimento até a data de vencimento da segunda parcela;
 
-III – em 40% (quarenta por cento), no caso de recolhimento até a data de vencimento da terceira parcela;
+~~III – em 40% (quarenta por cento), no caso de recolhimento até a data de vencimento da terceira parcela; ~~
 
-IV – em 35% (trinta e cinco por cento), no caso de recolhimento até a data de vencimento da quarta parcela;
+III – em 40% (quarenta por cento), no caso de recolhimento até a data de vencimento das demais parcelas; (Redação dada pelo Art. 20 da Lei 20.139 de 2026)
 
-V – em 30% (trinta por cento), no caso de recolhimento até a data de vencimento da quinta parcela;
+~~IV – em 35% (trinta e cinco por cento), no caso de recolhimento até a data de vencimento da quarta parcela; ~~(Redação revogada pelo Art. 85 da Lei 20.139 de 2026)
 
-VI – em 25% (vinte e cinco por cento), no caso de recolhimento até a data de vencimento da sexta parcela;
+~~V – em 30% (trinta por cento), no caso de recolhimento até a data de vencimento da quinta parcela; ~~(Redação revogada pelo Art. 85 da Lei 20.139 de 2026)
 
-VII – em 20% (vinte por cento), no caso de recolhimento até a data de vencimento da sétima parcela;
+~~VI – em 25% (vinte e cinco por cento), no caso de recolhimento até a data de vencimento da sexta parcela; ~~(Redação revogada pelo Art. 85 da Lei 20.139 de 2026)
 
-VIII – em 15% (quinze por cento), no caso de recolhimento até a data de vencimento da oitava parcela;
+~~VII – em 20% (vinte por cento), no caso de recolhimento até a data de vencimento da sétima parcela; ~~(Redação revogada pelo Art. 85 da Lei 20.139 de 2026)
 
-IX – em 10% (dez por cento), no caso de recolhimento até a data de vencimento da nona parcela;
+~~VIII – em 15% (quinze por cento), no caso de recolhimento até a data de vencimento da oitava parcela; ~~(Redação revogada pelo Art. 85 da Lei 20.139 de 2026)
 
-X – em 5% (cinco por cento), no caso de recolhimento até a data de vencimento da décima parcela em diante.
+~~IX – em 10% (dez por cento), no caso de recolhimento até a data de vencimento da nona parcela; ~~(Redação revogada pelo Art. 85 da Lei 20.139 de 2026)
+
+~~X – em 5% (cinco por cento), no caso de recolhimento até a data de vencimento da décima parcela em diante. ~~ (Redação revogada pelo Art. 85 da Lei 20.139 de 2026)
 
 § 2º A aplicação da redução da multa prevista para cada parcela fica condicionada à quitação das anteriores.
 
@@ -577,9 +581,11 @@ I – regularização de parcelas vencidas;
 
 II – antecipação de parcelas vincendas.
 
-§ 4~~º~~ O contribuinte poderá, após o prazo de vencimento da nona parcela, antecipar o recolhimento de 5 (cinco) ou mais parcelas vincendas, com redução de 10% (dez por cento) da multa relativa às parcelas que antecipar, observado o disposto no § 2~~º~~.
+~~§ 4º O contribuinte poderá, após o prazo de vencimento da nona parcela, antecipar o recolhimento de 5 (cinco) ou mais parcelas vincendas, com redução de 10% (dez por cento) da multa relativa às parcelas que antecipar, observado o disposto no § 2º. ~~ (Redação revogada pelo Art. 85 da Lei 20.139 de 2026)
 
 § 5º A Fazenda Pública poderá adotar termo de pré-parcelamento de créditos tributários, remetendo-o ao contribuinte como opção de pagamento, que será considerado aceito com o pagamento da primeira parcela. (Redação dos § 1º ao § 5º, dada pela LEI 10.789, de 1998)
+
+§ 6º As reduções de que tratam este artigo e o art. 68-A desta Lei não se aplicam ao devedor contumaz, assim definido em lei. (Redação incluída pelo Art. 20 da Lei 20.139 de 2026)
 
 Art. 68-A. A multa será reduzida em 70% (setenta por cento), no caso do crédito tributário pretendido pelo Fisco ser recolhido no prazo previsto para apresentação de defesa prévia.
 

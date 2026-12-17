@@ -24,7 +24,7 @@ Revogada parcialmente pelas Leis: 534/2011; 662/2015; 741/2019; 795/2022;
 
 ADI STF 4641/2011 - julga procedente a ação direta, para declarar a parcial inconstitucionalidade do art. 95, no que diz respeito aos cartorários extrajudiciais (notários, registradores, oficiais maiores e escreventes juramentados), e, por maioria, modulou os efeitos da decisão a partir da data de publicação da ata do presente julgamento (ex nunc), preservado o direito adquirido dos segurados e dependentes que, até essa data, já recebiam benefícios ou já cumpriram os requisitos para a sua obtenção no regime próprio de previdência estadual. Acórdão, DJ 10.04.2015.
 
-ADI STF 5819/2019 - O Tribunal, por unanimidade, negou provimento ao agravo. 23/09/2020.
+ADI STF 5819/2019 - Não conhecida a presente ação direta de inconstitucionalidade. 31/05/2019.
 
 ADI STF 7026/2021 - Improcedente. 03/07/2023.
 
@@ -1566,7 +1566,7 @@ Art. 93. Fica vinculado ao SC SEGURO, e suportado pelo Tesouro do Estado, o paga
 
 Art. 95. Ficam assegurados os benefícios previdenciários previstos no art. 59 aos juízes de paz investidos no cargo até a entrada em vigor da Emenda Constitucional n 20, de 15 de dezembro de 1998, e aos, investidos no cargo até a entrada em vigor da Lei federal n 8.935, de 18 de novembro de 1994, ressalvada a hipótese do art. 48, caput, da referida Lei. (ADI STF 4641/11 (ex nunc) Acórdão, DJ 10.04.2015.)
 
-§ 1 Os juízes de paz e os cartorários extrajudiciais, na forma do caput, deverão proceder ao recolhimento da contribuição previdenciária prevista no art. 17, I e II, observado o disposto no art. 22, § 1, ambos desta Lei Complementar.
+§ 1 Os juízes de paz e os cartorários extrajudiciais, na forma do caput, deverão proceder ao recolhimento da contribuição previdenciária prevista no art. 17, I e II, observado o disposto no art. 22, § 1, ambos desta Lei Complementar. (ADI STF 5819/2019 - Não conhecida. 31/05/2019)
 
 § 2 Aplica-se ao cálculo dos proventos o disposto aos segurados contemplados nesta Lei Complementar, limitado ao último salário de contribuição.
 

@@ -2,6 +2,12 @@
 
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
+## 2026-12-17
+- **Lei nº 5.983/1981 do Estado de Santa Catarina (Infrações à legislação tributária e penalidades)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 64, art. 68.
+- **Lei nº 6.218/1983 do Estado de Santa Catarina (Estatuto dos Policiais Militares do Estado)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 50.
+- **Lei Complementar nº 412/2008 do Estado de Santa Catarina (Regime Próprio de Previdência dos Servidores do Estado (RPPS/SC — IPREV))** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 95.
+- **Lei nº 10.297/1996 do Estado de Santa Catarina (ICMS)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 30, art. 30-A (incluído), art. 49-B (incluído), art. 55, art. 60, art. 61, art. 62, art. 63, art. 64, art. 66, art. 66-A, art. 66-B, art. 66-C, art. 67, art. 69, art. 69-B, art. 69-C, art. 69-D, art. 69-E, art. 69-F, art. 69-H, art. 69-I, art. 70, art. 71, art. 72, art. 72-A, art. 72-B, art. 73, art. 73-A, art. 73-B, art. 73-C, art. 73-D, art. 73-E, art. 73-H, art. 73-I, art. 73-K, art. 76, art. 77, art. 78 e outros.
+
 ## 2026-12-16
 - **Lei nº 19.609/2025 do Estado de Santa Catarina (PROCON-SC e Fundo Estadual de Defesa do Consumidor)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 4, art. 6, art. 9, art. 11, art. 13.
 - **Lei nº 7.541/1988 do Estado de Santa Catarina (Taxas estaduais (inclui taxa judiciária e de serviços gerais))** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 6.
