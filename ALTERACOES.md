@@ -3,6 +3,7 @@
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
 ## 2026-12-17
+- **Lei nº 3.938/1966 do Estado de Santa Catarina (Normas de legislação tributária estadual (inclui contencioso e dívida ativa))** — texto vigente alterado em: art. 85.
 - **Lei nº 5.983/1981 do Estado de Santa Catarina (Infrações à legislação tributária e penalidades)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 64, art. 68.
 - **Lei nº 6.218/1983 do Estado de Santa Catarina (Estatuto dos Policiais Militares do Estado)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 50.
 - **Lei Complementar nº 412/2008 do Estado de Santa Catarina (Regime Próprio de Previdência dos Servidores do Estado (RPPS/SC — IPREV))** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 95.

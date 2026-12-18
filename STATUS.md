@@ -1,6 +1,6 @@
 # Situação da base
 
-Última execução: **17/12/2026 13:04** (horário de Brasília).
+Última execução: **17/12/2026 21:08** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
@@ -132,7 +132,7 @@
 | Lei nº 6.218/1983 do Estado de Santa Catarina — Estatuto dos Policiais Militares do Estado | `sc/sc-lei-6218-1983` | OK | 2026-12-17 | 2026-12-17 | 159 |
 | Lei nº 18.781/2023 do Estado de Santa Catarina — Suspensão dos prazos dos processos administrativos estaduais de 20 de dezembro a 20 de janeiro | `sc/sc-lei-18781-2023` | OK | 2026-12-17 | 2026-12-10 | 3 |
 | Lei nº 19.030/2024 do Estado de Santa Catarina — Contagem em dias úteis dos prazos dos processos administrativos estaduais | `sc/sc-lei-19030-2024` | OK | 2026-12-17 | 2026-12-10 | 3 |
-| Lei nº 3.938/1966 do Estado de Santa Catarina — Normas de legislação tributária estadual (inclui contencioso e dívida ativa) | `sc/sc-lei-3938-1966` | OK | 2026-12-17 | 2026-12-16 | 192 |
+| Lei nº 3.938/1966 do Estado de Santa Catarina — Normas de legislação tributária estadual (inclui contencioso e dívida ativa) | `sc/sc-lei-3938-1966` | OK | 2026-12-17 | 2026-12-17 | 192 |
 | Lei nº 5.983/1981 do Estado de Santa Catarina — Infrações à legislação tributária e penalidades | `sc/sc-lei-5983-1981` | OK | 2026-12-17 | 2026-12-17 | 33 |
 | Lei nº 7.541/1988 do Estado de Santa Catarina — Taxas estaduais (inclui taxa judiciária e de serviços gerais) | `sc/sc-lei-7541-1988` | OK | 2026-12-17 | 2026-12-16 | 20 |
 | Lei Complementar nº 465/2009 do Estado de Santa Catarina — Tribunal Administrativo Tributário (processo administrativo tributário) | `sc/sc-lc-465-2009` | OK | 2026-12-17 | 2026-12-10 | 59 |

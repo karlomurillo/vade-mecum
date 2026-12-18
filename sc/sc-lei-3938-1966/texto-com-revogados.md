@@ -884,6 +884,8 @@ III – por qualquer ato judicial que constitua em mora o devedor;
 
 IV – por qualquer ato inequívoco, ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor.
 
+V – pela instauração do procedimento de mediação, nos termos da legislação específica; (Redação incluída pelo Art. 7º da Lei 20.139, de 2026)
+
 VI – pela instituição da arbitragem especial tributária e aduaneira, nos termos de lei estadual específica, retroagindo à data do requerimento de submissão da controvérsia à arbitragem; (Redação incluída pelo Art. 7º da Lei 20.139, de 2026)
 
 VII – pela sentença de extinção da execução fiscal nos casos de não localização do executado ou de bens passíveis de constrição, desde que a prescrição intercorrente ainda não se tenha iniciado; (Redação incluída pelo Art. 7º da Lei 20.139, de 2026)
