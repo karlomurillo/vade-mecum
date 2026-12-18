@@ -2,6 +2,11 @@
 
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
+## 2026-12-18
+- **Lei nº 3.938/1966 do Estado de Santa Catarina (Normas de legislação tributária estadual (inclui contencioso e dívida ativa))** — texto vigente alterado em: art. 41, art. 45, art. 53, art. 54, art. 76, art. 85, art. 105, art. 111, art. 111-A, art. 131, art. 134, art. 166, art. 211.
+- **Lei nº 10.297/1996 do Estado de Santa Catarina (ICMS)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 73-K.
+- **Código de Normas da Corregedoria-Geral do Foro Extrajudicial de Santa Catarina (versão consolidada mais recente publicada pelo TJSC)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 20, art. 21, art. 24, art. 86, art. 1.194.
+
 ## 2026-12-17
 - **Lei nº 3.938/1966 do Estado de Santa Catarina (Normas de legislação tributária estadual (inclui contencioso e dívida ativa))** — texto vigente alterado em: art. 85.
 - **Lei nº 5.983/1981 do Estado de Santa Catarina (Infrações à legislação tributária e penalidades)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 64, art. 68.

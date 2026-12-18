@@ -404,7 +404,7 @@ Art. 41. A responsabilidade é excluída, inclusive em relação à multa de mor
 
 I – o parcelamento do crédito tributário; e
 
-II – o pagamento, após o vencimento, de tributo regularmente declarado pelo sujeito passivo. (Redação dada pelo Art 1º da Lei 20.139, de 2026)
+II – o pagamento, após o vencimento, de tributo regularmente declarado pelo sujeito passivo. (Redação do Art. 41 dada pelo art 1º da Lei 20.139, de 2026)
 
 TÍTULO III
 
@@ -434,7 +434,7 @@ Art. 45. Compete privativamente à autoridade administrativa constituir o crédi
 
 § 2º No lançamento destinado a prevenir a decadência de crédito tributário cuja exigibilidade houver sido suspensa na forma dos incisos II, IV e V do caput do art. 54 desta Lei, não será cominada multa de ofício ou multa de mora a ele relativa.
 
-§ 3º O disposto no § 2º deste artigo aplica-se, exclusivamente, aos casos em que a suspensão da exigibilidade do crédito tributário tenha ocorrido antes do início de qualquer procedimento de ofício a ele relativo. (Redação dos §§1, 2 e 3, incluídas pelo Art. 2º da Lei 20.139, de 2026)
+§ 3º O disposto no § 2º deste artigo aplica-se, exclusivamente, aos casos em que a suspensão da exigibilidade do crédito tributário tenha ocorrido antes do início de qualquer procedimento de ofício a ele relativo. (Redação dos §§1º, 2º e 3º, incluídas pelo Art. 2º da Lei 20.139, de 2026)
 
 Art. 46. Quando o valor tributário esteja expresso em moeda estrangeira, no lançamento far-se-á sua convocação em moeda nacional ao câmbio do dia da ocorrência do fato gerador da obrigação.
 
@@ -498,7 +498,7 @@ Art. 53. O lançamento por homologação, que ocorre quanto aos tributos cuja le
 
 § 5º No caso de dolo, fraude ou simulação, o prazo de que trata o § 4º deste artigo é contado na forma do inciso I do caput do art. 84 desta Lei.
 
-§ 6º No caso de pagamento parcial do tributo sujeito a lançamento por homologação, o prazo decadencial é contado da ocorrência do fato gerador. (Redação dos §§5 e 6, incluídas pelo Art. 3º da Lei 20.139, de 2026)
+§ 6º No caso de pagamento parcial do tributo sujeito a lançamento por homologação, o prazo decadencial é contado da ocorrência do fato gerador. (Redação dos §§5º e 6º, incluídas pelo Art. 3º da Lei 20.139, de 2026)
 
 Art. 53-A. O tributo sujeito a lançamento por homologação, declarado pelo sujeito passivo, na forma prevista em regulamento, não pago no vencimento, mesmo que objeto de parcelamento não cumprido, inclusive a multa respectiva e demais acréscimos legais, poderá ser sumariamente inscrito em dívida ativa. (NR) (Redação do Art. 53-A, acrescida pela Lei 17.427, de 2017).
 
@@ -540,7 +540,7 @@ X – a aceitação, pelo credor, nos termos da regulamentação estabelecida pe
 
 I – à prévia suspensão da exigibilidade do crédito tributário na execução fiscal por outra das hipóteses previstas no caput deste artigo; ou
 
-II – ao oferecimento, pelo sujeito passivo, na arbitragem especial tributária e aduaneira, de garantia integral. (Redação dos incisos VII, VIII, IX, X, §§1, 2, 3 e itens I e II incluídas pelo Art. 4º da Lei 20.139, de 2026)
+II – ao oferecimento, pelo sujeito passivo, na arbitragem especial tributária e aduaneira, de garantia integral. (Redação dos incisos VII, VIII, IX, X, §§1º, 2º, 3º e itens I e II incluída pelo art. 4º da Lei 20.139, de 2026)
 
 Seção II
 
@@ -740,7 +740,7 @@ II – na hipótese do item III ao art. 73, da data em que tornar definitiva a d
 
 § 1º O disposto no caput deste artigo aplica-se à habilitação do indébito perante a Administração Tributária.
 
-§ 2º O prazo para a habilitação de que trata o § 1º deste artigo contar-se-á da certificação do trânsito em julgado. (Redação dos §§1 e 2 incluídas pelo Art. 5º da Lei 20.139, de 2026)
+§ 2º O prazo para a habilitação de que trata o § 1º deste artigo contar-se-á da certificação do trânsito em julgado. (Redação dos §§1º e 2º incluída pelo art. 5º da Lei 20.139, de 2026)
 
 Art. 77. Prescreve em 2 (dois) anos a ação anulatória da decisão administrativa que denegar a restituição.
 
@@ -842,27 +842,27 @@ Parágrafo único. O direito a que se refere este artigo extingue-se definitivam
 
 Art. 85. A ação para a cobrança do crédito tributário prescreve em cinco anos, contados da data de sua constituição definitiva.
 
-§ 1º A prescrição se interrompe: (Redação dada pelo Art. 7º da Lei 20.139, de 2026)
+§ 1º A prescrição se interrompe: (Redação do §1º dada pelo art. 7º da Lei 20.139, de 2026)
 
 I – pelo despacho do juiz que ordenar a citação em execução fiscal; Redação do inciso I, dada pela Lei 17.427, de 2017.
 
-II – pelo protesto extrajudicial da certidão de dívida ativa ou pelo protesto judicial; (Redação dada pelo Art. 7º da Lei 20.139, de 2026)
+II – pelo protesto extrajudicial da certidão de dívida ativa ou pelo protesto judicial; (Redação do inciso II dada pelo art. 7º da Lei 20.139, de 2026)
 
 III – por qualquer ato judicial que constitua em mora o devedor;
 
 IV – por qualquer ato inequívoco, ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor.
 
-V – pela instauração do procedimento de mediação, nos termos da legislação específica; (Redação incluída pelo Art. 7º da Lei 20.139, de 2026)
+V – pela instauração do procedimento de mediação, nos termos da legislação específica;
 
-VI – pela instituição da arbitragem especial tributária e aduaneira, nos termos de lei estadual específica, retroagindo à data do requerimento de submissão da controvérsia à arbitragem; (Redação incluída pelo Art. 7º da Lei 20.139, de 2026)
+VI – pela instituição da arbitragem especial tributária e aduaneira, nos termos de lei estadual específica, retroagindo à data do requerimento de submissão da controvérsia à arbitragem;
 
-VII – pela sentença de extinção da execução fiscal nos casos de não localização do executado ou de bens passíveis de constrição, desde que a prescrição intercorrente ainda não se tenha iniciado; (Redação incluída pelo Art. 7º da Lei 20.139, de 2026)
+VII – pela sentença de extinção da execução fiscal nos casos de não localização do executado ou de bens passíveis de constrição, desde que a prescrição intercorrente ainda não se tenha iniciado;
 
-VIII – pela informação do crédito na falência ou liquidação extrajudicial do sujeito passivo, ficando o prazo suspenso até o encerramento do processo, nos termos da legislação específica; e (Redação incluída pelo Art. 7º da Lei 20.139, de 2026)
+VIII – pela informação do crédito na falência ou liquidação extrajudicial do sujeito passivo, ficando o prazo suspenso até o encerramento do processo, nos termos da legislação específica; e
 
-IX – pelo ato inicial da execução fiscal extrajudicial, nos termos da legislação específica. (Redação incluída pelo Art. 7º da Lei 20.139, de 2026)
+IX – pelo ato inicial da execução fiscal extrajudicial, nos termos da legislação específica. (Redação dos incisos V, VI, VII, VIII e IX incluída pelo art. 7º da Lei 20.139, de 2026)
 
-§ 2º A prescrição interrompida recomeça a correr da data do ato que a interrompeu ou do último ato do processo judicial ou extrajudicial para a interromper (Redação incluída pelo Art. 7º da Lei 20.139, de 2026)
+§ 2º A prescrição interrompida recomeça a correr da data do ato que a interrompeu ou do último ato do processo judicial ou extrajudicial para a interromper (Redação do §2º incluída pelo art. 7º da Lei 20.139, de 2026)
 
 CAPÍTULO V
 
@@ -1026,7 +1026,7 @@ V – busca da conformidade tributária;
 
 VI – prevenção de litígios e de imposição de penalidades; e
 
-VII – proporcionalidade e imparcialidade. (Redação do parágrafo único, incisos I, II, III, IV, V, VI e VII incluídas pelo Art. 8º da Lei 20.139, de 2026)
+VII – proporcionalidade e imparcialidade. (Redação do parágrafo único, incisos I, II, III, IV, V, VI e VII incluída pelo art. 8º da Lei 20.139, de 2026)
 
 Art. 106. A Fiscalização dos tributos estaduais é de competência privativa do Serviço de Fiscalização da Fazenda, exceto quanto à taxa judiciária.
 
@@ -1052,7 +1052,7 @@ Art. 111. O agente do Fisco que proceder ou presidir a quaisquer diligências de
 
 § 2º – Não havendo livros fiscais, os termos serão lavrados em separado, entregando-se cópia autenticada à pessoa sujeita a fiscalização.
 
-§ 3º O sujeito passivo poderá recolher, até o 15º (décimo quinto) dia subsequente à data de recebimento do Termo de Início de Fiscalização, os valores relativos a tributo declarado, acrescidos dos juros e da multa de mora previstos em lei. (Redação do §3 dada pelo Art. 9º da Lei 20.139, de 2026)
+§ 3º O sujeito passivo poderá recolher, até o 15º (décimo quinto) dia subsequente à data de recebimento do Termo de Início de Fiscalização, os valores relativos a tributo declarado, acrescidos dos juros e da multa de mora previstos em lei. (Redação do §3º dada pelo Art. 9º da Lei 20.139, de 2026)
 
 § 4º O procedimento de fiscalização será precedido da emissão do Termo de Início de Fiscalização, que deverá conter:
 
@@ -1070,7 +1070,7 @@ IV – o prazo de duração do procedimento, observado o disposto no § 1º do a
 
 § 7º O Termo de Início de Fiscalização poderá ser aditado, mediante ciência ao sujeito passivo, para alteração das informações de que tratam os incisos I e II do § 4º deste artigo, desde que mediante parecer fundamentado.
 
-§ 8º Salvo em caso de justo receio de resistência ao ato fiscalizatório, que deverá ser reduzido a termo e constar do documento a ser entregue ao contribuinte fiscalizado, fica vedado acompanhamento de força policial nas diligências ao estabelecimento do sujeito passivo. (Redação dos §§4, 5, 6, 7 e 8 incluídas pelo Art. 9º da Lei 20.139, de 2026)
+§ 8º Salvo em caso de justo receio de resistência ao ato fiscalizatório, que deverá ser reduzido a termo e constar do documento a ser entregue ao contribuinte fiscalizado, fica vedado acompanhamento de força policial nas diligências ao estabelecimento do sujeito passivo.(Redação dos §§4º, 5º, 6º, 7º e 8º incluída pelo art. 9º da Lei 20.139, de 2026)
 
 Art. 111-A. A autoridade fiscal poderá:
 
@@ -1096,7 +1096,7 @@ a) a inconsistência apurada;
 
 b) o valor do tributo correspondente, se for o caso; e
 
-c) o período de apuração. (Redação do §2 dada pelo Art. 10º da Lei 20.139, de 2026)
+c) o período de apuração. (Redação do §2º dada pelo art. 10º da Lei 20.139, de 2026)
 
 § 3º A regularização levada a efeito pelo sujeito passivo antes de eventual início de procedimento fiscal de constituição de crédito tributário, nos termos do art. 45, sujeita-se, quanto à multa, quando for o caso, somente àquela de caráter moratório prevista em lei. (NR) (Redação incluída pela Lei 14.967, de 2009)
 
@@ -1106,7 +1106,7 @@ I – infrações constatadas na fiscalização de mercadorias em trânsito;
 
 II – indícios de dolo, fraude, sonegação ou conluio; e
 
-III – outras hipóteses previstas na regulamentação desta Lei. (Redação do §4 incluída pelo Art. 10º da Lei 20.139, de 2026)
+III – outras hipóteses previstas na regulamentação desta Lei. (Redação do §4º incluída pelo art. 10º da Lei 20.139, de 2026)
 
 Art. 112. Mediante intimação escrita, são obrigados a prestar ao Serviço de Fiscalização da Fazenda todas as informações de que disponham com relação aos bens, negócios ou atividades de terceiros:
 
@@ -1148,7 +1148,7 @@ IV - incentivo, renúncia, benefício ou imunidade de natureza tributária cujo 
 
 Art. 114. A Fazenda Estadual poderá, desde que receba tratamento idêntico, permutar informações e prestar assistências às Fazendas da União, do Distrito Federal, dos Estados e dos Municípios, sem prejuízo do que for fixado em convênio.
 
-Parágrafo único. A Fazenda Estadual poderá celebrar convênios com as Fazendas da União, dos demais Estados, do Distrito Federal e dos Municípios, com vistas ao compartilhamento das atividades de fiscalização, lançamento e cobrança de tributos, bem como das estruturas destinadas ao processo administrativo fiscal, visando à otimização do exercício da capacidade tributária dos entes convenentes. (Redação do parágrafo único incluída pelo Art. 11º da Lei 20.139, de 2026)
+Parágrafo único. A Fazenda Estadual poderá celebrar convênios com as Fazendas da União, dos demais Estados, do Distrito Federal e dos Municípios, com vistas ao compartilhamento das atividades de fiscalização, lançamento e cobrança de tributos, bem como das estruturas destinadas ao processo administrativo fiscal, visando à otimização do exercício da capacidade tributária dos entes convenentes. (Redação do parágrafo único incluída pelo art. 11º da Lei 20.139, de 2026)
 
 Art. 115. Para efeito de levantamentos fiscais, as repartições públicas do Estado, inclusive os departamentos autônomos, autarquias e sociedades de economia mista, sempre que solicitados e sem a menor restrição, franquearão todos os seus arquivos e documentos aos agentes do Fisco devidamente credenciados.
 
@@ -1374,13 +1374,13 @@ Disposições Preliminares.
 
 Art. 131. Constitui dívida ativa tributária a proveniente de crédito dessa natureza, regularmente inscrita na repartição administrativa competente, depois de esgotado o prazo fixado, para pagamento pela lei ou por decisão final proferida em processo regular.
 
-§ 1º A fluência de juros de mora não exclui, para os efeitos deste artigo, a liquidez do crédito. (Redação dada pelo Art. 12º da Lei 20.139, de 2026)
+§ 1º A fluência de juros de mora não exclui, para os efeitos deste artigo, a liquidez do crédito. (Redação do §1º dada pelo art. 12º da Lei 20.139, de 2026)
 
 § 2º O controle de legalidade da inscrição em dívida ativa consiste na análise, pela Fazenda Estadual, dos requisitos de certeza, liquidez e exigibilidade, essenciais à formação do título executivo, e constitui direito do contribuinte e dever da Fazenda Estadual credora, que poderá realizá-lo a qualquer tempo, de ofício ou a requerimento do interessado.
 
 § 3º Os órgãos e as entidades não integrantes da estrutura da SEF, responsáveis pela constituição de créditos de natureza tributária ou não tributária, deverão encaminhar à SEF todas as informações necessárias à inscrição em dívida ativa e à cobrança, administrativa ou judicial, dos créditos definitivamente constituídos ou reconhecidos pelo sujeito passivo, no prazo máximo de 12 (doze) meses, contado da data de sua exigibilidade, salvo disposição legal em contrário.
 
-§ 4º Na hipótese de concessão de parcelamento do crédito antes de seu encaminhamento para inscrição em dívida ativa, o prazo de que trata o § 3º deste artigo não terá início ou, se já iniciado, ficará suspenso enquanto o parcelamento estiver vigente, retomando-se sua contagem, pelo período remanescente, a partir da data em que o saldo devedor se tornar exigível em decorrência da rescisão ou do cancelamento do parcelamento, observada a legislação específica aplicável. (Redação dos §§ 2, 3 e 4 incluídas pelo Art. 12º da Lei 20.139, de 2026)
+§ 4º Na hipótese de concessão de parcelamento do crédito antes de seu encaminhamento para inscrição em dívida ativa, o prazo de que trata o § 3º deste artigo não terá início ou, se já iniciado, ficará suspenso enquanto o parcelamento estiver vigente, retomando-se sua contagem, pelo período remanescente, a partir da data em que o saldo devedor se tornar exigível em decorrência da rescisão ou do cancelamento do parcelamento, observada a legislação específica aplicável. (Redação dos §§ 2º, 3º e 4º incluída pelo art. 12º da Lei 20.139, de 2026)
 
 Art. 132. A dívida regularmente inscrita goza da presunção da certeza e liquidez e tem o efeito de prova pré-constituída.
 
@@ -1414,7 +1414,7 @@ III – a origem e a natureza do crédito, mencionada especificamente a disposi�
 
 IV – a data em que foi inscrita; e
 
-V – sendo o caso, o número do processo administrativo de que se originar o crédito. (Redação do §7 incluída pelo Art. 13º da Lei 20.139, de 2026)
+V – sendo o caso, o número do processo administrativo de que se originar o crédito. (Redação do §7º incluída pelo art. 13º da Lei 20.139, de 2026)
 
 Art. 135. A Certidão de Dívida Ativa conterá os mesmos elementos do Termo de Inscrição e será autenticada pela autoridade competente.
 
@@ -1572,11 +1572,11 @@ II – as importâncias devidas a título de tributo, multa, juros e atualizaç�
 
 III – (Revogado pelo Art. 85 da Lei 20.139, de 2026)
 
-IV – (Revogado pelo Art. 85 da Lei 20.139, de 2026)
+IV – data da emissão e assinatura do notificante;
 
 V – intimação para pagamento ou contestação, com indicação do respectivo prazo e data de seu início;
 
-VI – a assinatura do notificado, seu representante legal ou preposto idôneo.
+VI – . (Revogado pelo Art. 85 da Lei 20.139, de 2026)
 
 VI – a assinatura do notificado, seu representante legal ou preposto idôneo.
 
@@ -1588,7 +1588,7 @@ IX – a subsunção dos fatos descritos ao dispositivo legal infringido;
 
 X – o local e a hora da emissão; e
 
-XI – a indicação do cargo e do número de matrícula do notificante. (Redação dos incisos VII, VIII, IX, X e XI incluídas pelo Art. 14º da Lei 20.139, de 2026)
+XI – a indicação do cargo e do número de matrícula do notificante. (Redação dos incisos VII, VIII, IX, X e XI incluída pelo art. 14º da Lei 20.139, de 2026)
 
 § 1º Prescinde de assinatura manuscrita do notificante a notificação fiscal emitida por processo eletrônico, bem como os respectivos anexos, intimações e termos de início e de encerramento de fiscalização, considerando-se assinados pelo notificante mediante assinatura eletrônica, nos termos do art. 225-B desta Lei. (Redação do §1 dada pelo Art. 14º da Lei 20.139, de 2026)
 
@@ -1680,7 +1680,7 @@ Art. 210. O Secretário de Estado da Fazenda poderá delegar a competência para
 
 (Revogado tacitamente, pela Lei 11.847, de 2001)
 
-Art. 211. A resposta à consulta produzirá efeitos exclusivamente em relação a quem a formulou, sem prejuízo da vinculação da interpretação nela fixada no âmbito do órgão emissor. (Redação dada pelo Art. 15º da Lei 20.139, de 2026)
+Art. 211. A resposta à consulta produzirá efeitos exclusivamente em relação a quem a formulou, sem prejuízo da vinculação da interpretação nela fixada no âmbito do órgão emissor. (Redação do caput dada pelo art. 15º da Lei 20.139, de 2026)
 
 § 1º Sendo considerada a matéria relevante e de interesse geral, a resposta da consulta poderá ser publicada com efeitos normativos, caso em que se aplicará a todos os contribuintes.
 

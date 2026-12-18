@@ -36,8 +36,8 @@ Ver: ADPF 984 - O Tribunal, por unanimidade, homologou o acordo firmado entre a 
 
 Link para a pesquisa dos Decretos do Executivo:
 
+Decreto: 1899/2026
 Ver Decreto: 1144/2025; 1678/2026 (alteração tarifária americana)
-
 Ver Decreto 1477/2026 (Ver 1816/2026)
 
 Fonte: ALESC/GCAN
@@ -1674,7 +1674,7 @@ MULTA de 2.000 (duas mil) UFESCs.(Redação do Art. 73-K dada pelo Art. 52 da Le
 
 (Redação dada pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-(Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
+(Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026). (Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
 (Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 

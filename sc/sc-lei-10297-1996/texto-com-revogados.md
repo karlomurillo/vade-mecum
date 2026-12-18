@@ -36,8 +36,8 @@ Ver: ADPF 984 - O Tribunal, por unanimidade, homologou o acordo firmado entre a 
 
 Link para a pesquisa dos Decretos do Executivo:
 
+Decreto: 1899/2026
 Ver Decreto: 1144/2025; 1678/2026 (alteração tarifária americana)
-
 Ver Decreto 1477/2026 (Ver 1816/2026)
 
 Fonte: ALESC/GCAN
@@ -2038,9 +2038,9 @@ MULTA de 2.000 (duas mil) UFESCs.(Redação do Art. 73-K dada pelo Art. 52 da Le
 
 ~~MULTA de R$ 2.000,00 (dois mil reais) por equipamento. (NR) ~~(Redação dada pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
-~~Art. 74-A Deixar de emitir atestado de intervenção técnica em equipamento emissor de cupom fiscal, ou emiti-lo em desacordo com a legislação tributária: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
+~~Art. 74-A Deixar de emitir atestado de intervenção técnica em equipamento emissor de cupom fiscal, ou emiti-lo em desacordo com a legislação tributária:~~
 
-~~MULTA de R$ 1.000,00 (um mil reais) por atestado. (NR)~~ (Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
+~~MULTA de R$ 1.000,00 (um mil reais) por atestado. (NR)~~ (Redação incluída pela Lei 14.967, de 2009)(Redação revogada pelo Art. 85 da Lei 20.139, de 2026). (Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
 ~~Art. 74-B Deixar o interventor técnico de comunicar ao Fisco qualquer irregularidade encontrada em equipamento emissor de cupom fiscal, que possibilite a supressão ou redução de imposto ou que prejudique os controles fiscais: ~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
@@ -2388,7 +2388,7 @@ Art. 90-C Ficam remitidos os créditos tributários, constituídos com base no i
 
 § 2~~º~~ O disposto neste artigo não autoriza a restituição ou compensação das importâncias já pagas. (NR) (Redação incluída pela Lei 13.634, de 2005)
 
-~~Art. 90-D. Deixar o intermediador de serviços e de negócios de informar à Secretaria de Estado da Fazenda as operações e prestações relacionadas no caput do art. 46-D:~~(Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
+~~Art. 90-D. Deixar o intermediador de serviços e de negócios de informar à Secretaria de Estado da Fazenda as operações e prestações relacionadas no caput do art. 46-D:~~
 
 ~~MULTA de 0,5% (cinco décimos por cento) do valor das operações ou prestações não informadas ou informadas em desacordo com a legislação, não inferior a R$ 1.000,00 (mil reais), por período de apuração e por contribuinte cujas informações não foram entregues ou foram entregues em desacordo. (NR) ~~(Redação incluída pela Lei 18.165, de 2021). (Redação revogada pelo Art. 85 da Lei 20.139, de 2026)
 
