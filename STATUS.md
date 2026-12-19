@@ -1,6 +1,6 @@
 # Situação da base
 
-Última execução: **18/12/2026 13:04** (horário de Brasília).
+Última execução: **18/12/2026 21:09** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@
 | Lei nº 10.406, de 10 de janeiro de 2002 — Código Civil | `federal/lei-10406-2002` | OK | 2026-12-18 | 2026-12-10 | 2083 |
 | Lei nº 13.105, de 16 de março de 2015 — Código de Processo Civil | `federal/lei-13105-2015` | OK | 2026-12-18 | 2026-12-04 | 1074 |
 | Lei nº 8.245, de 18 de outubro de 1991 — Lei do Inquilinato | `federal/lei-8245-1991` | OK | 2026-12-18 | 2026-12-04 | 91 |
-| Lei Complementar nº 214, de 16 de janeiro de 2025 — Regulamentação da Reforma Tributária (IBS, CBS e IS) | `federal/lc-214-2025` | OK | 2026-12-18 | 2026-12-04 | 580 |
+| Lei Complementar nº 214, de 16 de janeiro de 2025 — Regulamentação da Reforma Tributária (IBS, CBS e IS) | `federal/lc-214-2025` | OK | 2026-12-18 | 2026-12-18 | 580 |
 | Lei nº 11.196, de 21 de novembro de 2005 — Lei do Bem | `federal/lei-11196-2005` | OK | 2026-12-18 | 2026-12-04 | 153 |
 | Lei nº 12.846, de 1º de agosto de 2013 — Lei Anticorrupção | `federal/lei-12846-2013` | OK | 2026-12-18 | 2026-12-04 | 31 |
 | Decreto-Lei nº 4.657/1942 — Lei de Introdução às Normas do Direito Brasileiro (LINDB) | `federal/dl-4657-1942` | OK | 2026-12-18 | 2026-12-05 | 30 |
@@ -133,7 +133,7 @@
 | Lei nº 18.781/2023 do Estado de Santa Catarina — Suspensão dos prazos dos processos administrativos estaduais de 20 de dezembro a 20 de janeiro | `sc/sc-lei-18781-2023` | OK | 2026-12-18 | 2026-12-10 | 3 |
 | Lei nº 19.030/2024 do Estado de Santa Catarina — Contagem em dias úteis dos prazos dos processos administrativos estaduais | `sc/sc-lei-19030-2024` | OK | 2026-12-18 | 2026-12-10 | 3 |
 | Lei nº 3.938/1966 do Estado de Santa Catarina — Normas de legislação tributária estadual (inclui contencioso e dívida ativa) | `sc/sc-lei-3938-1966` | OK | 2026-12-18 | 2026-12-18 | 192 |
-| Lei nº 5.983/1981 do Estado de Santa Catarina — Infrações à legislação tributária e penalidades | `sc/sc-lei-5983-1981` | OK | 2026-12-18 | 2026-12-17 | 33 |
+| Lei nº 5.983/1981 do Estado de Santa Catarina — Infrações à legislação tributária e penalidades | `sc/sc-lei-5983-1981` | OK | 2026-12-18 | 2026-12-18 | 33 |
 | Lei nº 7.541/1988 do Estado de Santa Catarina — Taxas estaduais (inclui taxa judiciária e de serviços gerais) | `sc/sc-lei-7541-1988` | OK | 2026-12-18 | 2026-12-16 | 20 |
 | Lei Complementar nº 465/2009 do Estado de Santa Catarina — Tribunal Administrativo Tributário (processo administrativo tributário) | `sc/sc-lc-465-2009` | OK | 2026-12-18 | 2026-12-10 | 59 |
 | Lei nº 19.609/2025 do Estado de Santa Catarina — PROCON-SC e Fundo Estadual de Defesa do Consumidor | `sc/sc-lei-19609-2025` | OK | 2026-12-18 | 2026-12-16 | 32 |

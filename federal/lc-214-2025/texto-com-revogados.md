@@ -2,7 +2,7 @@
 
 > Fonte oficial: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
 > Texto integral da compilação oficial. Trechos tachados (revogados ou com redação anterior) aparecem entre ~~ ~~.
-> Cópia para consulta. Não substitui o texto publicado no Diário Oficial.
+> Cópia para consulta. Não substitui a publicação oficial (Diário Oficial, DEOAB, DJe).
 
 ---
 
@@ -23,6 +23,8 @@ Produção de efeitos
 Texto compilado
 
 (Vide Decreto nº 12.955, de 2026)
+
+(Vide Lei Complementar nº 242, de 2026) Vigência
 
 Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
 

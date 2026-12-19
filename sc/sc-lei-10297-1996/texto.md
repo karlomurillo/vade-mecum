@@ -1256,7 +1256,7 @@ b) na impossibilidade de identificação do preço de aquisição ou de contrata
 
 I – houver oferta individualizada de cada mercadoria ou serviço; e
 
-II – os respectivos valores forem acrescidos ao preço de aquisição ou de contratação avulsa da mercadoria ou do serviço tributável. (Redação do Art. 49-B dada pelo Art. 4 da Lei 20.140, de 2026)
+II – os respectivos valores forem acrescidos ao preço de aquisição ou de contratação avulsa da mercadoria ou do serviço tributável. (Redação do Art. 49-B dada pelo Art. 5 da Lei 20.140, de 2026)
 
 Art. 50. Fica o Poder Executivo autorizado a celebrar convênios, protocolos e acordos visando à fiscalização, arrecadação ou operacionalização do imposto, podendo, inclusive, delegar competência, observada a legislação federal complementar.
 
@@ -1402,7 +1402,7 @@ IV – a pessoa diversa do indicado no documento fiscal; ou
 
 V – acobertada com documento fiscal auxiliar de documento fiscal eletrônico que já tenha sido utilizado para prestar serviço de transporte, constatado por qualquer meio:
 
-MULTA de 20% (vinte por cento) do valor da mercadoria. (Redação dada pelo Art. 22 da Lei 20.139, de 2026)
+MULTA de 20% (vinte por cento) do valor da prestação.(Redação dada pelo Art. 22 da Lei 20.139, de 2026)
 
 Parágrafo único. A penalidade prevista no inciso II será aplicada contra o emitente do documento fiscal quando a fraude identificada for relativa à emissão do documento fiscal. (NR) (Redação dada pela Lei 14.967, de 2009)
 

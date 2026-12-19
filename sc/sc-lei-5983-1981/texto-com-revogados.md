@@ -549,7 +549,7 @@ DA REDUÇÃO DAS MULTAS
 
 Art. 68. As multas previstas nesta Lei, exigidas por notificação fiscal, serão reduzidas em cinqüenta por cento, quando pagas no prazo de trinta dias contados da data da ciência do sujeito passivo.(Redação dada pela LEI 12.141, de 2002)
 
-~~§ 1º No caso de parcelamento de crédito tributário constituído de ofício e que for requerido no prazo referido no art. 63, a multa exigida por notificação fiscal será reduzida, proporcionalmente aos valores recolhidos: ~~ (Redação revogada pelo Art. 85 da Lei 20.139 de 2026)
+§ 1º No caso de parcelamento de crédito tributário constituído de ofício e que for requerido no prazo referido no art. 63, a multa exigida por notificação fiscal será reduzida, proporcionalmente aos valores recolhidos:
 
 I – em 50% (cinqüenta por cento), no caso de recolhimento no mesmo prazo;
 
