@@ -1,6 +1,6 @@
 # Situação da base
 
-Última execução: **22/12/2026 14:01** (horário de Brasília).
+Última execução: **22/12/2026 22:00** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
