@@ -556,10 +556,11 @@ def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None
             return
         texto = arq_vigente.read_text(encoding="utf-8")
         if registro.get("situacao") != "OK":
-            registrar_alteracao(norma, "incluída na base (transcrição conferida do Diário Oficial).")
+            registrar_alteracao(norma, f"incluída na base ({norma.get('rotulo_manual', 'transcrição conferida do Diário Oficial')}).")
             registro["ultima_alteracao"] = agora().strftime("%Y-%m-%d")
         registro.update({
             "situacao": "OK", "erro": None, "aviso": None, "manual": True,
+            "rotulo": norma.get("rotulo_manual", "transcrição conferida"),
             "fonte": norma["fontes"][0] if norma.get("fontes") else None,
             "ultima_coleta_ok": registro.get("ultima_coleta_ok") or agora().isoformat(timespec="seconds"),
             "artigos": sum(1 for l in texto.splitlines() if RE_ARTIGO.match(l)),
@@ -713,7 +714,7 @@ def escrever_status(normas: list[dict], estado: dict) -> None:
         elif r.get("revogada"):
             situacao = "REVOGADA"
         elif r.get("manual"):
-            situacao = "OK (transcrição conferida)"
+            situacao = f"OK ({r.get('rotulo') or 'transcrição conferida'})"
         coleta = r.get("ultima_coleta_ok", "—")[:10]
         linhas.append(
             f"| {nome} | `{n['esfera']}/{n['id']}` | {situacao} | {coleta} "

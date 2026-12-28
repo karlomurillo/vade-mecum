@@ -4,7 +4,9 @@ Normas aprovadas para a base que ainda não entram na coleta automática, com o 
 
 | Norma | Motivo | Caminho possível |
 |---|---|---|
-| Joinville — Lei Orgânica do Município, Código Tributário (Lei nº 1.715/1979), Código de Posturas (LC nº 84/2000), ISSQN (LC nº 155/2003) e demais leis não urbanísticas | Não há fonte oficial consolidada e atualizada acessível à coleta: os PDFs da Prefeitura para essas leis são antigos (a Lei Orgânica é de 2002, sem as emendas posteriores); o site da Câmara exige captcha; o LeisMunicipais.com.br (privado) bloqueia acesso automático (erro 403). | Verificar se a Câmara oferece acesso sem captcha (ex.: coleta a partir do computador do escritório) ou se o Município publica versão consolidada. |
+| Joinville — Emenda à Lei Orgânica nº 34, de 1º/12/2026 | A compilação do leis.org (salva em 28/12/2026) ainda não a incorporou | Salvar de novo a página da Lei Orgânica no leis.org quando atualizada, ou incluir a emenda a partir do site da Câmara |
+| Joinville — anexos da LOT (LC nº 470/2017) | São tabelas e mapas em PDF à parte | Incluir se um caso precisar |
+| Joinville — demais leis gerais (não urbanísticas) | A Câmara só publica as leis originais recentes; a compilação atualizada é a do leis.org, que bloqueia coleta automática | Salvar a página pelo navegador do escritório e incluir como norma `manual`, como as cinco de 28/12/2026 |
 
 ## Observações sobre fontes fora do Planalto
 

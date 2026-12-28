@@ -18,7 +18,8 @@ Este repositório é a base de legislação do escritório do Dr. Karlo Murillo 
 - Se `STATUS.md` mostrar ERRO ou coleta antiga para a norma, avise que o texto pode estar desatualizado.
 - Situação **REVOGADA** no `STATUS.md`: a norma foi revogada por inteiro; o `texto.md` traz o último texto só para consulta (fatos, contratos ou editais anteriores). Ao citar, diga que está revogada e por qual norma (a nota de revogação está no início do texto).
 - **Lei Uniforme de Genebra** (`federal/decreto-57663-1966`): os Anexos são **transcrição conferida** do Diário Oficial (fonte só em imagem), marcada "OK (transcrição conferida)" no STATUS e não atualizada automaticamente. Anexo I (Lei Uniforme, arts. 1 a 78) e Anexo II (reservas, arts. 1 a 23) recomeçam a numeração: ao citar, diga de qual anexo é o artigo e lembre as reservas do Brasil (arts. 2, 3, 5, 6, 7, 9, 10, 13, 15, 16, 17, 19 e 20 do Anexo II).
-- Normas aprovadas mas ainda fora da coleta estão em `PENDENTES.md` (ex.: Lei Orgânica de Joinville). Para elas, diga **NÃO ENCONTREI** na base.
+- **Joinville — leis gerais** (`joinville-lei-organica`, `joinville-lc-84-2000` Posturas, `joinville-lei-1715-1979` Código Tributário, `joinville-lc-155-2003` ISSQN, `joinville-lc-266-2008` Estatuto dos Servidores): compilação **privada** do leis.org (LeisMunicipais), a que a Câmara remete; salvas à mão em 28/12/2026 e **não atualizadas automaticamente** (STATUS: "OK (compilação do leis.org salva à mão em 28/12/2026)"). Ao citar, diga que o texto vem dessa compilação e que o oficial é o do DOEM. A Lei Orgânica ainda **não inclui a Emenda nº 34/2026**.
+- Normas aprovadas mas ainda fora da coleta estão em `PENDENTES.md`. Para elas, diga **NÃO ENCONTREI** na base.
 - A base é cópia para consulta; o texto oficial é o da publicação oficial (Diário Oficial, DOE/SC, DOEM Joinville, DEOAB, DJe).
 
 ## Ampliação sob demanda (decisão de 05/12/2026)

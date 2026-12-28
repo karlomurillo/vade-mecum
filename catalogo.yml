@@ -1223,3 +1223,50 @@ normas:
       padrao: "Lei-Complementar-no-336-de-10-de-junho-de-2011[^\"]*\\.pdf"
     fontes:
       - https://www.joinville.sc.gov.br/wp-content/uploads/2025/10/Lei-Complementar-no-336-de-10-de-junho-de-2011-atualizada-em-31102025.pdf
+
+  # --- Joinville: leis gerais, compiladas pelo leis.org (LeisMunicipais), salvas à mão em 28/12/2026
+
+  - id: joinville-lei-organica
+    esfera: joinville
+    titulo: Lei Orgânica do Município de Joinville
+    apelido: "Lei Orgânica (1990) — compilação do leis.org, sem a Emenda nº 34/2026"
+    manual: true   # o leis.org bloqueia coleta automática; atualizar salvando a página de novo
+    rotulo_manual: compilação do leis.org salva à mão em 28/12/2026
+    fontes:
+      - https://leis.org/camara/sc/joinville/lei/lei-organica/1990/1/lei-organica-n-1-1990-lei-orgnica-do-municipio-de-joinville
+
+  - id: joinville-lc-84-2000
+    esfera: joinville
+    titulo: Lei Complementar nº 84/2000 do Município de Joinville
+    apelido: "Código de Posturas — compilação do leis.org"
+    manual: true   # o leis.org bloqueia coleta automática; atualizar salvando a página de novo
+    rotulo_manual: compilação do leis.org salva à mão em 28/12/2026
+    fontes:
+      - https://leis.org/camara/sc/joinville/lei/lei-complementar/2000/84/lei-complementar-n-84-2000-institui-o-codigo-de-posturas-do-municipio-de-joinville-e-da-outras
+
+  - id: joinville-lei-1715-1979
+    esfera: joinville
+    titulo: Lei nº 1.715/1979 do Município de Joinville
+    apelido: "Código Tributário Municipal — compilação do leis.org"
+    manual: true   # o leis.org bloqueia coleta automática; atualizar salvando a página de novo
+    rotulo_manual: compilação do leis.org salva à mão em 28/12/2026
+    fontes:
+      - https://leis.org/camara/sc/joinville/lei/lei-ordinaria/1979/1715/lei-ordinaria-n-1715-1979-altera-o-codigo-tributario-do-municipio-de
+
+  - id: joinville-lc-155-2003
+    esfera: joinville
+    titulo: Lei Complementar nº 155/2003 do Município de Joinville
+    apelido: "ISSQN e lista de serviços — compilação do leis.org"
+    manual: true   # o leis.org bloqueia coleta automática; atualizar salvando a página de novo
+    rotulo_manual: compilação do leis.org salva à mão em 28/12/2026
+    fontes:
+      - https://leis.org/camara/sc/joinville/lei/lei-complementar/2003/155/lei-complementar-n-155-2003-dispoe-acerca-do-imposto-sobre-servicos-de-qualquer-natureza-issqn-e-sua-lista-de-incidencias-e-da-outras
+
+  - id: joinville-lc-266-2008
+    esfera: joinville
+    titulo: Lei Complementar nº 266/2008 do Município de Joinville
+    apelido: "Estatuto dos Servidores Públicos — compilação do leis.org"
+    manual: true   # o leis.org bloqueia coleta automática; atualizar salvando a página de novo
+    rotulo_manual: compilação do leis.org salva à mão em 28/12/2026
+    fontes:
+      - https://leis.org/camara/sc/joinville/lei/lei-complementar/2008/266/lei-complementar-n-266-2008-dispoe-sobre-o-regime-juridico-dos-servidores-publicos-do-municipio-de-joinville-das-autarquias-e-das-fundacoes-publicas
