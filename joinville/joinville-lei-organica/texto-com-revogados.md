@@ -4,7 +4,7 @@
 > É a compilação para a qual a própria Câmara de Vereadores de Joinville remete em "Legislação Municipal" e "Lei Orgânica". Compilação **privada, não oficial**: o texto oficial é o publicado no Diário Oficial Eletrônico do Município de Joinville (DOEM) ou, para leis antigas, no Jornal do Município.
 > **Transcrição mantida à mão, não atualizada automaticamente**: o leis.org bloqueia a coleta automática; a página foi salva em 28/12/2026 pelo navegador do escritório. Para atualizar, salvar a página de novo.
 > Alteração mais recente citada no texto: Emenda à Lei Orgânica nº 33/2023.
-> Atenção: este texto vai até a Emenda à Lei Orgânica nº 33/2023 e **não inclui a Emenda à Lei Orgânica nº 34, de 1º de dezembro de 2026**, já registrada no site da Câmara de Vereadores; confira-a antes de citar dispositivo que ela possa ter alterado.
+> Atenção: este texto vai até a Emenda à Lei Orgânica nº 33/2023 e **não inclui a Emenda à Lei Orgânica nº 34, de 1º de dezembro de 2026**, já registrada no site da Câmara de Vereadores, que **altera o § 3º do art. 25**. Antes de citar o art. 25, § 3º, confira a emenda (https://camara.joinville.br/documento/emenda-a-lei-organica-no-34-de-1o-de-dezembro-de-2026-4700168).
 > Texto integral da compilação; trechos tachados (revogados ou com redação anterior) aparecem entre ~~ ~~.
 > Cópia para consulta. Não substitui a publicação oficial.
 
