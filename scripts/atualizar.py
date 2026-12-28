@@ -124,6 +124,19 @@ def _quadro_alesc(url_final: str, conteudo: bytes) -> str | None:
     return urljoin(url_final, m.group(1).decode()) if m else None
 
 
+# Site fora do ar: depois de FALHAS_PARA_PULAR normas seguidas sem conseguir
+# baixar de um mesmo site, as demais normas dele são puladas nesta coleta (o
+# texto guardado fica como está), para que um site travado não estoure o
+# tempo da coleta inteira.
+FALHAS_PARA_PULAR = 3
+_falhas_seguidas: dict[str, int] = {}
+
+
+def _site(url: str) -> str:
+    from urllib.parse import urlparse
+    return urlparse(url).netloc.lower()
+
+
 def baixar(url: str) -> bytes:
     sessao = requests.Session()
     sessao.headers.update({
@@ -582,6 +595,14 @@ def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None
     erros: list[str] = []
     escolhido: dict | None = None
     fontes = [str(html_local)] if html_local else list(norma.get("fontes", []))
+    sites = {_site(f) for f in fontes} if not html_local else set()
+    if sites and all(_falhas_seguidas.get(x, 0) >= FALHAS_PARA_PULAR for x in sites):
+        registro["situacao"] = "ERRO"
+        registro["erro"] = (f"não tentada nesta coleta: {', '.join(sorted(sites))} falhou em "
+                            f"{FALHAS_PARA_PULAR} normas seguidas (site provavelmente fora do ar); "
+                            "o texto guardado foi mantido")
+        print(f"[ERRO] {norma['id']}: {registro['erro']}", file=sys.stderr)
+        return
     if norma.get("descobrir") and not html_local:
         try:
             fontes.insert(0, descobrir_fonte(norma["descobrir"]))
@@ -618,6 +639,11 @@ def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None
             iguais = [c for c in candidatos if c["essencia"] == essencia_anterior]
             escolhido = iguais[0] if iguais else max(candidatos, key=lambda c: c["tachados"])
             break
+    for x in sites:
+        if escolhido and _site(escolhido["fonte"]) == x:
+            _falhas_seguidas[x] = 0
+        elif not escolhido:
+            _falhas_seguidas[x] = _falhas_seguidas.get(x, 0) + 1
     if not escolhido:
         registro["situacao"] = "ERRO"
         registro["erro"] = " | ".join(erros)
