@@ -1,0 +1,4 @@
+500 https://leis.alesc.sc.gov.br/html/2009/14675_2009_lei.html
+504 https://leis.alesc.sc.gov.br/ato-normativo/16618/documento
+200 https://leis.alesc.sc.gov.br/ato-normativo/16618
+200 https://leis.alesc.sc.gov.br/
