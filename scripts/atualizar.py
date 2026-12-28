@@ -609,6 +609,9 @@ def processar(norma: dict, estado: dict, html_local: Path | None = None) -> None
         except Exception as e:
             erros.append(f"descoberta em {norma['descobrir'].get('pagina')}: {e}")
     for fonte in fontes:
+        if not html_local and _falhas_seguidas.get(_site(fonte), 0) >= FALHAS_PARA_PULAR:
+            erros.append(f"{fonte}: não tentada (site fora do ar nesta coleta)")
+            continue
         candidatos: list[dict] = []
         for tentativa in range(1 if html_local else TENTATIVAS_POR_FONTE):
             if tentativa:
