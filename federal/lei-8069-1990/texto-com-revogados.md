@@ -2,7 +2,7 @@
 
 > Fonte oficial: https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm
 > Texto integral da compilação oficial. Trechos tachados (revogados ou com redação anterior) aparecem entre ~~ ~~.
-> Cópia para consulta. Não substitui o texto publicado no Diário Oficial.
+> Cópia para consulta. Não substitui a publicação oficial (Diário Oficial, DEOAB, DJe).
 
 ---
 
@@ -207,6 +207,8 @@ Art. 14. O Sistema Único de Saúde promoverá programas de assistência médica
 § 4 º A criança com necessidade de cuidados odontológicos especiais será atendida pelo Sistema Único de Saúde. (Incluído pela Lei nº 13.257, de 2016)
 
 § 5 ~~ º ~~ É obrigatória a aplicação a todas as crianças, nos seus primeiros dezoito meses de vida, de protocolo ou outro instrumento construído com a finalidade de facilitar a detecção, em consulta pediátrica de acompanhamento da criança, de risco para o seu desenvolvimento psíquico. (Incluído pela Lei nº 13.438, de 2017) (Vigência)
+
+§ 6º A prevenção do uso indiscriminado, desnecessário ou excessivo de psicofármacos em crianças e adolescentes inclui-se entre os temas a serem tratados nas campanhas de educação sanitária previstas no caput deste artigo. (Incluído pela Lei nº 15.450, de 2026) Vigência
 
 Art. 14-A. Incumbe ao poder público proporcionar assistência integral e multiprofissional à criança e ao adolescente dependentes químicos e/ou com problemas decorrentes do uso de drogas, com vistas à proteção de sua saúde física e mental e de seu bem-estar social, e promover campanhas de prevenção do uso de drogas lícitas e ilícitas. (Incluído pela Lei nº 15.243, de 2025)
 

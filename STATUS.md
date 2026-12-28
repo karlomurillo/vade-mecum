@@ -1,6 +1,6 @@
 # Situação da base
 
-Última execução: **28/12/2026 04:47** (horário de Brasília).
+Última execução: **28/12/2026 17:16** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
@@ -53,7 +53,7 @@
 | Lei nº 9.503/1997 — Código de Trânsito Brasileiro | `federal/lei-9503-1997` | OK | 2026-12-28 | 2026-12-05 | 391 |
 | Lei nº 5.478/1968 — Lei de Alimentos | `federal/lei-5478-1968` | OK | 2026-12-28 | 2026-12-05 | 29 |
 | Lei nº 11.804/2008 — Alimentos gravídicos | `federal/lei-11804-2008` | OK | 2026-12-28 | 2026-12-05 | 12 |
-| Lei nº 8.069/1990 — Estatuto da Criança e do Adolescente (ECA) | `federal/lei-8069-1990` | OK | 2026-12-28 | 2026-12-05 | 329 |
+| Lei nº 8.069/1990 — Estatuto da Criança e do Adolescente (ECA) | `federal/lei-8069-1990` | OK | 2026-12-28 | 2026-12-28 | 329 |
 | Lei nº 8.560/1992 — Investigação de paternidade | `federal/lei-8560-1992` | OK | 2026-12-28 | 2026-12-05 | 11 |
 | Lei nº 6.515/1977 — Lei do Divórcio | `federal/lei-6515-1977` | OK | 2026-12-28 | 2026-12-05 | 55 |
 | Lei nº 9.278/1996 — União estável | `federal/lei-9278-1996` | OK | 2026-12-28 | 2026-12-05 | 11 |
@@ -108,39 +108,39 @@
 | Provimento nº 149/2023 da Corregedoria Nacional de Justiça — Código Nacional de Normas da Corregedoria Nacional de Justiça — Foro Extrajudicial (CNN/CN/CNJ-Extra) | `cnj/provimento-149-2023` | OK | 2026-12-28 | 2026-12-09 | 928 |
 | Código de Normas da Corregedoria-Geral da Justiça de Santa Catarina — Foro Judicial — CNCGJ/SC, edição 2025 (Provimento CGJ n. 22/2025) com atualizações | `sc/tjsc-codigo-normas-judicial` | OK | 2026-12-28 | 2026-12-05 | 583 |
 | Código de Normas da Corregedoria-Geral do Foro Extrajudicial de Santa Catarina — versão consolidada mais recente publicada pelo TJSC | `sc/tjsc-codigo-normas-extrajudicial` | OK | 2026-12-28 | 2026-12-18 | 1458 |
-| Constituição do Estado de Santa Catarina de 1989 — CE/SC | `sc/sc-constituicao-1989` | ⚠️ ERRO | 2026-12-26 | 2026-12-11 | 261 |
-| Lei nº 6.745/1985 do Estado de Santa Catarina — Estatuto dos Servidores Públicos Civis do Estado de Santa Catarina | `sc/sc-lei-6745-1985` | ⚠️ ERRO | 2026-12-26 | 2026-12-05 | 177 |
-| Lei nº 17.292/2017 do Estado de Santa Catarina — Consolidação dos direitos das pessoas com deficiência (inclui reserva de vagas em concursos) | `sc/sc-lei-17292-2017` | ⚠️ ERRO | 2026-12-26 | 2026-12-05 | 200 |
-| Lei Complementar nº 755/2019 do Estado de Santa Catarina — Emolumentos dos serviços notariais e de registro | `sc/sc-lc-755-2019` | ⚠️ ERRO | 2026-12-26 | 2026-12-05 | 116 |
-| Lei nº 17.654/2018 do Estado de Santa Catarina — Taxa de Serviços Judiciais (TSJ) | `sc/sc-lei-17654-2018` | ⚠️ ERRO | 2026-12-26 | 2026-12-05 | 22 |
-| Lei nº 5.624/1979 do Estado de Santa Catarina — Código de Divisão e Organização Judiciárias do Estado | `sc/sc-lei-5624-1979` | ⚠️ ERRO | 2026-12-26 | 2026-12-05 | 466 |
-| Lei nº 13.136/2004 do Estado de Santa Catarina — ITCMD | `sc/sc-lei-13136-2004` | ⚠️ ERRO | 2026-12-26 | 2026-12-10 | 19 |
-| Lei nº 10.297/1996 do Estado de Santa Catarina — ICMS | `sc/sc-lei-10297-1996` | ⚠️ ERRO | 2026-12-26 | 2026-12-18 | 181 |
-| Lei nº 7.543/1988 do Estado de Santa Catarina — IPVA | `sc/sc-lei-7543-1988` | ⚠️ ERRO | 2026-12-26 | 2026-12-05 | 24 |
-| Lei Complementar nº 156/1997 do Estado de Santa Catarina — Regimento de Custas e Emolumentos — REVOGADA pela LC 755/2019; ainda rege os emolumentos de atos extrajudiciais anteriores à LC 755 (art. 101 da LC 755) | `sc/sc-lc-156-1997` | ⚠️ ERRO | 2026-12-26 | 2026-12-06 | 70 |
-| Lei Complementar nº 219/2001 do Estado de Santa Catarina — Tabelas de emolumentos — REVOGADA pela LC 755/2019; ainda rege os atos extrajudiciais anteriores à LC 755 (art. 101 da LC 755) | `sc/sc-lc-219-2001` | ⚠️ ERRO | 2026-12-26 | 2026-12-06 | 12 |
-| Lei nº 8.067/1990 do Estado de Santa Catarina — Fundo de Reaparelhamento da Justiça (FRJ) | `sc/sc-lei-8067-1990` | ⚠️ ERRO | 2026-12-26 | 2026-12-06 | 16 |
-| Lei Complementar nº 339/2006 do Estado de Santa Catarina — Divisão e Organização Judiciárias do Estado | `sc/sc-lc-339-2006` | ⚠️ ERRO | 2026-12-26 | 2026-12-06 | 82 |
-| Lei Complementar nº 367/2006 do Estado de Santa Catarina — Estatuto da Magistratura do Estado de Santa Catarina | `sc/sc-lc-367-2006` | ⚠️ ERRO | 2026-12-26 | 2026-12-06 | 139 |
-| Lei Complementar nº 575/2012 do Estado de Santa Catarina — Defensoria Pública do Estado de Santa Catarina | `sc/sc-lc-575-2012` | ⚠️ ERRO | 2026-12-26 | 2026-12-06 | 87 |
-| Lei Complementar nº 738/2019 do Estado de Santa Catarina — Lei Orgânica do Ministério Público de Santa Catarina | `sc/sc-lc-738-2019` | ⚠️ ERRO | 2026-12-26 | 2026-12-06 | 297 |
-| Lei Complementar nº 317/2005 do Estado de Santa Catarina — Lei Orgânica da Procuradoria-Geral do Estado | `sc/sc-lc-317-2005` | ⚠️ ERRO | 2026-12-26 | 2026-12-06 | 115 |
-| Lei Complementar nº 491/2010 do Estado de Santa Catarina — Estatuto Jurídico Disciplinar (processo administrativo disciplinar) da Administração Direta e Indireta | `sc/sc-lc-491-2010` | ⚠️ ERRO | 2026-12-26 | 2026-12-06 | 81 |
-| Lei Complementar nº 412/2008 do Estado de Santa Catarina — Regime Próprio de Previdência dos Servidores do Estado (RPPS/SC — IPREV) | `sc/sc-lc-412-2008` | ⚠️ ERRO | 2026-12-26 | 2026-12-17 | 103 |
-| Lei nº 6.844/1986 do Estado de Santa Catarina — Estatuto do Magistério Público Estadual | `sc/sc-lei-6844-1986` | ⚠️ ERRO | 2026-12-26 | 2026-12-06 | 184 |
-| Lei nº 6.843/1986 do Estado de Santa Catarina — Estatuto da Polícia Civil do Estado | `sc/sc-lei-6843-1986` | ⚠️ ERRO | 2026-12-26 | 2026-12-06 | 245 |
-| Lei nº 6.218/1983 do Estado de Santa Catarina — Estatuto dos Policiais Militares do Estado | `sc/sc-lei-6218-1983` | ⚠️ ERRO | 2026-12-26 | 2026-12-17 | 159 |
-| Lei nº 18.781/2023 do Estado de Santa Catarina — Suspensão dos prazos dos processos administrativos estaduais de 20 de dezembro a 20 de janeiro | `sc/sc-lei-18781-2023` | ⚠️ ERRO | 2026-12-26 | 2026-12-10 | 3 |
-| Lei nº 19.030/2024 do Estado de Santa Catarina — Contagem em dias úteis dos prazos dos processos administrativos estaduais | `sc/sc-lei-19030-2024` | ⚠️ ERRO | 2026-12-26 | 2026-12-10 | 3 |
-| Lei nº 3.938/1966 do Estado de Santa Catarina — Normas de legislação tributária estadual (inclui contencioso e dívida ativa) | `sc/sc-lei-3938-1966` | ⚠️ ERRO | 2026-12-26 | 2026-12-18 | 192 |
-| Lei nº 5.983/1981 do Estado de Santa Catarina — Infrações à legislação tributária e penalidades | `sc/sc-lei-5983-1981` | ⚠️ ERRO | 2026-12-26 | 2026-12-18 | 33 |
-| Lei nº 7.541/1988 do Estado de Santa Catarina — Taxas estaduais (inclui taxa judiciária e de serviços gerais) | `sc/sc-lei-7541-1988` | ⚠️ ERRO | 2026-12-26 | 2026-12-16 | 20 |
-| Lei Complementar nº 465/2009 do Estado de Santa Catarina — Tribunal Administrativo Tributário (processo administrativo tributário) | `sc/sc-lc-465-2009` | ⚠️ ERRO | 2026-12-26 | 2026-12-10 | 59 |
-| Lei nº 19.609/2025 do Estado de Santa Catarina — PROCON-SC e Fundo Estadual de Defesa do Consumidor | `sc/sc-lei-19609-2025` | ⚠️ ERRO | 2026-12-26 | 2026-12-16 | 32 |
-| Lei nº 14.675/2009 do Estado de Santa Catarina — Código Estadual do Meio Ambiente | `sc/sc-lei-14675-2009` | ⚠️ ERRO | 2026-12-26 | 2026-12-06 | 389 |
-| Lei nº 6.063/1982 do Estado de Santa Catarina — Parcelamento do solo urbano — REVOGADA pela Lei 17.492/2018 (art. 52) | `sc/sc-lei-6063-1982` | ⚠️ ERRO | 2026-12-26 | 2026-12-06 | 18 |
-| Lei nº 17.492/2018 do Estado de Santa Catarina — Responsabilidade territorial urbana, parcelamento do solo e novas modalidades urbanísticas | `sc/sc-lei-17492-2018` | ⚠️ ERRO | 2026-12-26 | 2026-12-06 | 44 |
-| Lei nº 6.320/1983 do Estado de Santa Catarina — Normas gerais de saúde (Código Sanitário estadual) | `sc/sc-lei-6320-1983` | ⚠️ ERRO | 2026-12-26 | 2026-12-06 | 76 |
+| Constituição do Estado de Santa Catarina de 1989 — CE/SC | `sc/sc-constituicao-1989` | OK | 2026-12-28 | 2026-12-11 | 261 |
+| Lei nº 6.745/1985 do Estado de Santa Catarina — Estatuto dos Servidores Públicos Civis do Estado de Santa Catarina | `sc/sc-lei-6745-1985` | OK | 2026-12-28 | 2026-12-05 | 177 |
+| Lei nº 17.292/2017 do Estado de Santa Catarina — Consolidação dos direitos das pessoas com deficiência (inclui reserva de vagas em concursos) | `sc/sc-lei-17292-2017` | OK | 2026-12-28 | 2026-12-05 | 200 |
+| Lei Complementar nº 755/2019 do Estado de Santa Catarina — Emolumentos dos serviços notariais e de registro | `sc/sc-lc-755-2019` | OK | 2026-12-28 | 2026-12-05 | 116 |
+| Lei nº 17.654/2018 do Estado de Santa Catarina — Taxa de Serviços Judiciais (TSJ) | `sc/sc-lei-17654-2018` | OK | 2026-12-28 | 2026-12-05 | 22 |
+| Lei nº 5.624/1979 do Estado de Santa Catarina — Código de Divisão e Organização Judiciárias do Estado | `sc/sc-lei-5624-1979` | OK | 2026-12-28 | 2026-12-05 | 466 |
+| Lei nº 13.136/2004 do Estado de Santa Catarina — ITCMD | `sc/sc-lei-13136-2004` | OK | 2026-12-28 | 2026-12-10 | 19 |
+| Lei nº 10.297/1996 do Estado de Santa Catarina — ICMS | `sc/sc-lei-10297-1996` | OK | 2026-12-28 | 2026-12-18 | 181 |
+| Lei nº 7.543/1988 do Estado de Santa Catarina — IPVA | `sc/sc-lei-7543-1988` | OK | 2026-12-28 | 2026-12-05 | 24 |
+| Lei Complementar nº 156/1997 do Estado de Santa Catarina — Regimento de Custas e Emolumentos — REVOGADA pela LC 755/2019; ainda rege os emolumentos de atos extrajudiciais anteriores à LC 755 (art. 101 da LC 755) | `sc/sc-lc-156-1997` | REVOGADA | 2026-12-28 | 2026-12-06 | 70 |
+| Lei Complementar nº 219/2001 do Estado de Santa Catarina — Tabelas de emolumentos — REVOGADA pela LC 755/2019; ainda rege os atos extrajudiciais anteriores à LC 755 (art. 101 da LC 755) | `sc/sc-lc-219-2001` | REVOGADA | 2026-12-28 | 2026-12-06 | 12 |
+| Lei nº 8.067/1990 do Estado de Santa Catarina — Fundo de Reaparelhamento da Justiça (FRJ) | `sc/sc-lei-8067-1990` | OK | 2026-12-28 | 2026-12-06 | 16 |
+| Lei Complementar nº 339/2006 do Estado de Santa Catarina — Divisão e Organização Judiciárias do Estado | `sc/sc-lc-339-2006` | OK | 2026-12-28 | 2026-12-06 | 82 |
+| Lei Complementar nº 367/2006 do Estado de Santa Catarina — Estatuto da Magistratura do Estado de Santa Catarina | `sc/sc-lc-367-2006` | OK | 2026-12-28 | 2026-12-06 | 139 |
+| Lei Complementar nº 575/2012 do Estado de Santa Catarina — Defensoria Pública do Estado de Santa Catarina | `sc/sc-lc-575-2012` | OK | 2026-12-28 | 2026-12-06 | 87 |
+| Lei Complementar nº 738/2019 do Estado de Santa Catarina — Lei Orgânica do Ministério Público de Santa Catarina | `sc/sc-lc-738-2019` | OK | 2026-12-28 | 2026-12-06 | 297 |
+| Lei Complementar nº 317/2005 do Estado de Santa Catarina — Lei Orgânica da Procuradoria-Geral do Estado | `sc/sc-lc-317-2005` | OK | 2026-12-28 | 2026-12-06 | 115 |
+| Lei Complementar nº 491/2010 do Estado de Santa Catarina — Estatuto Jurídico Disciplinar (processo administrativo disciplinar) da Administração Direta e Indireta | `sc/sc-lc-491-2010` | OK | 2026-12-28 | 2026-12-06 | 81 |
+| Lei Complementar nº 412/2008 do Estado de Santa Catarina — Regime Próprio de Previdência dos Servidores do Estado (RPPS/SC — IPREV) | `sc/sc-lc-412-2008` | OK | 2026-12-28 | 2026-12-17 | 103 |
+| Lei nº 6.844/1986 do Estado de Santa Catarina — Estatuto do Magistério Público Estadual | `sc/sc-lei-6844-1986` | OK | 2026-12-28 | 2026-12-06 | 184 |
+| Lei nº 6.843/1986 do Estado de Santa Catarina — Estatuto da Polícia Civil do Estado | `sc/sc-lei-6843-1986` | OK | 2026-12-28 | 2026-12-06 | 245 |
+| Lei nº 6.218/1983 do Estado de Santa Catarina — Estatuto dos Policiais Militares do Estado | `sc/sc-lei-6218-1983` | OK | 2026-12-28 | 2026-12-17 | 159 |
+| Lei nº 18.781/2023 do Estado de Santa Catarina — Suspensão dos prazos dos processos administrativos estaduais de 20 de dezembro a 20 de janeiro | `sc/sc-lei-18781-2023` | OK | 2026-12-28 | 2026-12-10 | 3 |
+| Lei nº 19.030/2024 do Estado de Santa Catarina — Contagem em dias úteis dos prazos dos processos administrativos estaduais | `sc/sc-lei-19030-2024` | OK | 2026-12-28 | 2026-12-10 | 3 |
+| Lei nº 3.938/1966 do Estado de Santa Catarina — Normas de legislação tributária estadual (inclui contencioso e dívida ativa) | `sc/sc-lei-3938-1966` | OK | 2026-12-28 | 2026-12-18 | 192 |
+| Lei nº 5.983/1981 do Estado de Santa Catarina — Infrações à legislação tributária e penalidades | `sc/sc-lei-5983-1981` | OK | 2026-12-28 | 2026-12-18 | 33 |
+| Lei nº 7.541/1988 do Estado de Santa Catarina — Taxas estaduais (inclui taxa judiciária e de serviços gerais) | `sc/sc-lei-7541-1988` | OK | 2026-12-28 | 2026-12-16 | 20 |
+| Lei Complementar nº 465/2009 do Estado de Santa Catarina — Tribunal Administrativo Tributário (processo administrativo tributário) | `sc/sc-lc-465-2009` | OK | 2026-12-28 | 2026-12-10 | 59 |
+| Lei nº 19.609/2025 do Estado de Santa Catarina — PROCON-SC e Fundo Estadual de Defesa do Consumidor | `sc/sc-lei-19609-2025` | OK | 2026-12-28 | 2026-12-16 | 32 |
+| Lei nº 14.675/2009 do Estado de Santa Catarina — Código Estadual do Meio Ambiente | `sc/sc-lei-14675-2009` | OK | 2026-12-28 | 2026-12-06 | 389 |
+| Lei nº 6.063/1982 do Estado de Santa Catarina — Parcelamento do solo urbano — REVOGADA pela Lei 17.492/2018 (art. 52) | `sc/sc-lei-6063-1982` | REVOGADA | 2026-12-28 | 2026-12-06 | 18 |
+| Lei nº 17.492/2018 do Estado de Santa Catarina — Responsabilidade territorial urbana, parcelamento do solo e novas modalidades urbanísticas | `sc/sc-lei-17492-2018` | OK | 2026-12-28 | 2026-12-06 | 44 |
+| Lei nº 6.320/1983 do Estado de Santa Catarina — Normas gerais de saúde (Código Sanitário estadual) | `sc/sc-lei-6320-1983` | OK | 2026-12-28 | 2026-12-06 | 76 |
 | Lei Complementar nº 620/2022 do Município de Joinville — Plano Diretor de Desenvolvimento Sustentável (PDDS) | `joinville/joinville-lc-620-2022` | OK | 2026-12-28 | 2026-12-05 | 150 |
 | Lei Complementar nº 470/2017 do Município de Joinville — Lei de Ordenamento Territorial (LOT) — texto da lei, sem os anexos | `joinville/joinville-lc-470-2017` | OK | 2026-12-28 | 2026-12-05 | 113 |
 | Lei Complementar nº 336/2011 do Município de Joinville — Estudo Prévio de Impacto de Vizinhança (EIV) | `joinville/joinville-lc-336-2011` | OK | 2026-12-28 | 2026-12-05 | 12 |
@@ -149,39 +149,3 @@
 | Lei nº 1.715/1979 do Município de Joinville — Código Tributário Municipal — compilação do leis.org | `joinville/joinville-lei-1715-1979` | OK (compilação do leis.org salva à mão em 28/12/2026) | 2026-12-28 | 2026-12-28 | 124 |
 | Lei Complementar nº 155/2003 do Município de Joinville — ISSQN e lista de serviços — compilação do leis.org | `joinville/joinville-lc-155-2003` | OK (compilação do leis.org salva à mão em 28/12/2026) | 2026-12-28 | 2026-12-28 | 53 |
 | Lei Complementar nº 266/2008 do Município de Joinville — Estatuto dos Servidores Públicos — compilação do leis.org | `joinville/joinville-lc-266-2008` | OK (compilação do leis.org salva à mão em 28/12/2026) | 2026-12-28 | 2026-12-28 | 240 |
-
-## Erros da última execução
-
-- `sc-constituicao-1989`: https://leis.alesc.sc.gov.br/ato-normativo/legislativo/52785: falha ao baixar https://leis.alesc.sc.gov.br/ato-normativo/52785/documento: HTTP 504
-- `sc-lei-6745-1985`: https://leis.alesc.sc.gov.br/html/1985/6745_1985_lei.html: falha ao baixar https://leis.alesc.sc.gov.br/html/1985/6745_1985_lei.html: HTTP 500
-- `sc-lei-17292-2017`: https://leis.alesc.sc.gov.br/html/2017/17292_2017_lei.html: falha ao baixar https://leis.alesc.sc.gov.br/html/2017/17292_2017_lei.html: HTTP 500
-- `sc-lc-755-2019`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-17654-2018`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-5624-1979`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-13136-2004`: https://leis.alesc.sc.gov.br/html/2004/13136_2004_lei.html: não tentada (site fora do ar nesta coleta) | https://legislacao.sef.sc.gov.br/html/Leis/2004/Lei_04_13136.htm: falha ao baixar https://legislacao.sef.sc.gov.br/html/Leis/2004/Lei_04_13136.htm: HTTPSConnectionPool(host='legislacao.sef.sc.gov.br', port=443): Max retries exceeded with url: /html/Leis/2004/Lei_04_13136.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='legislacao.sef.sc.gov.br', port=443) at 0x7f47ed3fa900>, 'Connection to legislacao.sef.sc.gov.br timed out. (connect timeout=90)'))
-- `sc-lei-10297-1996`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-7543-1988`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lc-156-1997`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lc-219-2001`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-8067-1990`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lc-339-2006`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lc-367-2006`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lc-575-2012`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lc-738-2019`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lc-317-2005`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lc-491-2010`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lc-412-2008`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-6844-1986`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-6843-1986`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-6218-1983`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-18781-2023`: https://leis.alesc.sc.gov.br/html/2023/18781_2023_lei.html: não tentada (site fora do ar nesta coleta) | https://legislacao.sef.sc.gov.br/html/Leis/2023/Lei_23_18781.htm: falha ao baixar https://legislacao.sef.sc.gov.br/html/Leis/2023/Lei_23_18781.htm: HTTPSConnectionPool(host='legislacao.sef.sc.gov.br', port=443): Max retries exceeded with url: /html/Leis/2023/Lei_23_18781.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='legislacao.sef.sc.gov.br', port=443) at 0x7f47ed3f9f40>, 'Connection to legislacao.sef.sc.gov.br timed out. (connect timeout=90)'))
-- `sc-lei-19030-2024`: https://leis.alesc.sc.gov.br/html/2024/19030_2024_lei.html: não tentada (site fora do ar nesta coleta) | https://legislacao.sef.sc.gov.br/html/Leis/2024/lei_24_19030.htm: falha ao baixar https://legislacao.sef.sc.gov.br/html/Leis/2024/lei_24_19030.htm: HTTPSConnectionPool(host='legislacao.sef.sc.gov.br', port=443): Max retries exceeded with url: /html/Leis/2024/lei_24_19030.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='legislacao.sef.sc.gov.br', port=443) at 0x7f47ed3f94f0>, 'Connection to legislacao.sef.sc.gov.br timed out. (connect timeout=90)'))
-- `sc-lei-3938-1966`: não tentada nesta coleta: legislacao.sef.sc.gov.br, leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-5983-1981`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-7541-1988`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lc-465-2009`: não tentada nesta coleta: legislacao.sef.sc.gov.br, leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-19609-2025`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-14675-2009`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-6063-1982`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-17492-2018`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-6320-1983`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido

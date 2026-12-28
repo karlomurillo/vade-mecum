@@ -3,6 +3,7 @@
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
 ## 2026-12-28
+- **Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente (ECA))** — texto vigente alterado em: art. 14.
 - **Lei Complementar nº 266/2008 do Município de Joinville (Estatuto dos Servidores Públicos — compilação do leis.org)** — incluída na base (compilação do leis.org salva à mão em 28/12/2026).
 - **Lei Complementar nº 155/2003 do Município de Joinville (ISSQN e lista de serviços — compilação do leis.org)** — incluída na base (compilação do leis.org salva à mão em 28/12/2026).
 - **Lei nº 1.715/1979 do Município de Joinville (Código Tributário Municipal — compilação do leis.org)** — incluída na base (compilação do leis.org salva à mão em 28/12/2026).
