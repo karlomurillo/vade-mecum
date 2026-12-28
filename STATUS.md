@@ -1,6 +1,6 @@
 # Situação da base
 
-Última execução: **28/12/2026 04:14** (horário de Brasília).
+Última execução: **28/12/2026 04:47** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
@@ -152,13 +152,13 @@
 
 ## Erros da última execução
 
-- `sc-constituicao-1989`: https://leis.alesc.sc.gov.br/ato-normativo/legislativo/52785: texto curto demais (870 caracteres)
+- `sc-constituicao-1989`: https://leis.alesc.sc.gov.br/ato-normativo/legislativo/52785: falha ao baixar https://leis.alesc.sc.gov.br/ato-normativo/52785/documento: HTTP 504
 - `sc-lei-6745-1985`: https://leis.alesc.sc.gov.br/html/1985/6745_1985_lei.html: falha ao baixar https://leis.alesc.sc.gov.br/html/1985/6745_1985_lei.html: HTTP 500
 - `sc-lei-17292-2017`: https://leis.alesc.sc.gov.br/html/2017/17292_2017_lei.html: falha ao baixar https://leis.alesc.sc.gov.br/html/2017/17292_2017_lei.html: HTTP 500
 - `sc-lc-755-2019`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
 - `sc-lei-17654-2018`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
 - `sc-lei-5624-1979`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-13136-2004`: https://leis.alesc.sc.gov.br/html/2004/13136_2004_lei.html: falha ao baixar https://leis.alesc.sc.gov.br/html/2004/13136_2004_lei.html: HTTP 500 | https://legislacao.sef.sc.gov.br/html/Leis/2004/Lei_04_13136.htm: falha ao baixar https://legislacao.sef.sc.gov.br/html/Leis/2004/Lei_04_13136.htm: HTTPSConnectionPool(host='legislacao.sef.sc.gov.br', port=443): Max retries exceeded with url: /html/Leis/2004/Lei_04_13136.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='legislacao.sef.sc.gov.br', port=443) at 0x7f6fea006cc0>, 'Connection to legislacao.sef.sc.gov.br timed out. (connect timeout=90)'))
+- `sc-lei-13136-2004`: https://leis.alesc.sc.gov.br/html/2004/13136_2004_lei.html: não tentada (site fora do ar nesta coleta) | https://legislacao.sef.sc.gov.br/html/Leis/2004/Lei_04_13136.htm: falha ao baixar https://legislacao.sef.sc.gov.br/html/Leis/2004/Lei_04_13136.htm: HTTPSConnectionPool(host='legislacao.sef.sc.gov.br', port=443): Max retries exceeded with url: /html/Leis/2004/Lei_04_13136.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='legislacao.sef.sc.gov.br', port=443) at 0x7f47ed3fa900>, 'Connection to legislacao.sef.sc.gov.br timed out. (connect timeout=90)'))
 - `sc-lei-10297-1996`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
 - `sc-lei-7543-1988`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
 - `sc-lc-156-1997`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
@@ -174,8 +174,8 @@
 - `sc-lei-6844-1986`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
 - `sc-lei-6843-1986`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
 - `sc-lei-6218-1983`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
-- `sc-lei-18781-2023`: https://leis.alesc.sc.gov.br/html/2023/18781_2023_lei.html: falha ao baixar https://leis.alesc.sc.gov.br/html/2023/18781_2023_lei.html: HTTP 500 | https://legislacao.sef.sc.gov.br/html/Leis/2023/Lei_23_18781.htm: falha ao baixar https://legislacao.sef.sc.gov.br/html/Leis/2023/Lei_23_18781.htm: HTTPSConnectionPool(host='legislacao.sef.sc.gov.br', port=443): Max retries exceeded with url: /html/Leis/2023/Lei_23_18781.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='legislacao.sef.sc.gov.br', port=443) at 0x7f6fea007e60>, 'Connection to legislacao.sef.sc.gov.br timed out. (connect timeout=90)'))
-- `sc-lei-19030-2024`: https://leis.alesc.sc.gov.br/html/2024/19030_2024_lei.html: falha ao baixar https://leis.alesc.sc.gov.br/html/2024/19030_2024_lei.html: HTTP 500 | https://legislacao.sef.sc.gov.br/html/Leis/2024/lei_24_19030.htm: falha ao baixar https://legislacao.sef.sc.gov.br/html/Leis/2024/lei_24_19030.htm: HTTPSConnectionPool(host='legislacao.sef.sc.gov.br', port=443): Max retries exceeded with url: /html/Leis/2024/lei_24_19030.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='legislacao.sef.sc.gov.br', port=443) at 0x7f6fea4b9130>, 'Connection to legislacao.sef.sc.gov.br timed out. (connect timeout=90)'))
+- `sc-lei-18781-2023`: https://leis.alesc.sc.gov.br/html/2023/18781_2023_lei.html: não tentada (site fora do ar nesta coleta) | https://legislacao.sef.sc.gov.br/html/Leis/2023/Lei_23_18781.htm: falha ao baixar https://legislacao.sef.sc.gov.br/html/Leis/2023/Lei_23_18781.htm: HTTPSConnectionPool(host='legislacao.sef.sc.gov.br', port=443): Max retries exceeded with url: /html/Leis/2023/Lei_23_18781.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='legislacao.sef.sc.gov.br', port=443) at 0x7f47ed3f9f40>, 'Connection to legislacao.sef.sc.gov.br timed out. (connect timeout=90)'))
+- `sc-lei-19030-2024`: https://leis.alesc.sc.gov.br/html/2024/19030_2024_lei.html: não tentada (site fora do ar nesta coleta) | https://legislacao.sef.sc.gov.br/html/Leis/2024/lei_24_19030.htm: falha ao baixar https://legislacao.sef.sc.gov.br/html/Leis/2024/lei_24_19030.htm: HTTPSConnectionPool(host='legislacao.sef.sc.gov.br', port=443): Max retries exceeded with url: /html/Leis/2024/lei_24_19030.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='legislacao.sef.sc.gov.br', port=443) at 0x7f47ed3f94f0>, 'Connection to legislacao.sef.sc.gov.br timed out. (connect timeout=90)'))
 - `sc-lei-3938-1966`: não tentada nesta coleta: legislacao.sef.sc.gov.br, leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
 - `sc-lei-5983-1981`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
 - `sc-lei-7541-1988`: não tentada nesta coleta: leis.alesc.sc.gov.br falhou em 3 normas seguidas (site provavelmente fora do ar); o texto guardado foi mantido
