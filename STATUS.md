@@ -1,6 +1,6 @@
 # Situação da base
 
-Última execução: **29/12/2026 00:26** (horário de Brasília).
+Última execução: **29/12/2026 14:30** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
@@ -37,7 +37,7 @@
 | Decreto nº 13.135/2026 — Serviço de Atendimento ao Consumidor (SAC) — substituiu o Decreto nº 11.034/2022 | `federal/decreto-13135-2026` | OK | 2026-12-29 | 2026-12-05 | 25 |
 | Lei nº 9.656/1998 — Planos de saúde | `federal/lei-9656-1998` | OK | 2026-12-29 | 2026-12-05 | 58 |
 | Lei nº 10.741/2003 — Estatuto da Pessoa Idosa | `federal/lei-10741-2003` | OK | 2026-12-29 | 2026-12-15 | 118 |
-| Lei nº 13.146/2015 — Estatuto da Pessoa com Deficiência | `federal/lei-13146-2015` | OK | 2026-12-29 | 2026-12-05 | 131 |
+| Lei nº 13.146/2015 — Estatuto da Pessoa com Deficiência | `federal/lei-13146-2015` | OK | 2026-12-29 | 2026-12-29 | 131 |
 | Lei nº 8.137/1990 — Crimes contra a ordem tributária, econômica e as relações de consumo | `federal/lei-8137-1990` | OK | 2026-12-29 | 2026-12-05 | 23 |
 | Lei nº 6.015/1973 — Lei de Registros Públicos | `federal/lei-6015-1973` | OK | 2026-12-29 | 2026-12-05 | 321 |
 | Lei nº 8.935/1994 — Lei dos Notários e Registradores | `federal/lei-8935-1994` | OK | 2026-12-29 | 2026-12-05 | 58 |
@@ -92,17 +92,17 @@
 | Lei nº 13.988/2020 — Transação tributária | `federal/lei-13988-2020` | OK | 2026-12-29 | 2026-12-05 | 38 |
 | Lei nº 8.397/1992 — Medida cautelar fiscal | `federal/lei-8397-1992` | OK | 2026-12-29 | 2026-12-05 | 20 |
 | Lei nº 9.430/1996 — Legislação tributária federal | `federal/lei-9430-1996` | OK | 2026-12-29 | 2026-12-05 | 103 |
-| Decreto-Lei nº 5.452/1943 — Consolidação das Leis do Trabalho (CLT) | `federal/dl-5452-1943` | OK | 2026-12-29 | 2026-12-09 | 1016 |
+| Decreto-Lei nº 5.452/1943 — Consolidação das Leis do Trabalho (CLT) | `federal/dl-5452-1943` | OK | 2026-12-29 | 2026-12-29 | 1029 |
 | Lei nº 605/1949 — Repouso semanal remunerado | `federal/lei-605-1949` | OK | 2026-12-29 | 2026-12-05 | 16 |
 | Lei nº 9.029/1995 — Práticas discriminatórias na relação de trabalho | `federal/lei-9029-1995` | OK | 2026-12-29 | 2026-12-05 | 6 |
 | Lei nº 8.036/1990 — FGTS | `federal/lei-8036-1990` | OK | 2026-12-29 | 2026-12-05 | 49 |
 | Lei nº 7.998/1990 — Seguro-desemprego | `federal/lei-7998-1990` | OK | 2026-12-29 | 2026-12-05 | 45 |
 | Lei nº 8.213/1991 — Planos de Benefícios da Previdência Social | `federal/lei-8213-1991` | OK | 2026-12-29 | 2026-12-05 | 183 |
-| Lei nº 8.212/1991 — Organização e custeio da Seguridade Social | `federal/lei-8212-1991` | OK | 2026-12-29 | 2026-12-05 | 119 |
+| Lei nº 8.212/1991 — Organização e custeio da Seguridade Social | `federal/lei-8212-1991` | OK | 2026-12-29 | 2026-12-29 | 120 |
 | Lei nº 6.019/1974 — Trabalho temporário e terceirização | `federal/lei-6019-1974` | OK | 2026-12-29 | 2026-12-05 | 30 |
 | Lei Complementar nº 150/2015 — Contrato de trabalho doméstico | `federal/lc-150-2015` | OK | 2026-12-29 | 2026-12-05 | 48 |
 | Decreto-Lei nº 2.848/1940 — Código Penal | `federal/dl-2848-1940` | OK | 2026-12-29 | 2026-12-09 | 429 |
-| Decreto-Lei nº 3.689/1941 — Código de Processo Penal | `federal/dl-3689-1941` | OK | 2026-12-29 | 2026-12-05 | 846 |
+| Decreto-Lei nº 3.689/1941 — Código de Processo Penal | `federal/dl-3689-1941` | OK | 2026-12-29 | 2026-12-29 | 846 |
 | Regulamento Geral do Estatuto da Advocacia e da OAB — Conselho Federal da OAB — texto consolidado | `oab/regulamento-geral-eaoab` | OK | 2026-12-29 | 2026-12-05 | 182 |
 | Resolução nº 02/2015 do Conselho Federal da OAB — Código de Ética e Disciplina da OAB — texto consolidado | `oab/codigo-etica-disciplina-oab` | OK | 2026-12-29 | 2026-12-05 | 86 |
 | Provimento nº 149/2023 da Corregedoria Nacional de Justiça — Código Nacional de Normas da Corregedoria Nacional de Justiça — Foro Extrajudicial (CNN/CN/CNJ-Extra) | `cnj/provimento-149-2023` | OK | 2026-12-29 | 2026-12-09 | 928 |

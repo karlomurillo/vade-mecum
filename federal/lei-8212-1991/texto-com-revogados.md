@@ -2,7 +2,7 @@
 
 > Fonte oficial: https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm
 > Texto integral da compilação oficial. Trechos tachados (revogados ou com redação anterior) aparecem entre ~~ ~~.
-> Cópia para consulta. Não substitui o texto publicado no Diário Oficial.
+> Cópia para consulta. Não substitui a publicação oficial (Diário Oficial, DEOAB, DJe).
 
 ---
 
@@ -705,6 +705,10 @@ II - 10% (dez por cento) sobre o lucro líquido do período-base, antes da provi
 § 1º No caso das instituições citadas no § 1º do art. 22 desta Lei, a alíquota da contribuição prevista no inciso II é de 15% (quinze por cento). 11
 
 § 2º O disposto neste artigo não se aplica às pessoas de que trata o art. 25.
+
+Art. 23-A. A contribuição a cargo da empresa, em substituição à prevista no inciso I do caput do art. 22 desta Lei, corresponderá a 10% (dez por cento) para o contrato de primeiro emprego, previsto no Capítulo V do Título III da Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943. (Incluído pela Lei nº 15.601, de 2026)
+
+Parágrafo único. A contribuição de que trata este artigo será calculada sobre o total das remunerações pagas, devidas ou creditadas a qualquer título, durante o mês, aos segurados empregados na modalidade contratual referida neste artigo. (Incluído pela Lei nº 15.601, de 2026)
 
 CAPÍTULO V
 

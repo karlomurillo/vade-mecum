@@ -252,7 +252,7 @@ IX - serviços projetados para prevenir a ocorrência e o desenvolvimento de def
 
 X - promoção de estratégias de capacitação permanente das equipes que atuam no SUS, em todos os níveis de atenção, no atendimento à pessoa com deficiência, bem como orientação a seus atendentes pessoais;
 
-XI - oferta de órteses, próteses, meios auxiliares de locomoção, medicamentos, insumos e fórmulas nutricionais, conforme as normas vigentes do Ministério da Saúde.
+XI – oferta de órteses, próteses, meios auxiliares de locomoção, medicamentos, insumos, fórmulas nutricionais e cordão de fita com desenhos de girassóis para a identificação de pessoas com deficiências ocultas, conforme as normas vigentes do Ministério da Saúde. (Redação dada pela Lei nº 15.602, de 2026)
 
 § 5º As diretrizes deste artigo aplicam-se também às instituições privadas que participem de forma complementar do SUS ou que recebam recursos públicos para sua manutenção.
 

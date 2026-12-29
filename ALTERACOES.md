@@ -2,6 +2,12 @@
 
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
+## 2026-12-29
+- **Decreto-Lei nº 3.689/1941 (Código de Processo Penal)** — texto vigente alterado em: art. 664.
+- **Lei nº 8.212/1991 (Organização e custeio da Seguridade Social)** — texto vigente alterado em: art. 23, art. 23-A (incluído).
+- **Decreto-Lei nº 5.452/1943 (Consolidação das Leis do Trabalho (CLT))** — texto vigente alterado em: art. 441-O, art. 441-A (incluído), art. 441-B (incluído), art. 441-C (incluído), art. 441-D (incluído), art. 441-E (incluído), art. 441-F (incluído), art. 441-G (incluído), art. 441-H (incluído), art. 441-I (incluído), art. 441-J (incluído), art. 441-K (incluído), art. 441-L (incluído), art. 441-M (incluído).
+- **Lei nº 13.146/2015 (Estatuto da Pessoa com Deficiência)** — texto vigente alterado em: art. 18.
+
 ## 2026-12-28
 - **Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente (ECA))** — texto vigente alterado em: art. 14.
 - **Lei Complementar nº 266/2008 do Município de Joinville (Estatuto dos Servidores Públicos — compilação do leis.org)** — incluída na base (compilação do leis.org salva à mão em 28/12/2026).

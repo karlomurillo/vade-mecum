@@ -4086,7 +4086,13 @@ Art. 663. As diligências do artigo anterior não serão ordenadas, se o preside
 
 Art. 664. Recebidas as informações, ou dispensadas, o habeas corpus será julgado na primeira sessão, podendo, entretanto, adiar-se o julgamento para a sessão seguinte.
 
-Parágrafo único. A decisão será tomada por maioria de votos. Havendo empate, se o presidente não tiver tomado parte na votação, proferirá voto de desempate; no caso contrário, prevalecerá a decisão mais favorável ao paciente.
+Parágrafo único. (Revogado). (Redação dada pela Lei nº 15.605, de 2026)
+
+§ 1º Se o impetrante o requerer na impetração, será intimado da data do julgamento do habeas corpus, no qual ser-lhe-á assegurada a sustentação oral. (Incluído pela Lei nº 15.605, de 2026)
+
+§ 2º Caberá sustentação oral no agravo interno interposto contra decisão monocrática que extinguir o habeas corpus ou lhe negar seguimento, ainda que tenha sido analisada a hipótese do § 2º do art. 654 deste Código. (Incluído pela Lei nº 15.605, de 2026)
+
+§ 3º Aplicar-se-á ao julgamento do habeas corpus e do agravo interno interposto contra decisão monocrática que o extinguir ou lhe negar seguimento o previsto no art. 937 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil). (Incluído pela Lei nº 15.605, de 2026)
 
 Art. 665. O secretário do tribunal lavrará a ordem que, assinada pelo presidente do tribunal, câmara ou turma, será dirigida, por ofício ou telegrama, ao detentor, ao carcereiro ou autoridade que exercer ou ameaçar exercer o constrangimento.
 

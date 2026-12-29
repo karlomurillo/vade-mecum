@@ -2692,6 +2692,85 @@ Art. 440 - Contra os menores de 18 (dezoito) anos não corre nenhum prazo de pre
 
 Art. 441 - O quadro a que se refere o item I do art. 405 será revisto bienalmente. (Redação dada pelo Decreto-lei nº 229, de 28.2.1967)
 
+CAPÍTULO V
+(Incluído pela Lei nº 15.601, de 2026)
+
+DO CONTRATO DE PRIMEIRO EMPREGO
+
+Art. 441-A. Poderá ser contratada por meio do contrato de primeiro emprego pessoa com idade entre 18 (dezoito) e 29 (vinte e nove) anos que não tenha vínculo formal de emprego anterior e: (Incluído pela Lei nº 15.601, de 2026)
+
+I – esteja regularmente matriculada em curso de educação superior, de educação profissional e tecnológica ou de educação de jovens e adultos; (Incluído pela Lei nº 15.601, de 2026)
+
+II – tenha concluído o ensino superior ou a educação profissional e tecnológica; ou (Incluído pela Lei nº 15.601, de 2026)
+
+III – não tenha concluído o ensino superior ou a educação profissional e tecnológica e esteja fora da sala de aula. (Incluído pela Lei nº 15.601, de 2026)
+
+§ 1º Na hipótese prevista no inciso III do caput deste artigo, após obter o primeiro emprego, o trabalhador terá o prazo de 2 (dois) meses para apresentar a matrícula escolar e retornar efetivamente à escola, sob pena de a empresa perder os benefícios de que trata este Capítulo. (Incluído pela Lei nº 15.601, de 2026)
+
+§ 2º Para fins de caracterização do vínculo formal de emprego, não serão considerados os vínculos laborais estabelecidos nos casos de: (Incluído pela Lei nº 15.601, de 2026)
+
+I – contrato de experiência; (Incluído pela Lei nº 15.601, de 2026)
+
+II – trabalho intermitente; e (Incluído pela Lei nº 15.601, de 2026)
+
+III – trabalho avulso. (Incluído pela Lei nº 15.601, de 2026)
+
+Art. 441-B. A contratação de trabalhadores na modalidade de contrato de primeiro emprego deverá ser realizada exclusivamente para novos postos de trabalho e ter como referência a média de empregados registrados na folha de pagamento entre os meses de janeiro e dezembro do ano imediatamente anterior ao da contratação. (Incluído pela Lei nº 15.601, de 2026)
+
+§ 1º A média prevista no caput deste artigo não considerará o número de empregados contratados nos termos deste Capítulo. (Incluído pela Lei nº 15.601, de 2026)
+
+§ 2º A média de empregados encontrada na forma prevista no caput deste artigo deverá ser mantida durante o ano civil seguinte ao da base de cálculo. (Incluído pela Lei nº 15.601, de 2026)
+
+Art. 441-C. A contratação total de trabalhadores na modalidade de primeiro emprego fica limitada a 10% (dez por cento) do total de empregados da empresa, considerada a média do total de empregados registrados na folha de pagamento entre os meses de janeiro e dezembro do ano imediatamente anterior ao da contratação. (Incluído pela Lei nº 15.601, de 2026)
+
+§ 1º As empresas com até 10 (dez) empregados ficam autorizadas a contratar até 1 (um) empregado na modalidade de primeiro emprego. (Incluído pela Lei nº 15.601, de 2026)
+
+§ 2º As empresas com 11 (onze) a 20 (vinte) empregados ficam autorizadas a contratar até 2 (dois) empregados na modalidade de primeiro emprego. (Incluído pela Lei nº 15.601, de 2026)
+
+§ 3º Para verificação do limite de contratações na modalidade de primeiro emprego previsto no caput deste artigo, deve ser computada como unidade a fração igual ou superior a 0,5 (cinco décimos) e desprezada a fração inferior a esse valor. (Incluído pela Lei nº 15.601, de 2026)
+
+Art. 441-D. O contrato de primeiro emprego é contrato por prazo determinado, com vigência mínima de 6 (seis) meses e máxima de até 24 (vinte e quatro) meses. (Incluído pela Lei nº 15.601, de 2026)
+
+§ 1º O contrato de primeiro emprego poderá ser renovado até 3 (três) vezes, observado o limite máximo de vigência previsto no caput deste artigo para a soma das contratações. (Incluído pela Lei nº 15.601, de 2026)
+
+§ 2º Ao final do prazo previsto no caput deste artigo, ou a qualquer momento durante a vigência do contrato, o empregador poderá, após o mútuo consentimento do empregado, converter o contrato de primeiro emprego em contrato por prazo indeterminado. (Incluído pela Lei nº 15.601, de 2026)
+
+§ 3º A conversão em contrato por prazo indeterminado prevista no § 2º deste artigo não ensejará qualquer devolução dos valores referentes aos benefícios previstos neste Capítulo. (Incluído pela Lei nº 15.601, de 2026)
+
+Art. 441-E. A duração da jornada de trabalho para os contratos previstos neste Capítulo será de, no máximo, 8 (oito) horas diárias e 44 (quarenta e quatro) horas semanais, admitida a redução em acordo individual ou coletivo de trabalho ou em razão de legislação especial. (Incluído pela Lei nº 15.601, de 2026)
+
+§ 1º A jornada de trabalho prevista no caput deste artigo poderá ser acrescida de horas extras, não superiores a 2 (duas) horas diárias, desde que estabelecido por acordo individual, convenção coletiva ou acordo coletivo de trabalho. (Incluído pela Lei nº 15.601, de 2026)
+
+§ 2º Poderá ser adotado o regime de compensação de jornada por convenção coletiva ou acordo coletivo de trabalho, conforme disposto no inciso XIII do caput do art. 7º da Constituição Federal. (Incluído pela Lei nº 15.601, de 2026)
+
+§ 3º A compensação no regime de banco de horas deverá ocorrer no período máximo de 6 (seis) meses. (Incluído pela Lei nº 15.601, de 2026)
+
+Art. 441-F. A alíquota do depósito do Fundo de Garantia do Tempo de Serviço (FGTS) para o contrato de primeiro emprego será de: (Incluído pela Lei nº 15.601, de 2026)
+
+I – 2% (dois por cento), para microempresa; (Incluído pela Lei nº 15.601, de 2026)
+
+II – 4% (quatro por cento), para empresa de pequeno porte, entidade sem fins lucrativos, entidade filantrópica, associação ou sindicato; e (Incluído pela Lei nº 15.601, de 2026)
+
+III – 6% (seis por cento), para as demais empresas. (Incluído pela Lei nº 15.601, de 2026)
+
+Art. 441-G. A contribuição social a cargo da empresa destinada à seguridade social será diferenciada para o empregador do contrato de primeiro emprego, conforme disposto no § 9º do art. 195 da Constituição Federal, e deverá ser equivalente a 10% (dez por cento), nos termos do art. 23-A da Lei nº 8.212, de 24 de julho de 1991 (Lei Orgânica da Seguridade Social). (Incluído pela Lei nº 15.601, de 2026)
+
+Parágrafo único. Os microempreendedores individuais e as empresas optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional) não estarão sujeitos à redução de alíquota da contribuição social prevista no caput deste artigo. (Incluído pela Lei nº 15.601, de 2026)
+
+Art. 441-H. Na hipótese de extinção do contrato de primeiro emprego, serão devidas a indenização sobre o saldo do FGTS e demais verbas trabalhistas, calculadas na forma da legislação aplicável. (Incluído pela Lei nº 15.601, de 2026)
+
+Parágrafo único. Não se aplicará aos contratos de primeiro emprego a indenização prevista no art. 479, hipótese em que se aplicará a cláusula assecuratória do direito recíproco de rescisão prevista no art. 481 desta Consolidação. (Incluído pela Lei nº 15.601, de 2026)
+
+Art. 441-I. O contrato de primeiro emprego não deverá ser rescindido caso a interrupção do curso seja seguida de imediata matrícula em outro curso em até 2 (dois) meses, observada a duração máxima do contrato, nos termos do art. 441-D desta Consolidação. (Incluído pela Lei nº 15.601, de 2026)
+
+Art. 441-J. Ato do Poder Executivo disciplinará outras hipóteses de rescisão do contrato de primeiro emprego por desempenho insuficiente, falta disciplinar grave e ausência injustificada aos cursos de que trata o caput do art. 441-A desta Consolidação. (Incluído pela Lei nº 15.601, de 2026)
+
+Art. 441-K. O contrato de primeiro emprego não poderá ser acordado para a prestação de trabalho intermitente previsto nos arts. 443 e 452-A desta Consolidação. (Incluído pela Lei nº 15.601, de 2026)
+
+Art. 441-L. Os trabalhadores de que trata o art. 7º desta Consolidação não poderão ser contratados por meio do contrato de primeiro emprego. (Incluído pela Lei nº 15.601, de 2026)
+
+Art. 441-M. Compete ao Ministério do Trabalho e Emprego coordenar, executar, monitorar, fiscalizar, avaliar e editar normas complementares relativas ao contrato de primeiro emprego. (Incluído pela Lei nº 15.601, de 2026)
+
 TÍTULO IV
 
 DO CONTRATO INDIVIDUAL DO TRABALHO
