@@ -2,7 +2,7 @@
 
 > Fonte oficial: https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
 > Texto integral da compilação oficial. Trechos tachados (revogados ou com redação anterior) aparecem entre ~~ ~~.
-> Cópia para consulta. Não substitui o texto publicado no Diário Oficial.
+> Cópia para consulta. Não substitui a publicação oficial (Diário Oficial, DEOAB, DJe).
 
 ---
 
@@ -925,6 +925,8 @@ Art. 67-E. O motorista profissional é responsável por controlar e registrar o 
 § 3º O equipamento eletrônico ou registrador deverá funcionar de forma independente de qualquer interferência do condutor, quanto aos dados registrados. (Incluído pela Lei nº 13.103, de 2015) (Vigência)
 
 § 4º A guarda, a preservação e a exatidão das informações contidas no equipamento registrador instantâneo inalterável de velocidade e de tempo são de responsabilidade do condutor. (Incluído pela Lei nº 13.103, de 2015) (Vigência)
+
+Art. 67-F. Os padrões de segurança e de saúde dos motoristas profissionais, em relação às características construtivas e técnicas dos veículos por eles conduzidos, terão por parâmetro as especificações dos fabricantes, de acordo com o homologado pela autoridade competente, preservadas as demais normas de segurança e saúde no trabalho. (Incluído pela Lei nº 15.618, de 2026)
 
 CAPÍTULO IV
 DOS PEDESTRES E CONDUTORES DE VEÍCULOS NÃO MOTORIZADOS

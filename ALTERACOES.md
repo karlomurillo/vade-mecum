@@ -2,6 +2,12 @@
 
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
+## 2026-12-30
+- **Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente (ECA))** — texto vigente alterado em: art. 208.
+- **Lei nº 9.503/1997 (Código de Trânsito Brasileiro)** — texto vigente alterado em: art. 67-E, art. 67-F (incluído).
+- **Lei nº 13.146/2015 (Estatuto da Pessoa com Deficiência)** — texto vigente alterado em: art. 10-A (incluído).
+- **Lei nº 10.741/2003 (Estatuto da Pessoa Idosa)** — texto vigente alterado em: art. 46-A (incluído).
+
 ## 2026-12-29
 - **Decreto-Lei nº 3.689/1941 (Código de Processo Penal)** — texto vigente alterado em: art. 664.
 - **Lei nº 8.212/1991 (Organização e custeio da Seguridade Social)** — texto vigente alterado em: art. 23, art. 23-A (incluído).

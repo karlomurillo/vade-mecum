@@ -2350,6 +2350,8 @@ XI - de políticas e programas integrados de atendimento à criança e ao adoles
 
 § 3º A notificação a que se refere o § 2º deste artigo será imediatamente comunicada ao Cadastro Nacional de Pessoas Desaparecidas e ao Cadastro Nacional de Crianças e Adolescentes Desaparecidos, que deverão ser prontamente atualizados a cada nova informação. (Incluído pela Lei nº 14.548, de 2023)
 
+§ 4º A notificação de que trata o § 2º deste artigo deverá ser repassada também às empresas de telefonia móvel, que enviarão alerta imediato e gratuito aos usuários da região do desaparecimento, nos termos da Lei nº 13.812, de 16 de março de 2019. (Incluído pela Lei nº 15.619, de 2026)
+
 Art. 209. As ações previstas neste Capítulo serão propostas no foro do local onde ocorreu ou deva ocorrer a ação ou omissão, cujo juízo terá competência absoluta para processar a causa, ressalvadas a competência da Justiça Federal e a competência originária dos tribunais superiores.
 
 Art. 210. Para as ações cíveis fundadas em interesses coletivos ou difusos, consideram-se legitimados concorrentemente:

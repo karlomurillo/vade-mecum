@@ -341,6 +341,10 @@ Disposições Gerais
 
 Art. 46. A política de atendimento à pessoa idosa far-se-á por meio do conjunto articulado de ações governamentais e não governamentais da União, dos Estados, do Distrito Federal e dos Municípios. (Redação dada pela Lei nº 14.423, de 2022)
 
+Art. 46-A. A investigação do desaparecimento de pessoa idosa será realizada imediatamente após notificação aos órgãos competentes, que deverão comunicar o fato aos portos, aeroportos, Polícia Rodoviária e companhias de transporte interestaduais e internacionais, fornecendo-lhes todos os dados necessários à identificação da pessoa idosa desaparecida. (Incluído pela Lei nº 15.619, de 2026)
+
+Parágrafo único. A notificação de que trata o caput deste artigo deverá ser repassada também às empresas de telefonia móvel, que enviarão alerta imediato e gratuito aos usuários da região do desaparecimento, nos termos da Lei nº 13.812, de 16 de março de 2019. (Incluído pela Lei nº 15.619, de 2026)
+
 Art. 47. São linhas de ação da política de atendimento:
 
 I – políticas sociais básicas, previstas na Lei nº 8.842, de 4 de janeiro de 1994;
