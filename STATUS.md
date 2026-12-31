@@ -1,6 +1,6 @@
 # Situação da base
 
-Última execução: **30/12/2026 14:13** (horário de Brasília).
+Última execução: **30/12/2026 22:36** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
@@ -106,8 +106,8 @@
 | Regulamento Geral do Estatuto da Advocacia e da OAB — Conselho Federal da OAB — texto consolidado | `oab/regulamento-geral-eaoab` | OK | 2026-12-30 | 2026-12-05 | 182 |
 | Resolução nº 02/2015 do Conselho Federal da OAB — Código de Ética e Disciplina da OAB — texto consolidado | `oab/codigo-etica-disciplina-oab` | OK | 2026-12-30 | 2026-12-05 | 86 |
 | Provimento nº 149/2023 da Corregedoria Nacional de Justiça — Código Nacional de Normas da Corregedoria Nacional de Justiça — Foro Extrajudicial (CNN/CN/CNJ-Extra) | `cnj/provimento-149-2023` | OK | 2026-12-30 | 2026-12-09 | 928 |
-| Código de Normas da Corregedoria-Geral da Justiça de Santa Catarina — Foro Judicial — CNCGJ/SC, edição 2025 (Provimento CGJ n. 22/2025) com atualizações | `sc/tjsc-codigo-normas-judicial` | ⚠️ ERRO | 2026-12-29 | 2026-12-05 | 583 |
-| Código de Normas da Corregedoria-Geral do Foro Extrajudicial de Santa Catarina — versão consolidada mais recente publicada pelo TJSC | `sc/tjsc-codigo-normas-extrajudicial` | ⚠️ ERRO | 2026-12-29 | 2026-12-18 | 1458 |
+| Código de Normas da Corregedoria-Geral da Justiça de Santa Catarina — Foro Judicial — CNCGJ/SC, edição 2025 (Provimento CGJ n. 22/2025) com atualizações | `sc/tjsc-codigo-normas-judicial` | OK | 2026-12-30 | 2026-12-05 | 583 |
+| Código de Normas da Corregedoria-Geral do Foro Extrajudicial de Santa Catarina — versão consolidada mais recente publicada pelo TJSC | `sc/tjsc-codigo-normas-extrajudicial` | OK | 2026-12-30 | 2026-12-18 | 1458 |
 | Constituição do Estado de Santa Catarina de 1989 — CE/SC | `sc/sc-constituicao-1989` | OK | 2026-12-30 | 2026-12-11 | 261 |
 | Lei nº 6.745/1985 do Estado de Santa Catarina — Estatuto dos Servidores Públicos Civis do Estado de Santa Catarina | `sc/sc-lei-6745-1985` | OK | 2026-12-30 | 2026-12-05 | 177 |
 | Lei nº 17.292/2017 do Estado de Santa Catarina — Consolidação dos direitos das pessoas com deficiência (inclui reserva de vagas em concursos) | `sc/sc-lei-17292-2017` | OK | 2026-12-30 | 2026-12-05 | 200 |
@@ -149,8 +149,3 @@
 | Lei nº 1.715/1979 do Município de Joinville — Código Tributário Municipal — compilação do leis.org | `joinville/joinville-lei-1715-1979` | OK (compilação do leis.org salva à mão em 28/12/2026) | 2026-12-28 | 2026-12-28 | 124 |
 | Lei Complementar nº 155/2003 do Município de Joinville — ISSQN e lista de serviços — compilação do leis.org | `joinville/joinville-lc-155-2003` | OK (compilação do leis.org salva à mão em 28/12/2026) | 2026-12-28 | 2026-12-28 | 53 |
 | Lei Complementar nº 266/2008 do Município de Joinville — Estatuto dos Servidores Públicos — compilação do leis.org | `joinville/joinville-lc-266-2008` | OK (compilação do leis.org salva à mão em 28/12/2026) | 2026-12-28 | 2026-12-28 | 240 |
-
-## Erros da última execução
-
-- `tjsc-codigo-normas-judicial`: https://www.tjsc.jus.br/documents/d/corregedoria-geral-da-justica/codigo_normas_judicial_atualizado: HTTP 404 (página inexistente)
-- `tjsc-codigo-normas-extrajudicial`: https://www.tjsc.jus.br/documents/d/extrajudicial/codigo_normas_extrajudicial_provimenton-61_2026-_atualizadoem_18_dezembro_-pdf: HTTP 404 (página inexistente)
