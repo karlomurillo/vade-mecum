@@ -2,6 +2,11 @@
 
 Registro automático, do mais recente para o mais antigo. O conteúdo exato de cada mudança fica no histórico do Git (botão *History* de cada arquivo no GitHub).
 
+## 2027-01-01
+- **Lei Complementar nº 123/2006 (Estatuto da Microempresa e da Empresa de Pequeno Porte)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 18, art. 18-A, art. 21, art. 33, art. 38-B.
+- **Lei Complementar nº 214, de 16 de janeiro de 2025 (Regulamentação da Reforma Tributária (IBS, CBS e IS))** — texto vigente alterado em: art. 10, art. 10-A (incluído), art. 12, art. 80, art. 170, art. 170-A (incluído), art. 283, art. 284, art. 287.
+- **Constituição da República Federativa do Brasil de 1988 (CF/88)** — texto vigente alterado em: (cabeçalho/preâmbulo), art. 37, art. 146, art. 153, art. 156-A, art. 195, art. 225, art. 239.
+
 ## 2026-12-30
 - **Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente (ECA))** — texto vigente alterado em: art. 208.
 - **Lei nº 9.503/1997 (Código de Trânsito Brasileiro)** — texto vigente alterado em: art. 67-E, art. 67-F (incluído).

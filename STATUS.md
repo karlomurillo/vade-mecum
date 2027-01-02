@@ -1,14 +1,14 @@
 # Situação da base
 
-Última execução: **01/01/2027 14:39** (horário de Brasília).
+Última execução: **01/01/2027 22:55** (horário de Brasília).
 
 | Norma | Pasta | Situação | Última coleta OK | Última alteração | Artigos |
 |---|---|---|---|---|---|
-| Constituição da República Federativa do Brasil de 1988 — CF/88 | `federal/constituicao-1988` | OK | 2027-01-01 | 2026-12-16 | 434 |
+| Constituição da República Federativa do Brasil de 1988 — CF/88 | `federal/constituicao-1988` | OK | 2027-01-01 | 2027-01-01 | 434 |
 | Lei nº 10.406, de 10 de janeiro de 2002 — Código Civil | `federal/lei-10406-2002` | OK | 2027-01-01 | 2026-12-10 | 2083 |
 | Lei nº 13.105, de 16 de março de 2015 — Código de Processo Civil | `federal/lei-13105-2015` | OK | 2027-01-01 | 2026-12-04 | 1074 |
 | Lei nº 8.245, de 18 de outubro de 1991 — Lei do Inquilinato | `federal/lei-8245-1991` | OK | 2027-01-01 | 2026-12-04 | 91 |
-| Lei Complementar nº 214, de 16 de janeiro de 2025 — Regulamentação da Reforma Tributária (IBS, CBS e IS) | `federal/lc-214-2025` | OK | 2027-01-01 | 2026-12-18 | 580 |
+| Lei Complementar nº 214, de 16 de janeiro de 2025 — Regulamentação da Reforma Tributária (IBS, CBS e IS) | `federal/lc-214-2025` | OK | 2027-01-01 | 2027-01-01 | 582 |
 | Lei nº 11.196, de 21 de novembro de 2005 — Lei do Bem | `federal/lei-11196-2005` | OK | 2027-01-01 | 2026-12-04 | 153 |
 | Lei nº 12.846, de 1º de agosto de 2013 — Lei Anticorrupção | `federal/lei-12846-2013` | OK | 2027-01-01 | 2026-12-04 | 31 |
 | Decreto-Lei nº 4.657/1942 — Lei de Introdução às Normas do Direito Brasileiro (LINDB) | `federal/dl-4657-1942` | OK | 2027-01-01 | 2026-12-05 | 30 |
@@ -61,7 +61,7 @@
 | Lei nº 12.318/2010 — Alienação parental | `federal/lei-12318-2010` | OK | 2027-01-01 | 2026-12-05 | 12 |
 | Lei nº 6.404/1976 — Lei das Sociedades por Ações | `federal/lei-6404-1976` | OK | 2027-01-01 | 2026-12-05 | 312 |
 | Lei nº 8.934/1994 — Registro Público de Empresas Mercantis | `federal/lei-8934-1994` | OK | 2027-01-01 | 2026-12-05 | 71 |
-| Lei Complementar nº 123/2006 — Estatuto da Microempresa e da Empresa de Pequeno Porte | `federal/lc-123-2006` | OK | 2027-01-01 | 2026-12-05 | 135 |
+| Lei Complementar nº 123/2006 — Estatuto da Microempresa e da Empresa de Pequeno Porte | `federal/lc-123-2006` | OK | 2027-01-01 | 2027-01-01 | 135 |
 | Lei nº 11.101/2005 — Recuperação judicial e falência | `federal/lei-11101-2005` | OK | 2027-01-01 | 2026-12-05 | 261 |
 | Lei nº 13.874/2019 — Lei da Liberdade Econômica | `federal/lei-13874-2019` | OK | 2027-01-01 | 2026-12-05 | 21 |
 | Lei nº 5.764/1971 — Lei das Cooperativas | `federal/lei-5764-1971` | OK | 2027-01-01 | 2026-12-05 | 119 |

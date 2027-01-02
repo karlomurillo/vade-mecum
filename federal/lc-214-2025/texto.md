@@ -372,6 +372,24 @@ c) caso os valores das antecipações sejam superiores aos definitivos, observar
 
 § 7º O regulamento estabelecerá hipóteses em que, observado o prazo máximo de 5 (cinco) dias entre o pagamento antecipado e a data do fornecimento, as antecipações de que trata a alínea “a” do inciso I do § 4º deste artigo poderão constar como débitos no período de apuração do fornecimento. (Incluído pela Lei Complementar nº 227, de 2026)
 
+Art. 10-A. Nas operações de transporte aéreo regular de passageiros, a alíquota aplicável ao IBS e à CBS será aquela vigente na data da confirmação da emissão do bilhete de passagem aérea, ainda que haja pagamento antecipado, integral ou parcial, e independentemente da data do início do transporte, vedada a exigência de complementação ou restituição exclusivamente em razão de alterações supervenientes das alíquotas. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+§ 1º Para fins do disposto no caput: (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+I – considera-se data da confirmação da emissão do bilhete a data da emissão do documento fiscal eletrônico que corresponda ao pagamento; (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+II – a alíquota vigente é aquela aplicável à operação na data de que trata o inciso I, consideradas as reduções de alíquotas previstas nesta Lei Complementar, cuja alteração superveniente também não enseja complementação ou restituição; e (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+III – não se aplica o disposto no item 2 da alínea ‘a’ do inciso II do § 4º do art. 10 desta Lei Complementar. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+§ 2º Na remarcação, reemissão, substituição ou reacomodação, permanece aplicável ao valor originalmente cobrado a alíquota de que trata o caput. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+§ 3º Os valores adicionais cobrados após a data de que trata o caput, inclusive diferença tarifária, multas e serviços acessórios, sujeitam-se, quando tributáveis, à alíquota vigente na data da respectiva cobrança, observado o disposto no inciso II do § 1º deste artigo. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+§ 4º No cancelamento, total ou parcial, e nos demais ajustes de preço por motivo diverso de alteração de alíquota, observar-se-á o disposto no § 5º do art. 10, no § 7º do art. 12 e no art. 17 desta Lei Complementar, considerada a alíquota de que trata o caput. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+§ 5º Quando o preço estiver expresso em moeda estrangeira, a conversão de que trata o § 5º do art. 12 desta Lei Complementar será feita pela taxa de câmbio da data de que trata o caput e, quanto aos valores adicionais de que trata o § 3º deste artigo, pela taxa da data da respectiva cobrança. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
 Seção IV
 
 Do Local da Operação
@@ -534,7 +552,7 @@ IV - operação entre partes relacionadas, nos termos do inciso IV do caput do a
 
 § 7º A base de cálculo relativa à devolução ou ao cancelamento será a mesma utilizada na operação original.
 
-§ 8º No transporte internacional de passageiros, caso os trechos de ida e volta sejam vendidos em conjunto, a base de cálculo será a metade do valor cobrado.
+§ 8º No transporte internacional de passageiros, caso os trechos de ida e volta sejam vendidos em conjunto, a base de cálculo será a metade do valor cobrado, ressalvada a hipótese de reciprocidade de que trata o inciso III do § 1º do art. 80. (Redação dada pela Lei Complementar nº 242, de 2026) Vigência
 
 § 9º Nas aquisições de energia elétrica realizadas de forma multilateral, a base de cálculo é o valor da liquidação financeira apurada pela Câmara de Comercialização de Energia Elétrica, observada a participação proporcional dos estabelecimentos do agente ou de seus representados. (Incluído pela Lei Complementar nº 227, de 2026)
 
@@ -1949,6 +1967,8 @@ n) arrendamento mercantil operacional ou locação de contêineres;
 o) instalação e montagem de mercadorias exportadas; e
 
 p) treinamento para uso de mercadorias exportadas.
+
+III – o transporte internacional de passageiros, em sua totalidade, desde que observada a reciprocidade pelo país de destino final. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
 
 § 1º-A. Considera-se consumo no exterior de serviço ou de bem imaterial, inclusive direitos, o fornecimento: (Incluído pela Lei Complementar nº 227, de 2026)
 
@@ -3408,21 +3428,21 @@ c) associação ou cooperativa que congrega exclusivamente as pessoas de que tra
 
 III - destinação final ambientalmente adequada: destinação de resíduos sólidos para reutilização, reciclagem, compostagem e recuperação, bem como, na forma do regulamento, outras destinações admitidas pelos órgãos competentes, entre elas a disposição final.
 
-§ 2º Os créditos presumidos de que trata o caput deste artigo somente poderão ser utilizados para dedução, respectivamente, do valor do IBS e da CBS devidos pelo contribuinte e serão calculados mediante aplicação dos seguintes percentuais sobre o valor da aquisição registrado em documento admitido pela administração tributária na forma do regulamento:
+§ 2º Os créditos presumidos de que trata o caput deste artigo somente poderão ser utilizados para dedução, respectivamente, do valor do IBS e da CBS devidos pelo contribuinte, e serão calculados sobre o valor da aquisição registrado em documento admitido pela administração tributária na forma do regulamento, mediante aplicação dos seguintes percentuais: (Redação dada pela Lei Complementar nº 242, de 2026) Vigência
 
-I - para o crédito presumido de IBS:
+I – para o crédito presumido de IBS: (Redação dada pela Lei Complementar nº 242, de 2026) Vigência
 
-a) em 2029, 1,3% (um inteiro e três décimos por cento);
+a) em 2029, 1,7% (um inteiro e sete décimos por cento); (Redação dada pela Lei Complementar nº 242, de 2026) Vigência
 
-b) em 2030, 2,6% (dois inteiros e seis décimos por cento);
+b) em 2030, 3,4% (três inteiros e quatro décimos por cento); (Redação dada pela Lei Complementar nº 242, de 2026) Vigência
 
-c) em 2031, 3,9% (três inteiros e nove décimos por cento);
+c) em 2031, 5,1% (cinco inteiros e um décimo por cento); (Redação dada pela Lei Complementar nº 242, de 2026) Vigência
 
-d) em 2032, 5,2% (cinco inteiros e dois décimos por cento);
+d) em 2032, 6,8% (seis inteiros e oito décimos por cento); (Redação dada pela Lei Complementar nº 242, de 2026) Vigência
 
-e) a partir de 2033, 13% (treze por cento); e
+e) a partir de 2033, 17% (dezessete por cento); e (Redação dada pela Lei Complementar nº 242, de 2026) Vigência
 
-II - para o crédito presumido de CBS, 7% (sete por cento).
+II – para o crédito presumido de CBS, 9,5% (nove inteiros e cinco décimos por cento) a partir de 2027. (Redação dada pela Lei Complementar nº 242, de 2026) Vigência
 
 § 3º Os créditos presumidos de IBS e de CBS de que trata o caput deste artigo não serão concedidos às aquisições de:
 
@@ -3443,6 +3463,34 @@ VII - lâmpadas fluorescentes, de vapor de sódio e mercúrio e de luz mista; e
 VIII - sucata de cobre.
 
 § 4º Não se aplica o disposto no inciso VI do § 3º deste artigo às aquisições de óleo lubrificante usado ou contaminado por rerrefinador ou coletor autorizado pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) a realizar a coleta, ficando permitida a concessão de créditos presumidos de IBS e de CBS conforme o disposto neste Capítulo.
+
+Art. 170-A. Fica diferido o recolhimento do IBS e da CBS no fornecimento, para contribuinte do IBS e da CBS sujeito ao regime regular, de resíduos sólidos, conforme definidos no inciso I do § 1º do art. 170 desta Lei Complementar, bem como no fornecimento de serviços de coleta, triagem, transporte e logística reversa desses resíduos, quando fornecidos por coletores incentivados de que trata o inciso II do § 1º do art. 170 desta Lei Complementar. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+§ 1º O diferimento de que trata o caput deste artigo aplica-se exclusivamente à operação realizada por coletores incentivados, não se estendendo às operações subsequentes de fornecimento do mesmo resíduo sólido ou dos serviços mencionados no caput, as quais se sujeitam à tributação regular do IBS e da CBS. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+§ 2º Os valores do IBS e da CBS diferidos nos termos do caput deste artigo deverão ser registrados pelo contribuinte em campos próprios do documento fiscal que acobertar a operação. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+§ 3º O diferimento nas operações referidas no caput deste artigo encerra-se quando: (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+I – a operação subsequente: (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+a) não esteja alcançada pelo diferimento, por não se tratar de fornecimento realizado por coletor incentivado, nos termos do inciso II do § 1º do art. 170 desta Lei Complementar; ou (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+b) seja isenta ou não tributada, inclusive em razão de suspensão do pagamento, ou sujeita à alíquota zero; ou (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+II – a operação seja realizada sem emissão do documento fiscal. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+§ 4º Nas hipóteses do inciso I do § 3º: (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+I – o fornecedor do resíduo sólido ou dos serviços mencionados no caput fica dispensado do recolhimento de IBS e CBS; e (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+II – o adquirente do resíduo sólido ou do serviço, conforme o caso, deverá recolher, mediante ajuste nas apurações do IBS e da CBS do período em que ocorrer o encerramento, os valores do IBS e da CBS diferidos, calculados com base nas alíquotas vigentes na data da ocorrência do fato gerador da operação diferida.(Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+§ 5º É dispensado o recolhimento do IBS e da CBS a que se refere o inciso II do § 4º deste artigo caso seja permitida a apropriação de créditos pelo adquirente do resíduo sólido ou do serviço, nos termos previstos nos arts. 47 a 56 desta Lei Complementar. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+§ 6º O disposto no caput deste artigo não se aplica ao fornecimento dos resíduos referidos no § 3º do art. 170 desta Lei Complementar, ressalvada a hipótese de que trata o § 4º do referido artigo. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+§ 7º O disposto neste artigo aplica-se às sociedades cooperativas referidas nas alíneas ‘b’ e ‘c’ do inciso II do § 1º do art. 170, inclusive as optantes pelo regime específico de que trata o art. 271, ambos desta Lei Complementar. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
 
 CAPÍTULO X
 
@@ -5110,6 +5158,8 @@ Art. 282. Ficam permitidas a apropriação e a utilização de créditos de IBS 
 
 Art. 283. Fica vedada a apropriação de créditos de IBS e de CBS pelo adquirente dos serviços de hotelaria, parques de diversão e parques temáticos.
 
+Parágrafo único. O disposto no caput deste artigo e no art. 57 desta Lei Complementar não se aplica aos serviços de hotelaria adquiridos por empresa de transporte aéreo para a acomodação de tripulantes e de passageiros a que esteja obrigada por legislação específica. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
 Seção III
 
 Do Transporte Coletivo de Passageiros Rodoviário Intermunicipal e Interestadual, Ferroviário, Hidroviário e Aéreo Regional e Do Transporte de Carga Aéreo Regional
@@ -5140,13 +5190,15 @@ VI - transporte hidroviário de passageiros o serviço de deslocamento de pessoa
 
 VII - transporte de caráter urbano, semiurbano e metropolitano o definido conforme o disposto nos incisos IV a VI do parágrafo único do art. 157 desta Lei Complementar, com itinerários e preços fixados pelo poder público; e
 
-VIII - transporte aéreo regional a aviação doméstica com voos com origem ou destino na Amazônia Legal ou em capitais regionais, centros sub-regionais, centros de zona ou centros locais, assim definidos pelo IBGE, e na forma regulamentada pelo Ministério de Portos e Aeroportos.
+VIII – transporte aéreo regional a aviação doméstica de passageiros e de carga prestada por empresa aérea cuja oferta de voos com origem ou destino na Amazônia Legal, na Região Nordeste ou em capitais regionais, centros sub-regionais, centros de zona ou centros locais, assim definidos pelo IBGE, corresponda a parcela predominante da capacidade doméstica ofertada, conforme critérios de aferição estabelecidos pelo Ministério de Portos e Aeroportos. (Redação dada pela Lei Complementar nº 242, de 2026) Vigência
 
-§ 2º Ficam permitidas a apropriação e a utilização de créditos de IBS e de CBS para os adquirentes dos serviços de transporte, obedecido o disposto nos arts. 47 a 56 desta Lei Complementar.
+§ 2º São permitidas a apropriação e a utilização de créditos de IBS e de CBS para os adquirentes dos serviços de transporte, obedecido o disposto nos arts. 47 a 56 desta Lei Complementar, exceto no caso de transporte aéreo regional de passageiros de que trata o inciso VIII do § 1º deste artigo, que observará o disposto no § 2º do art. 287. (Redação dada pela Lei Complementar nº 242, de 2026) Vigência
 
-§ 3º As rotas previstas no inciso VIII do § 1º serão definidas por ato conjunto do Comitê Geral do IBS e do Ministro de Estado da Fazenda, com base em classificação da Agência Nacional de Aviação Civil (ANAC), vedada a exclusão de rotas em prazo inferior a 2 (dois) anos de sua inclusão.
+§ 3º Ato conjunto do CGIBS e da RFB estabelecerá as empresas aéreas que prestam transporte aéreo regional, observada a regulamentação prevista no inciso VIII do § 1º deste artigo, vedada a exclusão em prazo inferior a 2 (dois) anos. (Redação dada pela Lei Complementar nº 242, de 2026) Vigência
 
 § 4º O regime específico de que tratam os incisos I a III do caput aplica-se apenas ao transporte público coletivo de passageiros, assim entendido como aquele sob regime de autorização, permissão ou concessão pública.
+
+§ 5º A regulamentação de que trata o inciso VIII do § 1º deste artigo poderá ser diferenciada para a empresa aérea que inicie a prestação do serviço após a data de publicação da referida regulamentação, pelo prazo de até 5 (cinco) anos, contado do início da prestação. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
 
 Art. 285. Em relação aos serviços de transporte público coletivo de passageiros ferroviário e hidroviário de caráter urbano, semiurbano e metropolitano:
 
@@ -5161,6 +5213,10 @@ Art. 286. Em relação aos serviços de transporte coletivo de passageiros rodov
 Parágrafo único. Ficam permitidas a apropriação e a utilização de créditos de IBS e de CBS nas aquisições de bens e serviços pelos fornecedores dos serviços de transporte de que trata este artigo sujeitos ao regime regular do IBS e da CBS, observado o disposto nos arts. 47 a 56 desta Lei Complementar.
 
 Art. 287. Ficam reduzidas em 40% (quarenta por cento) as alíquotas do IBS e da CBS incidentes sobre o fornecimento do serviço de transporte aéreo regional coletivo de passageiros ou de carga.
+
+§ 1º A redução de alíquotas de que trata o caput aplica-se à totalidade da malha aérea doméstica da empresa aérea que atenda ao disposto no inciso VIII do § 1º do art. 284 desta Lei Complementar. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
+
+§ 2º É vedada a apropriação de créditos de IBS e de CBS pelo adquirente dos serviços de transporte aéreo de passageiros sujeitos à redução de alíquotas de que trata este artigo. (Incluído pela Lei Complementar nº 242, de 2026) Vigência
 
 Seção IV
 

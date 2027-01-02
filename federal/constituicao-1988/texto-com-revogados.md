@@ -22,8 +22,6 @@ Vide Emenda Constitucional nº 107, de 2020
 
 (Vide Emenda Constitucional nº 132, de 2023) Vigência
 
-(Vide Emenda Constitucional nº 132, de 2023) Vigência
-
 Emendas Constitucionais
 
 Emendas Constitucionais de Revisão
@@ -1311,6 +1309,10 @@ III - a remuneração do pessoal. (Incluído pela Emenda Constitucional nº 19, 
 § 15. É vedada a complementação de aposentadorias de servidores públicos e de pensões por morte a seus dependentes que não seja decorrente do disposto nos §§ 14 a 16 do art. 40 ou que não seja prevista em lei que extinga regime próprio de previdência social. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
 § 16. Os órgãos e entidades da administração pública, individual ou conjuntamente, devem realizar avaliação das políticas públicas, inclusive com divulgação do objeto a ser avaliado e dos resultados alcançados, na forma da lei. (Incluído pela Emenda Constitucional nº 109, de 2021)
+
+§ 17. Lei complementar estabelecerá normas gerais aplicáveis às administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios, dispondo sobre deveres, direitos e garantias dos servidores das carreiras de que trata o inciso XXII do caput. (Incluído pela Emenda Constitucional nº 132, de 2023) Vigência
+
+§ 18. Para os fins do disposto no inciso XI do caput deste artigo, os servidores de carreira das administrações tributárias dos Estados, do Distrito Federal e dos Municípios sujeitam-se ao limite aplicável aos servidores da União. (Incluído pela Emenda Constitucional nº 132, de 2023) Vigência
 
 § 19. Os órgãos e entidades da administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios poderão instituir, na forma da lei, centros de serviços compartilhados para a gestão unificada de atividades administrativas e de apoio operacional, admitida a cooperação interfederativa e entre Poderes, com vistas à obtenção de economia de escala e eficiência do gasto público. (Incluído pela Emenda Constitucional nº 143, de 2026)
 
@@ -3658,7 +3660,7 @@ b) obrigação, lançamento, crédito, prescrição e decadência tributários;
 
 c) adequado tratamento tributário ao ato cooperativo praticado pelas sociedades cooperativas, inclusive em relação aos tributos previstos nos arts. 156-A e 195, V; (Redação dada pela Emenda Constitucional nº 132, de 2023)
 
-d) definição de tratamento diferenciado e favorecido para as microempresas e para as empresas de pequeno porte, inclusive regimes especiais ou simplificados no caso dos impostos previstos nos arts. 155, II, e 156-A, das contribuições sociais previstas no art. 195, I e V, e § 12 e da contribuição a que se refere o art. 239. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+d) definição de tratamento diferenciado e favorecido para as microempresas e para as empresas de pequeno porte, inclusive regimes especiais ou simplificados no caso dos impostos previstos nos arts. 155, II, e 156-A e das contribuições previstas no art. 195, I e V. (Redação dada pela Emenda Constitucional nº 132, de 2023) Vigência
 
 § 1º A lei complementar de que trata o inciso III, d, também poderá instituir um regime único de arrecadação dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios, observado que: (Incluído pela Emenda Constitucional nº 132, de 2023)
 
@@ -3816,7 +3818,7 @@ III - renda e proventos de qualquer natureza;
 
 IV - produtos industrializados;
 
-V - operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários;
+V - operações de crédito e câmbio ou relativas a títulos ou valores mobiliários; (Redação dada pela Emenda Constitucional nº 132, de 2023) Vigência
 
 VI - propriedade territorial rural;
 
@@ -4094,7 +4096,7 @@ VII - será cobrado pelo somatório das alíquotas do Estado e do Município de 
 
 VIII - será não cumulativo, compensando-se o imposto devido pelo contribuinte com o montante cobrado sobre todas as operações nas quais seja adquirente de bem material ou imaterial, inclusive direito, ou de serviço, excetuadas exclusivamente as consideradas de uso ou consumo pessoal especificadas em lei complementar e as hipóteses previstas nesta Constituição; (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-IX - não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, e 195, I, "b", IV e V, e da contribuição para o Programa de Integração Social de que trata o art. 239; (Incluído pela Emenda Constitucional nº 132, de 2023)
+IX - não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, e 195, V; (Redação dada pela Emenda Constitucional nº 132, de 2023) Vigência
 
 X - não será objeto de concessão de incentivos e benefícios financeiros ou fiscais relativos ao imposto ou de regimes específicos, diferenciados ou favorecidos de tributação, excetuadas as hipóteses previstas nesta Constituição; (Incluído pela Emenda Constitucional nº 132, de 2023)
 
@@ -5274,7 +5276,7 @@ V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emen
 
 § 8º O produtor, o parceiro, o meeiro e o arrendatário rurais e o pescador artesanal, bem como os respectivos cônjuges, que exerçam suas atividades em regime de economia familiar, sem empregados permanentes, contribuirão para a seguridade social mediante a aplicação de uma alíquota sobre o resultado da comercialização da produção e farão jus aos benefícios nos termos da lei. (Redação dada pela Emenda Constitucional nº 20, de 1998)
 
-§ 9º As contribuições sociais previstas no inciso I do caput deste artigo poderão ter alíquotas diferenciadas em razão da atividade econômica, da utilização intensiva de mão de obra, do porte da empresa ou da condição estrutural do mercado de trabalho, sendo também autorizada a adoção de bases de cálculo diferenciadas apenas no caso das alíneas "b" e "c" do inciso I do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+§ 9º As contribuições sociais previstas no inciso I do caput deste artigo poderão ter alíquotas diferenciadas em razão da atividade econômica, da utilização intensiva de mão de obra, do porte da empresa ou da condição estrutural do mercado de trabalho, sendo também autorizada a adoção de bases de cálculo diferenciadas apenas no caso da alínea "c" do inciso I do caput. (Redação dada pela Emenda Constitucional nº 132, de 2023) Vigência
 
 § 10. A lei definirá os critérios de transferência de recursos para o sistema único de saúde e ações de assistência social da União para os Estados, o Distrito Federal e os Municípios, e dos Estados para os Municípios, observada a respectiva contrapartida de recursos. (Incluído pela Emenda Constitucional nº 20, de 1998)
 
@@ -5290,7 +5292,13 @@ V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emen
 
 § 16. Aplica-se à contribuição prevista no inciso V do caput o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-§ 19. A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º. (Incluído pela Emenda Constitucional nº 132, de 2023)
+§ 17. A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos impostos previstos nos arts. 153, VIII, e 156-A. (Redação dada pela Emenda Constitucional nº 132, de 2023) Vigência
+
+§ 19. A devolução de que trata o § 18: (Redação dada pela Emenda Constitucional nº 132, de 2023) Vigência
+
+I - não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º; (Incluído pela Emenda Constitucional nº 132, de 2023) Vigência
+
+II - não integrará a base de cálculo para fins do disposto no art. 239. (Incluído pela Emenda Constitucional nº 132, de 2023) Vigência
 
 § 20. Fica autorizada a dedução de rendas e despesas específicas para fins de cômputo de renda mínima elegível para a concessão do benefício de que trata o inciso V do caput do art. 203 desta Constituição, exclusivamente na forma da lei. (Incluído pela Emenda Constitucional nº 143, de 2026)
 
@@ -5952,7 +5960,7 @@ VII - proteger a fauna e a flora, vedadas, na forma da lei, as práticas que col
 
 (Regulamento)
 
-VIII - manter regime fiscal favorecido para os biocombustíveis e para o hidrogênio de baixa emissão de carbono, na forma de lei complementar, a fim de assegurar-lhes tributação inferior à incidente sobre os combustíveis fósseis, capaz de garantir diferencial competitivo em relação a estes, especialmente em relação às contribuições de que tratam o art. 195, I, "b", IV e V, e o art. 239 e aos impostos a que se referem os arts. 155, II, e 156-A. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+VIII - manter regime fiscal favorecido para os biocombustíveis e para o hidrogênio de baixa emissão de carbono, na forma de lei complementar, a fim de assegurar-lhes tributação inferior à incidente sobre os combustíveis fósseis, capaz de garantir diferencial competitivo em relação a estes, especialmente em relação à contribuição de que trata o art. 195, V, e aos impostos a que se referem os arts. 155, II, e 156-A. (Redação dada pela Emenda Constitucional nº 132, de 2023) Vigência
 
 § 2º Aquele que explorar recursos minerais fica obrigado a recuperar o meio ambiente degradado, de acordo com solução técnica exigida pelo órgão público competente, na forma da lei.
 
@@ -6114,13 +6122,13 @@ Art. 237. A fiscalização e o controle sobre o comércio exterior, essenciais �
 
 Art. 238. A lei ordenará a venda e revenda de combustíveis de petróleo, álcool carburante e outros combustíveis derivados de matérias-primas renováveis, respeitados os princípios desta Constituição.
 
-Art. 239. A arrecadação decorrente das contribuições para o Programa de Integração Social, criado pela Lei Complementar nº 7, de 7 de setembro de 1970, e para o Programa de Formação do Patrimônio do Servidor Público, criado pela Lei Complementar nº 8, de 3 de dezembro de 1970, passa, a partir da promulgação desta Constituição, a financiar, nos termos que a lei dispuser, o programa do seguro-desemprego, outras ações da previdência social e o abono de que trata o § 3º deste artigo. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+Art. 239. A arrecadação correspondente a 18% (dezoito por cento) da contribuição prevista no art. 195, V, e a decorrente da contribuição para o Programa de Formação do Patrimônio do Servidor Público, criado pela Lei Complementar nº 8, de 3 de dezembro de 1970, financiarão, nos termos em que a lei dispuser, o programa do seguro-desemprego, outras ações da previdência social e o abono de que trata o § 3º deste artigo. (Redação dada pela Emenda Constitucional nº 132, de 2023) Vigência
 
 § 1º Dos recursos mencionados no caput, no mínimo 28% (vinte e oito por cento) serão destinados para o financiamento de programas de desenvolvimento econômico, por meio do Banco Nacional de Desenvolvimento Econômico e Social, com critérios de remuneração que preservem o seu valor. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
 § 2º Os patrimônios acumulados do Programa de Integração Social e do Programa de Formação do Patrimônio do Servidor Público são preservados, mantendo-se os critérios de saque nas situações previstas nas leis específicas, com exceção da retirada por motivo de casamento, ficando vedada a distribuição da arrecadação de que trata o "caput" deste artigo, para depósito nas contas individuais dos participantes.
 
-§ 3º Aos empregados que percebam de empregadores que contribuem para o Programa de Integração Social ou para o Programa de Formação do Patrimônio do Servidor Público remuneração mensal de até 2 (duas) vezes o salário mínimo do ano-base para pagamento em 2025, corrigida, a partir de 2026, pela variação anual do Índice Nacional de Preços ao Consumidor (INPC), calculado e divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou de outro índice que vier a substituí-lo, acumulada no segundo exercício anterior ao de pagamento do benefício, é assegurado o pagamento de 1 (um) salário mínimo anual, computado nesse valor o rendimento das contas individuais, no caso daqueles que já participavam dos referidos Programas, até a data de promulgação desta Constituição. (Redação dada pela Emenda Constitucional nº 135, de 2024)
+§ 3º Aos empregados que percebam de empregadores que recolhem a contribuição prevista no art. 195, V, ou a contribuição para o Programa de Formação do Patrimônio do Servidor Público até 2 (dois) salários mínimos de remuneração mensal é assegurado o pagamento de 1 (um) salário mínimo anual, computado neste valor o rendimento das contas individuais, no caso daqueles que já participavam dos referidos programas, até a data de promulgação desta Constituição. (Redação dada pela Emenda Constitucional nº 132, de 2023) Vigência
 
 § 3º-A. O limite para elegibilidade do benefício de que trata o § 3º deste artigo não será inferior ao valor equivalente ao salário mínimo do período trabalhado multiplicado pelo índice de 1,5 (um inteiro e cinco décimos). (Incluído pela Emenda Constitucional nº 135, de 2024)
 

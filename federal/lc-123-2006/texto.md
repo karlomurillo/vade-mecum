@@ -18,7 +18,6 @@ Vigência
 (Vide Lei Complementar nº 168, de 2019)
 (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
 (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-(Vide Lei Complementar nº 227, de 2026) Produção de efeitos
 (Vide Lei Complementar nº 238, de 2026) Produção de efeitos
 (Vide Lei Complementar nº 238, de 2026) Produção de efeitos
 
@@ -627,7 +626,7 @@ II - eventual diferença centesimal entre o total dos percentuais e a alíquota 
 
 § 3º Sobre a receita bruta auferida no mês incidirá a alíquota efetiva determinada na forma do caput e dos §§ 1º, 1º-A e 2º deste artigo, podendo tal incidência se dar, à opção do contribuinte, na forma regulamentada pelo Comitê Gestor, sobre a receita recebida no mês, sendo essa opção irretratável para todo o ano-calendário. (Redação dada pela Lei Complementar nº 155, de 2016) Produção de efeito
 
-§ 4º O contribuinte deverá considerar, destacadamente, para fim de pagamento, as receitas decorrentes da: (Redação dada pela Lei Complementar nº 147, de 2014)
+§ 4º O contribuinte deverá considerar, destacadamente, para fim de pagamento, as receitas decorrentes de: (Redação dada pela Lei Complementar nº 227, de 2026) Produção de efeitos
 
 I - revenda de mercadorias, que serão tributadas na forma do Anexo I desta Lei Complementar; (Redação dada pela Lei Complementar nº 147, de 2014)
 
@@ -646,6 +645,10 @@ VII - comercialização de medicamentos e produtos magistrais produzidos por man
 a) sob encomenda para entrega posterior ao adquirente, em caráter pessoal, mediante prescrições de profissionais habilitados ou indicação pelo farmacêutico, produzidos no próprio estabelecimento após o atendimento inicial, que serão tributadas na forma do Anexo III desta Lei Complementar; (Incluído pela Lei Complementar nº 147, de 2014)
 
 b) nos demais casos, quando serão tributadas na forma do Anexo I desta Lei Complementar. (Incluído pela Lei Complementar nº 147, de 2014)
+
+VIII - operações com serviços e com bens imateriais, inclusive direitos, sobre as quais incidem o IBS e a CBS e não incidem o ISS e o ICMS, que serão tributadas na forma do Anexo III desta Lei Complementar, e sobre as quais deverá ser deduzida a parcela correspondente ao ISS; e (Incluído pela Lei Complementar nº 227, de 2026) Produção de efeitos
+
+IX - operações com os demais bens materiais, no caso em que incidem o IBS e a CBS, mas não incide o ICMS, que serão tributadas na forma do Anexo I desta Lei Complementar, observado o disposto no inciso II, e sobre as quais deverá ser deduzida a parcela correspondente ao ICMS. (Incluído pela Lei Complementar nº 227, de 2026) Produção de efeitos
 
 § 4º-A. O contribuinte deverá segregar, também, as receitas: (Incluído pela Lei Complementar nº 147, de 2014)
 
@@ -963,7 +966,7 @@ III - produzirá efeitos a partir da data do início de atividade desde que exer
 
 § 7º O desenquadramento mediante comunicação do MEI à Secretaria da Receita Federal do Brasil - RFB dar-se-á:
 
-I - por opção, que deverá ser efetuada no início do ano-calendário, na forma disciplinada pelo Comitê Gestor, produzindo efeitos a partir de 1 de janeiro do ano-calendário da comunicação;
+I - por opção, que deverá ser efetuada até 31 de dezembro do ano-calendário, na forma disciplinada pelo Comitê Gestor, produzindo efeitos a partir de 1º de janeiro do ano-calendário subsequente ao da comunicação; (Redação dada pela Lei Complementar nº 227, de 2026) Produção de efeitos
 
 II - obrigatoriamente, quando o MEI incorrer em alguma das situações previstas no § 4 deste artigo, devendo a comunicação ser efetuada até o último dia útil do mês subseqüente àquele em que ocorrida a situação de vedação, produzindo efeitos a partir do mês subseqüente ao da ocorrência da situação impeditiva;
 
@@ -1145,7 +1148,7 @@ IV - em banco integrante da rede arrecadadora do Simples Nacional, na forma regu
 
 § 4º A retenção na fonte de ISS das microempresas ou das empresas de pequeno porte optantes pelo Simples Nacional somente será permitida se observado o disposto no art. 3º da Lei Complementar nº 116, de 31 de julho de 2003, e deverá observar as seguintes normas: (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
 
-I - a alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá à alíquota efetiva de ISS a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês anterior ao da prestação; (Redação dada pela Lei Complementar nº 155, de 2016) Produção de efeito
+I - a alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá à alíquota efetiva de ISS a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês da prestação; (Redação dada pela Lei Complementar nº 227, de 2026) Produção de efeitos
 
 II - na hipótese de o serviço sujeito à retenção ser prestado no mês de início de atividades da microempresa ou da empresa de pequeno porte, deverá ser aplicada pelo tomador a alíquota efetiva de 2% (dois por cento); (Redação dada pela Lei Complementar nº 155, de 2016) Produção de efeito
 
@@ -1501,7 +1504,7 @@ Art. 33. A competência para fiscalizar o cumprimento das obrigações principai
 
 § 1º-B. A fiscalização de que trata o caput, após iniciada, poderá abranger todos os demais estabelecimentos da microempresa ou da empresa de pequeno porte, independentemente da atividade por eles exercida ou de sua localização, na forma e condições estabelecidas pelo CGSN.
 
-§ 1º-C. As autoridades fiscais de que trata o caput têm competência para efetuar o lançamento de todos os tributos previstos nos incisos I a VIII do art. 13, apurados na forma do Simples Nacional, relativamente a todos os estabelecimentos da empresa, independentemente do ente federado instituidor.
+§ 1º-C. As autoridades fiscais de que trata o caput deste artigo têm competência para efetuar o lançamento de todos os tributos previstos nos incisos I a X do caput do art. 13 desta Lei Complementar, apurados na forma do Simples Nacional, relativamente a todos os estabelecimentos da empresa, independentemente do ente federativo instituidor do tributo. (Redação dada pela Lei Complementar nº 227, de 2026) Produção de efeitos
 
 § 1º-D. A competência para autuação por descumprimento de obrigação acessória é privativa da administração tributária perante a qual a obrigação deveria ter sido cumprida.
 
@@ -1585,11 +1588,11 @@ Art. 38-B. As multas relativas à falta de prestação ou à incorreção no cum
 
 I - 90% (noventa por cento) para os MEI; (Incluído pela Lei Complementar nº 147, de 2014) (Produção de efeito)
 
-II - 50% (cinquenta por cento) para as microempresas ou empresas de pequeno porte optantes pelo Simples Nacional. (Incluído pela Lei Complementar nº 147, de 2014) (Produção de efeito)
+II - 60% (sessenta por cento) para as microempresas ou empresas de pequeno porte optantes pelo Simples Nacional. (Redação dada pela Lei Complementar nº 227, de 2026) Produção de efeitos
 
 Parágrafo único. As reduções de que tratam os incisos I e II do caput não se aplicam na: (Incluído pela Lei Complementar nº 147, de 2014) (Produção de efeito)
 
-I - hipótese de fraude, resistência ou embaraço à fiscalização; (Incluído pela Lei Complementar nº 147, de 2014) (Produção de efeito)
+I - hipótese de sonegação, fraude, simulação, conluio, resistência ou embaraço à fiscalização; (Redação dada pela Lei Complementar nº 227, de 2026) Produção de efeitos
 
 II - ausência de pagamento da multa no prazo de 30 (trinta) dias após a notificação. (Incluído pela Lei Complementar nº 147, de 2014) (Produção de efeito)
 
